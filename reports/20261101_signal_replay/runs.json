@@ -1,0 +1,38 @@
+[
+  {
+    "method": "dedicated",
+    "start": 200,
+    "end": 250,
+    "id": "00a69688-efff-5519-b89b-73575ebfecae"
+  },
+  {
+    "method": "dedicated",
+    "start": 350,
+    "end": 400,
+    "id": "8dd6b8cc-7bfa-517d-a95e-9700e0b57c89"
+  },
+  {
+    "method": "dedicated",
+    "start": 440,
+    "end": 490,
+    "id": "3d5c01b0-3453-590d-9ea9-405436f7d5a8"
+  },
+  {
+    "method": "baseline",
+    "start": 200,
+    "end": 250,
+    "id": "1a77593a-75d5-56f1-ab37-6b6651fb89d7"
+  },
+  {
+    "method": "baseline",
+    "start": 350,
+    "end": 400,
+    "id": "7da78276-0830-5df3-adbd-a2804e00c8f1"
+  },
+  {
+    "method": "baseline",
+    "start": 440,
+    "end": 490,
+    "id": "3115137f-b9ec-51fe-9f72-c22ba225e0a1"
+  }
+]

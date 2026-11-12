@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "side": "right",
+      "time": 223.173,
+      "frames": 3,
+      "minDistancePx": -23.4,
+      "image": "01-right-223.2.png"
+    },
+    {
+      "id": 2,
+      "side": "left",
+      "time": 272.034,
+      "frames": 2,
+      "minDistancePx": 6.1,
+      "image": "02-left-272.0.png"
+    },
+    {
+      "id": 3,
+      "side": "left",
+      "time": 415.735,
+      "frames": 2,
+      "minDistancePx": 1.4,
+      "image": "03-left-415.7.png"
+    },
+    {
+      "id": 4,
+      "side": "left",
+      "time": 533.99,
+      "frames": 2,
+      "minDistancePx": 15.8,
+      "image": "04-left-534.0.png"
+    },
+    {
+      "id": 5,
+      "side": "left",
+      "time": 545.521,
+      "frames": 2,
+      "minDistancePx": 23.1,
+      "image": "05-left-545.5.png"
+    },
+    {
+      "id": 6,
+      "side": "left",
+      "time": 969.915,
+      "frames": 2,
+      "minDistancePx": -19.7,
+      "image": "06-left-969.9.png"
+    },
+    {
+      "id": 7,
+      "side": "left",
+      "time": 1989.472,
+      "frames": 5,
+      "minDistancePx": 2.0,
+      "image": "07-left-1989.5.png"
+    },
+    {
+      "id": 8,
+      "side": "left",
+      "time": 2012.402,
+      "frames": 2,
+      "minDistancePx": -5.5,
+      "image": "08-left-2012.4.png"
+    },
+    {
+      "id": 9,
+      "side": "left",
+      "time": 2235.496,
+      "frames": 6,
+      "minDistancePx": -5.8,
+      "image": "09-left-2235.5.png"
+    },
+    {
+      "id": 10,
+      "side": "left",
+      "time": 2255.093,
+      "frames": 2,
+      "minDistancePx": -14.4,
+      "image": "10-left-2255.1.png"
+    },
+    {
+      "id": 11,
+      "side": "left",
+      "time": 2266.757,
+      "frames": 3,
+      "minDistancePx": 14.5,
+      "image": "11-left-2266.8.png"
+    },
+    {
+      "id": 12,
+      "side": "left",
+      "time": 2399.868,
+      "frames": 3,
+      "minDistancePx": -17.7,
+      "image": "12-left-2399.9.png"
+    },
+    {
+      "id": 13,
+      "side": "left",
+      "time": 2863.653,
+      "frames": 5,
+      "minDistancePx": 9.8,
+      "image": "13-left-2863.7.png"
+    },
+    {
+      "id": 14,
+      "side": "left",
+      "time": 2929.176,
+      "frames": 8,
+      "minDistancePx": 18.8,
+      "image": "14-left-2929.2.png"
+    },
+    {
+      "id": 15,
+      "side": "right",
+      "time": 3341.153,
+      "frames": 2,
+      "minDistancePx": 6.0,
+      "image": "15-right-3341.2.png"
+    }
+  ]
+}

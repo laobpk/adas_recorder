@@ -1,0 +1,16 @@
+{
+  "reviewer": "assistant_visual_review",
+  "scope": "Selected detections only; not exhaustive truth labels",
+  "samples": {
+    "1725": {
+      "assessment": "false_positive",
+      "reason": "Two boxes on bus vertical tail lamps; inspected full resolution image",
+      "candidateCount": 2
+    },
+    "3150": {
+      "assessment": "false_positive",
+      "reason": "Small box at white car rear/black car edge; inspected full resolution image",
+      "candidateCount": 1
+    }
+  }
+}

@@ -1,0 +1,10 @@
+test_extrema_and_gaps (test_replay.ReplayTests.test_extrema_and_gaps) ... ok
+test_gps_only_and_http (test_replay.ReplayTests.test_gps_only_and_http) ... ok
+test_lan_binding_and_host_guard (test_replay.ReplayTests.test_lan_binding_and_host_guard) ... ok
+test_ranges (test_replay.ReplayTests.test_ranges) ... ok
+test_real_sessions (test_replay.ReplayTests.test_real_sessions) ... skipped 'Local road-test recordings unavailable'
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.125s
+
+OK (skipped=1)

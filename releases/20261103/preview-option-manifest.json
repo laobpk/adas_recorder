@@ -1,0 +1,7 @@
+{
+  "feature": "renderPreview toggle; sampling unchanged 1/2/3s",
+  "sha256": "2b187787b27e9820b848bc58c6aa0acf6276045b4e2296420d1af58d7acc8ae7",
+  "modelIncluded": false,
+  "modelRequirement": "existing yolop-640.onnx",
+  "installedOn": "R5CX50KPHGM"
+}

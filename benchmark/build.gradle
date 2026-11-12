@@ -1,0 +1,9 @@
+plugins { id "com.android.application" }
+android {
+ namespace "com.example.adasbench"
+ compileSdk 35
+ buildToolsVersion "35.0.0"
+ defaultConfig { applicationId "com.example.adasbench"; minSdk 26; targetSdk 35; versionCode 1; versionName "0.1"; ndk { abiFilters "arm64-v8a" } }
+}
+dependencies { implementation "com.microsoft.onnxruntime:onnxruntime-android:1.23.2" }
+

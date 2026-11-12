@@ -1,0 +1,18 @@
+{
+  "workspace": "C:\\Users\\17998\\Documents\\deepseek-harness\\adasrecorder\\adas-recorder",
+  "baselineChecks": {
+    "testsRun": 116,
+    "skipped": [
+      {
+        "test": "test_real_sessions (test_replay.ReplayTests.test_real_sessions)",
+        "reason": "Local road-test recordings unavailable"
+      }
+    ]
+  },
+  "modified": {
+    "tools/replay/lane_check.py": "e99a72fcb6c760c004265ef1ed9abb1b85d251ae518f0e176975ff0938511e52",
+    "tools/replay/test_lane_check.py": "54dfc1880f51ac8960d69e9c87b12e16824979d7f4a542d48fa3b8523eaed441",
+    "tools/replay/run_core_checks.py": "57ae0afe763f7fe7af8f248542f0b3e46a3471a96533fc1bcac89787b72e234c",
+    "HANDOVER.md": "6ea70413b37a53378dd1fdc2e102e92cea74dda07da38b1d520bd9f7508bf008"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "sourceSignature": {
+    "videoBytes": 1055784550,
+    "videoMtimeNs": 1792752631000000000,
+    "metadataSha256": "babf85878ee2ac564be08dabf5a07877b777e43332937359059b9ed9c248e394"
+  },
+  "sessionId": "20261023_180335",
+  "modelSha256": "08586b55e8761ba257035a4c1fcd12aeec5ae5206eb737f4fe16029e64c01854",
+  "stepSeconds": 30.0,
+  "scannedFrames": 94,
+  "durationSeconds": 2815.820455555556,
+  "scope": "Sparse full-frame model proposals, no color prefilter, not exhaustive detection",
+  "onnxruntime": "1.31.0",
+  "confidenceThreshold": 0.25,
+  "cases": [
+    {
+      "id": "model-candidate-000",
+      "sessionId": "20261023_180335",
+      "time": 180.00601111111112,
+      "box": [
+        0.47385796904563904,
+        0.2944774925708771,
+        0.512610912322998,
+        0.35188597440719604
+      ],
+      "frame": {
+        "actualTime": 180.00601111111112,
+        "image": "frame-0006.png",
+        "imageSha256": "b47364b1535f8876b85ba8fb247190ecbe77cbb4476dfbce2d9352c92780c93e"
+      },
+      "proposalModelScore": 0.36608654260635376,
+      "proposalSource": "independent_full_frame",
+      "signType": "unknown",
+      "groundTruth": false
+    }
+  ]
+}

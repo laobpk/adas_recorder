@@ -1,0 +1,12 @@
+{
+  "milliseconds": 0.16029999824240804,
+  "result": {
+    "candidates": [],
+    "pairDiagnostics": [],
+    "egoLane": "unknown",
+    "status": "unknown",
+    "reason": "candidate_work_limit",
+    "inputPoints": 288,
+    "maxInputPoints": 64
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ADAS · 走廊确认</title><link rel="stylesheet" href="/style.css">
+<style>
+#lane-canvas{max-width:100%;height:auto;background:#111;border:1px solid #333;cursor:crosshair}
+.sides{display:flex;gap:1.2rem;flex-wrap:wrap;margin:.5rem 0}
+.side{display:flex;align-items:center;gap:.4rem;padding:.35rem .6rem;border:1px solid #444;border-radius:6px}
+.side b{min-width:3.2rem}
+.side button{padding:.35rem .7rem;border-radius:5px;border:1px solid #555;background:#222;color:#eee;cursor:pointer}
+.side button.on{outline:2px solid #3ff3d0}
+.side span{color:#9fd;font-size:.85rem}
+.frames{display:flex;flex-wrap:wrap;gap:.3rem;margin:.5rem 0}
+.frames button{padding:.3rem .5rem;border-radius:4px;border:1px solid #444;background:#1b1b1b;color:#ccc;font-size:.8rem;cursor:pointer}
+.frames button.done{border-color:#3ff3d0;color:#3ff3d0}
+.frames button.current{background:#2a3b3a}
+</style></head>
+<body><header><strong>ADAS · 走廊确认</strong><a href="/">录制回放</a><a href="/api/lane-check?run=corridor-v2" download="lane-check.json">导出判读</a></header>
+<main>
+<h2>这条走廊是不是本车道？左右分开判</h2>
+<p>青色点＝模型拟合的左右车道边界。左右分别判：贴合就点<b>对</b>；不贴合点<b>画</b>，然后在画面上点两个点（画面上有两条灰色参考线，分别点在该线处）。橙线是你画的边界。黄色/灰色框只是参考，不用管。</p>
+<div class="sides">
+  <div class="side" data-side="left"><b>左边界</b>
+    <button data-act="ok">对</button><button data-act="draw">画</button><button data-act="unsure">不确定</button>
+    <span id="left-state"></span>
+  </div>
+  <div class="side" data-side="right"><b>右边界</b>
+    <button data-act="ok">对</button><button data-act="draw">画</button><button data-act="unsure">不确定</button>
+    <span id="right-state"></span>
+  </div>
+</div>
+<p><button id="lane-change" style="padding:.45rem .9rem;border-radius:6px;border:1px solid #855;background:#2a1d1d;color:#fbb">本帧正在变道/压线（不判车道）</button></p>
+<p id="status">正在读取…</p>
+<canvas id="lane-canvas" width="1280" height="720"></canvas>
+<div class="frames" id="frames"></div>
+<p id="hint-line"></p>
+</main><script src="/lane-check.js"></script></body></html>

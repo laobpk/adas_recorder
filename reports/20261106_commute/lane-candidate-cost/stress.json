@@ -1,0 +1,7 @@
+{
+  "scope": "Synthetic maximum valid runs; stripes are not a real road",
+  "inputRuns": 288,
+  "milliseconds": 48805.05599998287,
+  "candidates": 5452,
+  "pairDiagnostics": 14859426
+}

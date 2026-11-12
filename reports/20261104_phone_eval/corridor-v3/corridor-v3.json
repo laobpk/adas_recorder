@@ -1,0 +1,581 @@
+{
+  "band": [
+    0.45,
+    0.72
+  ],
+  "rows": 0.45,
+  "ratioTarget": 1.47,
+  "summary": {
+    "frames": 30,
+    "accepted": 21
+  },
+  "samples": [
+    {
+      "sample": "1103am-01",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.7321331521739132,
+          "intercept": 0.7264588994565219,
+          "support": 24,
+          "residual": 0.0031,
+          "yMin": 0.555,
+          "yMax": 0.67
+        },
+        "right": {
+          "slope": 1.7991727941176454,
+          "intercept": -0.37764246323529305,
+          "support": 16,
+          "residual": 0.0051,
+          "yMin": 0.475,
+          "yMax": 0.55
+        }
+      },
+      "width62": 0.4653,
+      "ratio": 1.435
+    },
+    {
+      "sample": "1103am-02",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.7869749493927128,
+          "intercept": 0.7471076880904185,
+          "support": 39,
+          "residual": 0.013,
+          "yMin": 0.495,
+          "yMax": 0.685
+        },
+        "right": {
+          "slope": -0.08946715500945122,
+          "intercept": 0.5691701618620032,
+          "support": 14,
+          "residual": 0.0142,
+          "yMin": 0.455,
+          "yMax": 0.56
+        }
+      },
+      "width62": 0.2545,
+      "ratio": 1.219
+    },
+    {
+      "sample": "1103am-03",
+      "accepted": false,
+      "lines": null,
+      "width62": null,
+      "ratio": null
+    },
+    {
+      "sample": "1103am-04",
+      "accepted": false,
+      "lines": null,
+      "width62": null,
+      "ratio": null
+    },
+    {
+      "sample": "1103am-05",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.6668803418803434,
+          "intercept": 0.7321458333333345,
+          "support": 26,
+          "residual": 0.0015,
+          "yMin": 0.53,
+          "yMax": 0.655
+        },
+        "right": {
+          "slope": 1.192807172724345,
+          "intercept": -0.0910768132840116,
+          "support": 21,
+          "residual": 0.0037,
+          "yMin": 0.53,
+          "yMax": 0.64
+        }
+      },
+      "width62": 0.3298,
+      "ratio": 1.451
+    },
+    {
+      "sample": "1103am-06",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.6485001671123002,
+          "intercept": 0.7145279773841359,
+          "support": 33,
+          "residual": 0.0015,
+          "yMin": 0.51,
+          "yMax": 0.67
+        },
+        "right": {
+          "slope": 1.118861607142855,
+          "intercept": -0.0635937499999989,
+          "support": 15,
+          "residual": 0.003,
+          "yMin": 0.525,
+          "yMax": 0.595
+        }
+      },
+      "width62": 0.3176,
+      "ratio": 1.445
+    },
+    {
+      "sample": "1103am-07",
+      "accepted": false,
+      "lines": null,
+      "width62": null,
+      "ratio": null
+    },
+    {
+      "sample": "1103am-08",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -1.0688744615290269,
+          "intercept": 0.8768411012402075,
+          "support": 42,
+          "residual": 0.0054,
+          "yMin": 0.45,
+          "yMax": 0.66
+        },
+        "right": {
+          "slope": -0.02235761125847436,
+          "intercept": 0.5447688715738291,
+          "support": 19,
+          "residual": 0.0149,
+          "yMin": 0.475,
+          "yMax": 0.62
+        }
+      },
+      "width62": 0.3168,
+      "ratio": 1.264
+    },
+    {
+      "sample": "1103am-09",
+      "accepted": false,
+      "lines": null,
+      "width62": null,
+      "ratio": null
+    },
+    {
+      "sample": "1103am-10",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.9194558434647986,
+          "intercept": 0.8170458072656311,
+          "support": 34,
+          "residual": 0.0086,
+          "yMin": 0.47,
+          "yMax": 0.68
+        },
+        "right": {
+          "slope": -0.1433337269721302,
+          "intercept": 0.5738884624468588,
+          "support": 11,
+          "residual": 0.0118,
+          "yMin": 0.47,
+          "yMax": 0.555
+        }
+      },
+      "width62": 0.238,
+      "ratio": 1.261
+    },
+    {
+      "sample": "1104am-01",
+      "accepted": false,
+      "lines": null,
+      "width62": null,
+      "ratio": null
+    },
+    {
+      "sample": "1104am-02",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -1.0472972972972974,
+          "intercept": 0.9731596728307255,
+          "support": 38,
+          "residual": 0.0021,
+          "yMin": 0.53,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 0.053628177966102836,
+          "intercept": 0.5610522598870048,
+          "support": 15,
+          "residual": 0.0162,
+          "yMin": 0.535,
+          "yMax": 0.655
+        }
+      },
+      "width62": 0.2705,
+      "ratio": 1.326
+    },
+    {
+      "sample": "1104am-03",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -1.183030829412408,
+          "intercept": 1.0402812636776448,
+          "support": 38,
+          "residual": 0.0015,
+          "yMin": 0.53,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 0.5954527243589736,
+          "intercept": 0.35143980368589806,
+          "support": 9,
+          "residual": 0.0177,
+          "yMin": 0.545,
+          "yMax": 0.595
+        }
+      },
+      "width62": 0.4138,
+      "ratio": 1.344
+    },
+    {
+      "sample": "1104am-04",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -1.0234475546975546,
+          "intercept": 0.9398304777992278,
+          "support": 36,
+          "residual": 0.0063,
+          "yMin": 0.535,
+          "yMax": 0.71
+        },
+        "right": {
+          "slope": 0.8803166803650389,
+          "intercept": 0.03176523884763593,
+          "support": 25,
+          "residual": 0.002,
+          "yMin": 0.51,
+          "yMax": 0.65
+        }
+      },
+      "width62": 0.2723,
+      "ratio": 1.559
+    },
+    {
+      "sample": "1104am-05",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -1.4891994709739709,
+          "intercept": 1.1655512657400329,
+          "support": 22,
+          "residual": 0.0066,
+          "yMin": 0.58,
+          "yMax": 0.695
+        },
+        "right": {
+          "slope": 0.9336415461624019,
+          "intercept": 0.012453014923990547,
+          "support": 30,
+          "residual": 0.0012,
+          "yMin": 0.57,
+          "yMax": 0.715
+        }
+      },
+      "width62": 0.3491,
+      "ratio": 1.555
+    },
+    {
+      "sample": "1104am-06",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -1.1349795519203423,
+          "intercept": 1.0429770848150788,
+          "support": 37,
+          "residual": 0.0019,
+          "yMin": 0.535,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 0.8493840718105418,
+          "intercept": 0.06090336134453855,
+          "support": 34,
+          "residual": 0.0011,
+          "yMin": 0.55,
+          "yMax": 0.715
+        }
+      },
+      "width62": 0.2482,
+      "ratio": 1.64
+    },
+    {
+      "sample": "1104am-07",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.7759157183499291,
+          "intercept": 0.8241531827880516,
+          "support": 37,
+          "residual": 0.0017,
+          "yMin": 0.52,
+          "yMax": 0.7
+        },
+        "right": {
+          "slope": 1.0728573968705546,
+          "intercept": -0.07541340682788072,
+          "support": 37,
+          "residual": 0.0014,
+          "yMin": 0.535,
+          "yMax": 0.715
+        }
+      },
+      "width62": 0.2467,
+      "ratio": 1.6
+    },
+    {
+      "sample": "1104am-08",
+      "accepted": false,
+      "lines": null,
+      "width62": null,
+      "ratio": null
+    },
+    {
+      "sample": "1103pm-01",
+      "accepted": false,
+      "lines": null,
+      "width62": null,
+      "ratio": null
+    },
+    {
+      "sample": "1103pm-02",
+      "accepted": false,
+      "lines": null,
+      "width62": null,
+      "ratio": null
+    },
+    {
+      "sample": "1103pm-03",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -1.300634398496239,
+          "intercept": 1.0640460526315778,
+          "support": 20,
+          "residual": 0.0086,
+          "yMin": 0.53,
+          "yMax": 0.625
+        },
+        "right": {
+          "slope": 0.18332629997118036,
+          "intercept": 0.6241792516674215,
+          "support": 10,
+          "residual": 0.0129,
+          "yMin": 0.505,
+          "yMax": 0.705
+        }
+      },
+      "width62": 0.4802,
+      "ratio": 1.247
+    },
+    {
+      "sample": "1103pm-04",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.4323547539929265,
+          "intercept": 0.6662194166041385,
+          "support": 18,
+          "residual": 0.0101,
+          "yMin": 0.55,
+          "yMax": 0.64
+        },
+        "right": {
+          "slope": 1.3507560013571955,
+          "intercept": -0.20103837528628274,
+          "support": 18,
+          "residual": 0.0086,
+          "yMin": 0.57,
+          "yMax": 0.67
+        }
+      },
+      "width62": 0.2383,
+      "ratio": 1.599
+    },
+    {
+      "sample": "1103pm-05",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -1.0862221659919038,
+          "intercept": 1.0093952429149806,
+          "support": 39,
+          "residual": 0.0021,
+          "yMin": 0.525,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 0.6914282363977495,
+          "intercept": 0.15452765888836711,
+          "support": 40,
+          "residual": 0.0011,
+          "yMin": 0.51,
+          "yMax": 0.705
+        }
+      },
+      "width62": 0.2473,
+      "ratio": 1.575
+    },
+    {
+      "sample": "1103pm-06",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.9296874999999993,
+          "intercept": 0.9291276041666661,
+          "support": 39,
+          "residual": 0.0026,
+          "yMin": 0.51,
+          "yMax": 0.7
+        },
+        "right": {
+          "slope": 0.8868294534412949,
+          "intercept": 0.06815568066801654,
+          "support": 39,
+          "residual": 0.0017,
+          "yMin": 0.51,
+          "yMax": 0.7
+        }
+      },
+      "width62": 0.2653,
+      "ratio": 1.548
+    },
+    {
+      "sample": "1103pm-07",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.8605665722560487,
+          "intercept": 0.8967160851240713,
+          "support": 39,
+          "residual": 0.0037,
+          "yMin": 0.51,
+          "yMax": 0.71
+        },
+        "right": {
+          "slope": 1.0088825046904326,
+          "intercept": 0.003817278377109979,
+          "support": 40,
+          "residual": 0.0019,
+          "yMin": 0.515,
+          "yMax": 0.71
+        }
+      },
+      "width62": 0.2662,
+      "ratio": 1.562
+    },
+    {
+      "sample": "1103pm-08",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.9703769934333956,
+          "intercept": 0.9338366996951213,
+          "support": 40,
+          "residual": 0.0041,
+          "yMin": 0.52,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 0.48818239334779584,
+          "intercept": 0.5515314307664492,
+          "support": 17,
+          "residual": 0.0096,
+          "yMin": 0.505,
+          "yMax": 0.615
+        }
+      },
+      "width62": 0.522,
+      "ratio": 1.224
+    },
+    {
+      "sample": "1103pm-09",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.9202618927125514,
+          "intercept": 0.9229061234817821,
+          "support": 39,
+          "residual": 0.0045,
+          "yMin": 0.525,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 1.0291308198380575,
+          "intercept": -0.0022237685560060234,
+          "support": 39,
+          "residual": 0.0014,
+          "yMin": 0.525,
+          "yMax": 0.715
+        }
+      },
+      "width62": 0.2835,
+      "ratio": 1.55
+    },
+    {
+      "sample": "1103pm-10",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -0.11067708333333381,
+          "intercept": 0.33335503472222255,
+          "support": 9,
+          "residual": 0.0141,
+          "yMin": 0.535,
+          "yMax": 0.62
+        },
+        "right": {
+          "slope": 1.7123397435897465,
+          "intercept": -0.28487980769230997,
+          "support": 26,
+          "residual": 0.0081,
+          "yMin": 0.59,
+          "yMax": 0.715
+        }
+      },
+      "width62": 0.512,
+      "ratio": 1.285
+    },
+    {
+      "sample": "1103pm-11",
+      "accepted": true,
+      "lines": {
+        "left": {
+          "slope": -1.063415750915751,
+          "intercept": 0.9992324226699223,
+          "support": 27,
+          "residual": 0.004,
+          "yMin": 0.525,
+          "yMax": 0.655
+        },
+        "right": {
+          "slope": 1.0248235887096766,
+          "intercept": 0.019185987903226214,
+          "support": 31,
+          "residual": 0.0076,
+          "yMin": 0.505,
+          "yMax": 0.655
+        }
+      },
+      "width62": 0.3147,
+      "ratio": 1.531
+    },
+    {
+      "sample": "1103pm-12",
+      "accepted": false,
+      "lines": null,
+      "width62": null,
+      "ratio": null
+    }
+  ]
+}

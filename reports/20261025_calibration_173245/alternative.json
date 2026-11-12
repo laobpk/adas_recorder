@@ -1,0 +1,338 @@
+[
+  {
+    "time": 0.0,
+    "classicFound": false
+  },
+  {
+    "time": 2.066311111111111,
+    "classicFound": false
+  },
+  {
+    "time": 4.065966666666666,
+    "classicFound": false
+  },
+  {
+    "time": 6.065622222222222,
+    "classicFound": false
+  },
+  {
+    "time": 8.065277777777778,
+    "classicFound": false
+  },
+  {
+    "time": 10.064933333333334,
+    "classicFound": false
+  },
+  {
+    "time": 12.064588888888888,
+    "classicFound": false
+  },
+  {
+    "time": 14.064244444444444,
+    "classicFound": false
+  },
+  {
+    "time": 16.0639,
+    "classicFound": true
+  },
+  {
+    "time": 18.063555555555556,
+    "classicFound": true
+  },
+  {
+    "time": 20.0632,
+    "classicFound": true
+  },
+  {
+    "time": 22.062855555555554,
+    "classicFound": true
+  },
+  {
+    "time": 24.06251111111111,
+    "classicFound": true
+  },
+  {
+    "time": 26.062166666666666,
+    "classicFound": true
+  },
+  {
+    "time": 28.061822222222222,
+    "classicFound": true
+  },
+  {
+    "time": 30.061477777777778,
+    "classicFound": true
+  },
+  {
+    "time": 32.06113333333333,
+    "classicFound": true
+  },
+  {
+    "time": 34.06078888888889,
+    "classicFound": true
+  },
+  {
+    "time": 36.06044444444444,
+    "classicFound": false
+  },
+  {
+    "time": 38.0601,
+    "classicFound": false
+  },
+  {
+    "time": 40.059755555555554,
+    "classicFound": true
+  },
+  {
+    "time": 42.05941111111111,
+    "classicFound": true
+  },
+  {
+    "time": 44.059066666666666,
+    "classicFound": true
+  },
+  {
+    "time": 46.05872222222222,
+    "classicFound": false
+  },
+  {
+    "time": 48.05837777777778,
+    "classicFound": false
+  },
+  {
+    "time": 50.058033333333334,
+    "classicFound": false
+  },
+  {
+    "time": 52.05768888888889,
+    "classicFound": false
+  },
+  {
+    "time": 54.057344444444446,
+    "classicFound": false
+  },
+  {
+    "time": 56.05698888888889,
+    "classicFound": false
+  },
+  {
+    "time": 58.056644444444444,
+    "classicFound": false
+  },
+  {
+    "time": 60.0563,
+    "classicFound": false
+  },
+  {
+    "time": 62.055955555555556,
+    "classicFound": false
+  },
+  {
+    "time": 64.0556111111111,
+    "classicFound": false
+  },
+  {
+    "time": 66.05526666666667,
+    "classicFound": false
+  },
+  {
+    "time": 68.05492222222222,
+    "classicFound": false
+  },
+  {
+    "time": 70.05457777777778,
+    "classicFound": false
+  },
+  {
+    "time": 72.05423333333333,
+    "classicFound": false
+  },
+  {
+    "time": 74.05388888888889,
+    "classicFound": false
+  },
+  {
+    "time": 76.05354444444444,
+    "classicFound": false
+  },
+  {
+    "time": 78.0532,
+    "classicFound": false
+  },
+  {
+    "time": 80.05285555555555,
+    "classicFound": true
+  },
+  {
+    "time": 82.05251111111112,
+    "classicFound": false
+  },
+  {
+    "time": 84.05216666666666,
+    "classicFound": true
+  },
+  {
+    "time": 86.05182222222223,
+    "classicFound": true
+  },
+  {
+    "time": 88.05147777777778,
+    "classicFound": true
+  },
+  {
+    "time": 90.05113333333334,
+    "classicFound": false
+  },
+  {
+    "time": 92.05077777777778,
+    "classicFound": false
+  },
+  {
+    "time": 94.05043333333333,
+    "classicFound": true
+  },
+  {
+    "time": 96.0500888888889,
+    "classicFound": true
+  },
+  {
+    "time": 98.04974444444444,
+    "classicFound": false
+  },
+  {
+    "time": 100.0494,
+    "classicFound": true
+  },
+  {
+    "time": 102.04905555555555,
+    "classicFound": true
+  },
+  {
+    "time": 104.04871111111112,
+    "classicFound": true
+  },
+  {
+    "time": 106.04836666666667,
+    "classicFound": true
+  },
+  {
+    "time": 108.04802222222222,
+    "classicFound": false
+  },
+  {
+    "time": 110.04767777777778,
+    "classicFound": false
+  },
+  {
+    "time": 112.04733333333333,
+    "classicFound": false
+  },
+  {
+    "time": 114.04698888888889,
+    "classicFound": false
+  },
+  {
+    "time": 116.04664444444444,
+    "classicFound": false
+  },
+  {
+    "time": 118.0463,
+    "classicFound": true
+  },
+  {
+    "time": 120.04595555555555,
+    "classicFound": true
+  },
+  {
+    "time": 122.04561111111111,
+    "classicFound": true
+  },
+  {
+    "time": 124.04526666666666,
+    "classicFound": true
+  },
+  {
+    "time": 126.04492222222223,
+    "classicFound": true
+  },
+  {
+    "time": 128.0445777777778,
+    "classicFound": true
+  },
+  {
+    "time": 130.04423333333332,
+    "classicFound": true
+  },
+  {
+    "time": 132.04387777777777,
+    "classicFound": true
+  },
+  {
+    "time": 134.04353333333333,
+    "classicFound": true
+  },
+  {
+    "time": 136.0431888888889,
+    "classicFound": true
+  },
+  {
+    "time": 138.04284444444446,
+    "classicFound": true
+  },
+  {
+    "time": 140.0425,
+    "classicFound": false
+  },
+  {
+    "time": 142.04215555555555,
+    "classicFound": false
+  },
+  {
+    "time": 144.04181111111112,
+    "classicFound": false
+  },
+  {
+    "time": 146.04146666666668,
+    "classicFound": false
+  },
+  {
+    "time": 148.0411222222222,
+    "classicFound": false
+  },
+  {
+    "time": 150.04077777777778,
+    "classicFound": true
+  },
+  {
+    "time": 152.04043333333334,
+    "classicFound": true
+  },
+  {
+    "time": 154.0400888888889,
+    "classicFound": true
+  },
+  {
+    "time": 156.03974444444444,
+    "classicFound": false
+  },
+  {
+    "time": 158.0394,
+    "classicFound": false
+  },
+  {
+    "time": 160.03905555555556,
+    "classicFound": false
+  },
+  {
+    "time": 162.0387111111111,
+    "classicFound": false
+  },
+  {
+    "time": 164.03836666666666,
+    "classicFound": false
+  },
+  {
+    "time": 166.03802222222222,
+    "classicFound": false
+  }
+]

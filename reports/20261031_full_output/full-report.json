@@ -1,0 +1,111 @@
+{
+  "status": "complete",
+  "outputs": [
+    {
+      "case": "day",
+      "output": "det_out",
+      "file": "day-det_out-android.bin",
+      "shape": [
+        1,
+        25200,
+        6
+      ],
+      "sha256": "90c847a64bbd622a301928149a491adbc394751cd38628724952ee7a38607457"
+    },
+    {
+      "case": "day",
+      "output": "drive_area_seg",
+      "file": "day-drive_area_seg-android.bin",
+      "shape": [
+        1,
+        2,
+        640,
+        640
+      ],
+      "sha256": "10fa0d34ea4cb62456766a19647576a600a8d8e213ef3c7f8334f6feace69ae5"
+    },
+    {
+      "case": "day",
+      "output": "lane_line_seg",
+      "file": "day-lane_line_seg-android.bin",
+      "shape": [
+        1,
+        2,
+        640,
+        640
+      ],
+      "sha256": "6ecba719b206f0dbe59db371c9b6de6c217f2bfdd7810eb55253b7912d6750d6"
+    },
+    {
+      "case": "night",
+      "output": "det_out",
+      "file": "night-det_out-android.bin",
+      "shape": [
+        1,
+        25200,
+        6
+      ],
+      "sha256": "d47affa7ef2e8f27442c1e762b2e6fb3b3631d79a0437a07c6ba54ba6f0f5e3c"
+    },
+    {
+      "case": "night",
+      "output": "drive_area_seg",
+      "file": "night-drive_area_seg-android.bin",
+      "shape": [
+        1,
+        2,
+        640,
+        640
+      ],
+      "sha256": "f4d030f6cfea630fcb5cf83eb763f0970d7a4df23b42287cd5c008599c50f1ec"
+    },
+    {
+      "case": "night",
+      "output": "lane_line_seg",
+      "file": "night-lane_line_seg-android.bin",
+      "shape": [
+        1,
+        2,
+        640,
+        640
+      ],
+      "sha256": "5207d9f0259709c9503522cf4c62f54473bb854dc95fc4bbd59efc2e9df413de"
+    },
+    {
+      "case": "occlusion",
+      "output": "det_out",
+      "file": "occlusion-det_out-android.bin",
+      "shape": [
+        1,
+        25200,
+        6
+      ],
+      "sha256": "d2ea78d6738c59e926857211f3580c7ee2dc93f181126adcad35aee9b235965e"
+    },
+    {
+      "case": "occlusion",
+      "output": "drive_area_seg",
+      "file": "occlusion-drive_area_seg-android.bin",
+      "shape": [
+        1,
+        2,
+        640,
+        640
+      ],
+      "sha256": "d79eb4501a3964bfde3e09f1f54ab0c8a678f583933c6ebf51c3057b8e1a55f2"
+    },
+    {
+      "case": "occlusion",
+      "output": "lane_line_seg",
+      "file": "occlusion-lane_line_seg-android.bin",
+      "shape": [
+        1,
+        2,
+        640,
+        640
+      ],
+      "sha256": "79c490ca72a6ea6ac530444ed871a45dfcad8669ea92e6f8f303d5d07723b65d"
+    }
+  ],
+  "runtime": "1.20.0"
+}

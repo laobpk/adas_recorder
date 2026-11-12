@@ -1,0 +1,7 @@
+{
+  "medianMs": 46.474609,
+  "maxMs": 48.525208,
+  "bestScoreDifference": 4.76837158203125e-07,
+  "maxBestRowDifference": 2.017089843775466e-05,
+  "scope": "One fixed input top raw row parity only; not entire output equivalence or camera concurrency"
+}

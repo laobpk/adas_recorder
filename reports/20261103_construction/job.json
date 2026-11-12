@@ -1,0 +1,42 @@
+{
+  "id": "22e24848-7153-4e18-b5b1-f3fb6092558a",
+  "sessionId": "20261103_073507",
+  "createdAt": "2026-11-03T05:05:13.236023+00:00",
+  "status": "queued",
+  "params": {
+    "start": 2190.0,
+    "seconds": 30.0,
+    "fps": 3.0,
+    "threshold": 0.35,
+    "roiTop": 0.35,
+    "roiBottom": 0.88
+  },
+  "processedFrames": 0,
+  "progress": 0,
+  "sourceSignature": {
+    "videoBytes": 1511933021,
+    "videoMtimeNs": 1793681524705342000,
+    "metadataSha256": "b6e2d7be4514bf68d742ba4aa8a945a4842d61bd47327301734c7f82dae5ec7c"
+  },
+  "model": "Shared YOLOP vehicles/lanes/road + YOLOX nonvehicles",
+  "coordinateSpace": "normalized_image",
+  "calibrationRequired": false,
+  "pipeline": "combined",
+  "displayName": "统一组合分析（实验）",
+  "roadContextPolicy": {
+    "version": "shared-road-v1",
+    "fillRule": "evenodd"
+  },
+  "attentionPolicy": {
+    "version": 2,
+    "maxAgeSeconds": 0.3,
+    "selection": "past_only"
+  },
+  "analysisCoverage": {
+    "vehicles": "requested_samples",
+    "lanes": "requested_samples",
+    "road": "requested_samples",
+    "signs": "not_run; replay registered windows only",
+    "trafficLightState": "not_run"
+  }
+}

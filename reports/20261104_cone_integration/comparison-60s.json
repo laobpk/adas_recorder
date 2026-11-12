@@ -1,0 +1,34 @@
+[
+  {
+    "run": "disabled-60s",
+    "vehicleRecords": 58,
+    "vehicleMedianMs": 323.252291,
+    "video": {
+      "frames": 896,
+      "spanSeconds": 59.72303333333333,
+      "maxGapSeconds": 0.1333111111111111,
+      "gapsOver200ms": 0
+    },
+    "coneRecords": 0,
+    "coneAdditionalMedianMs": null,
+    "coneTotalMedianMs": null,
+    "cameraStopTraceSpanMs": 622.349427,
+    "scope": "Sequential indoor 60s smoke runs; not full RecordingService stop or long commute validation"
+  },
+  {
+    "run": "enabled-60s",
+    "vehicleRecords": 58,
+    "vehicleMedianMs": 417.293307,
+    "video": {
+      "frames": 896,
+      "spanSeconds": 59.72303333333333,
+      "maxGapSeconds": 0.1333111111111111,
+      "gapsOver200ms": 0
+    },
+    "coneRecords": 20,
+    "coneAdditionalMedianMs": 109.11747399999999,
+    "coneTotalMedianMs": 536.577447,
+    "cameraStopTraceSpanMs": 692.971875,
+    "scope": "Sequential indoor 60s smoke runs; not full RecordingService stop or long commute validation"
+  }
+]

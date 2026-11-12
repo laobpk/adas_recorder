@@ -1,0 +1,518 @@
+{
+  "changes": [
+    {
+      "scene": "day",
+      "time": 541.5149555555555,
+      "objectIndex": 1,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.3577855811262535,
+        "right": 0.5660625419854199,
+        "polygonIds": [
+          3,
+          2
+        ],
+        "y": 0.658089
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1802.265111111111,
+      "objectIndex": 0,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4656610014400576,
+        "right": 0.5684260581755346,
+        "polygonIds": [
+          5,
+          2
+        ],
+        "y": 0.62203
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1802.4650777777779,
+      "objectIndex": 0,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4618814799481604,
+        "right": 0.5734043595782978,
+        "polygonIds": [
+          3,
+          2
+        ],
+        "y": 0.627749
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1802.865011111111,
+      "objectIndex": 0,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4442841626849064,
+        "right": 0.6060800346348268,
+        "polygonIds": [
+          3,
+          2
+        ],
+        "y": 0.648259
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1804.4647333333332,
+      "objectIndex": 1,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.42337405534000006,
+        "right": 0.5304381275829793,
+        "polygonIds": [
+          3,
+          4
+        ],
+        "y": 0.612826
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1805.0646333333334,
+      "objectIndex": 1,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.3938005970300371,
+        "right": 0.5649200140997179,
+        "polygonIds": [
+          2,
+          4
+        ],
+        "y": 0.638262
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1805.6645222222223,
+      "objectIndex": 0,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4130466424150995,
+        "right": 0.5440843557848901,
+        "polygonIds": [
+          2,
+          4
+        ],
+        "y": 0.61941
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1806.4643888888888,
+      "objectIndex": 0,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.37441724682025435,
+        "right": 0.601605301766228,
+        "polygonIds": [
+          3,
+          2
+        ],
+        "y": 0.676177
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1806.6643555555556,
+      "objectIndex": 0,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.34252681455057193,
+        "right": 0.6394561968464252,
+        "polygonIds": [
+          2,
+          1
+        ],
+        "y": 0.714239
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1808.8639777777778,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4216282062099224,
+        "right": 0.5366125746768706,
+        "polygonIds": [
+          3,
+          2
+        ],
+        "y": 0.608197
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1809.8638,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4132829034165909,
+        "right": 0.5408577632668423,
+        "polygonIds": [
+          2,
+          6
+        ],
+        "y": 0.61407
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1810.6636666666666,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.40334912500000003,
+        "right": 0.542298649110807,
+        "polygonIds": [
+          2,
+          0
+        ],
+        "y": 0.620379
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1811.0636,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.39713637407952873,
+        "right": 0.5442429210526316,
+        "polygonIds": [
+          3,
+          2
+        ],
+        "y": 0.624561
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1811.0636,
+      "objectIndex": 1,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.34176410583846056,
+        "right": 0.593484209180918,
+        "polygonIds": [
+          3,
+          2
+        ],
+        "y": 0.672033
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1811.2635555555555,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.396871125,
+        "right": 0.5426478483484835,
+        "polygonIds": [
+          3,
+          2
+        ],
+        "y": 0.623616
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1811.6634888888889,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.3940444484626336,
+        "right": 0.5416060144000678,
+        "polygonIds": [
+          2,
+          4
+        ],
+        "y": 0.624538
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1811.8634555555554,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.391168183994528,
+        "right": 0.5406632901966729,
+        "polygonIds": [
+          3,
+          2
+        ],
+        "y": 0.625995
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1813.0632555555555,
+      "objectIndex": 2,
+      "old": "right_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.25581854194012904,
+        "right": 0.7667671763117632,
+        "polygonIds": [
+          1,
+          4
+        ],
+        "y": 0.735106
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1814.8629444444443,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.426563,
+        "right": 0.5282028095040292,
+        "polygonIds": [
+          7,
+          4
+        ],
+        "y": 0.656717
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1815.0629,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.41623376832090514,
+        "right": 0.5260556681352213,
+        "polygonIds": [
+          7,
+          3
+        ],
+        "y": 0.66572
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1816.2627,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4862839949600733,
+        "right": 0.705811947357594,
+        "polygonIds": [
+          4,
+          1
+        ],
+        "y": 0.692333
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1816.4626666666666,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.475,
+        "right": 0.7158764408524732,
+        "polygonIds": [
+          4,
+          0
+        ],
+        "y": 0.698462
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1816.862588888889,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.45,
+        "right": 0.6766891143911441,
+        "polygonIds": [
+          4,
+          1
+        ],
+        "y": 0.683764
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1817.2625222222223,
+      "objectIndex": 0,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4235973107247003,
+        "right": 0.6605383140748741,
+        "polygonIds": [
+          3,
+          1
+        ],
+        "y": 0.684712
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1828.4605888888889,
+      "objectIndex": 3,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.46800475,
+        "right": 0.563604481699268,
+        "polygonIds": [
+          5,
+          0
+        ],
+        "y": 0.61626
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1829.0604888888888,
+      "objectIndex": 0,
+      "old": "inside_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4411362715982722,
+        "right": 0.5373489784017278,
+        "polygonIds": [
+          7,
+          0
+        ],
+        "y": 0.61298
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1829.0604888888888,
+      "objectIndex": 1,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.44375,
+        "right": 0.5308952358094323,
+        "polygonIds": [
+          7,
+          0
+        ],
+        "y": 0.607387
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1829.2604555555556,
+      "objectIndex": 0,
+      "old": "inside_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.43194389444884446,
+        "right": 0.5279844517145171,
+        "polygonIds": [
+          4,
+          0
+        ],
+        "y": 0.611833
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1829.2604555555556,
+      "objectIndex": 1,
+      "old": "left_of_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4342773507811938,
+        "right": 0.520312,
+        "polygonIds": [
+          4,
+          0
+        ],
+        "y": 0.604919
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1829.4604222222222,
+      "objectIndex": 0,
+      "old": "inside_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.4242693145876726,
+        "right": 0.525345615083957,
+        "polygonIds": [
+          5,
+          0
+        ],
+        "y": 0.611364
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1829.660388888889,
+      "objectIndex": 0,
+      "old": "inside_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.41435608617392283,
+        "right": 0.5255843282937367,
+        "polygonIds": [
+          2,
+          0
+        ],
+        "y": 0.616145
+      }
+    },
+    {
+      "scene": "night",
+      "time": 1829.8603555555555,
+      "objectIndex": 0,
+      "old": "inside_pair",
+      "new": "unknown",
+      "rejectedPair": {
+        "left": 0.41198181250000004,
+        "right": 0.517180191503915,
+        "polygonIds": [
+          3,
+          0
+        ],
+        "y": 0.61481
+      }
+    }
+  ],
+  "removed": 32,
+  "added": 0
+}

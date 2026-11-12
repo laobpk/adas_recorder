@@ -1,0 +1,102 @@
+{
+  "summary": {
+    "corridorFrames": 24,
+    "leadTruthFrames": 15,
+    "phoneLeadAgrees": 14,
+    "phoneNoInsideBox": 0,
+    "differentLead": 1,
+    "truthLeadBoxes": 18
+  },
+  "frames": [
+    {
+      "sample": "1103am-02",
+      "truthLeadBottom": 0.494,
+      "result": "agree",
+      "phoneLeadIoU": 0.779
+    },
+    {
+      "sample": "1103am-05",
+      "truthLeadBottom": 0.598,
+      "result": "agree",
+      "phoneLeadIoU": 0.868
+    },
+    {
+      "sample": "1103am-06",
+      "truthLeadBottom": 0.528,
+      "result": "agree",
+      "phoneLeadIoU": 0.843
+    },
+    {
+      "sample": "1103am-10",
+      "truthLeadBottom": 0.498,
+      "result": "agree",
+      "phoneLeadIoU": 0.912
+    },
+    {
+      "sample": "1104am-02",
+      "truthLeadBottom": 0.614,
+      "result": "agree",
+      "phoneLeadIoU": 0.877
+    },
+    {
+      "sample": "1104am-03",
+      "truthLeadBottom": 0.528,
+      "result": "agree",
+      "phoneLeadIoU": 0.569
+    },
+    {
+      "sample": "1104am-04",
+      "truthLeadBottom": 0.588,
+      "result": "agree",
+      "phoneLeadIoU": 0.904
+    },
+    {
+      "sample": "1104am-05",
+      "truthLeadBottom": 0.695,
+      "result": "agree",
+      "phoneLeadIoU": 0.932
+    },
+    {
+      "sample": "1104am-06",
+      "truthLeadBottom": 0.584,
+      "result": "agree",
+      "phoneLeadIoU": 0.904
+    },
+    {
+      "sample": "1104am-07",
+      "truthLeadBottom": 0.575,
+      "result": "agree",
+      "phoneLeadIoU": 0.821
+    },
+    {
+      "sample": "1103pm-04",
+      "truthLeadBottom": 0.535,
+      "result": "different",
+      "phoneLeadIoU": 0.082
+    },
+    {
+      "sample": "1103pm-05",
+      "truthLeadBottom": 0.528,
+      "result": "agree",
+      "phoneLeadIoU": 0.855
+    },
+    {
+      "sample": "1103pm-06",
+      "truthLeadBottom": 0.527,
+      "result": "agree",
+      "phoneLeadIoU": 0.866
+    },
+    {
+      "sample": "1103pm-07",
+      "truthLeadBottom": 0.538,
+      "result": "agree",
+      "phoneLeadIoU": 0.872
+    },
+    {
+      "sample": "1103pm-09",
+      "truthLeadBottom": 0.552,
+      "result": "agree",
+      "phoneLeadIoU": 0.812
+    }
+  ]
+}

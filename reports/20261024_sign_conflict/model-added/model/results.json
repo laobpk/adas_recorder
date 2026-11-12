@@ -1,0 +1,109 @@
+{
+  "modelSha256": "08586b55e8761ba257035a4c1fcd12aeec5ae5206eb737f4fe16029e64c01854",
+  "modelMetadata": {
+    "stride": "32",
+    "onnx.infer": "onnxruntime.quant",
+    "date": "2026-06-21T11:08:28.051320",
+    "description": "Ultralytics best model trained on /content/drive/MyDrive/VTSR/YOLO_Dataset/Vietnam-Traffic-Sign-3/data.yaml",
+    "author": "Ultralytics",
+    "version": "8.4.72",
+    "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+    "docs": "https://docs.ultralytics.com",
+    "task": "detect",
+    "batch": "1",
+    "imgsz": "[640, 640]",
+    "names": "{0: 'DP-135', 1: 'P-102', 2: 'P-103a', 3: 'P-103b', 4: 'P-103c', 5: 'P-104', 6: 'P-106a', 7: 'P-106b', 8: 'P-107a', 9: 'P-112', 10: 'P-115', 11: 'P-117', 12: 'P-123a', 13: 'P-123b', 14: 'P-124a', 15: 'P-124b', 16: 'P-124c', 17: 'P-127', 18: 'P-128', 19: 'P-130', 20: 'P-131a', 21: 'P-137', 22: 'P-245a', 23: 'R-301c', 24: 'R-301d', 25: 'R-301e', 26: 'R-302a', 27: 'R-302b', 28: 'R-303', 29: 'R-407a', 30: 'R-409', 31: 'R-425', 32: 'R-434', 33: 'S-509a', 34: 'W-201a', 35: 'W-201b', 36: 'W-202a', 37: 'W-202b', 38: 'W-203b', 39: 'W-203c', 40: 'W-205a', 41: 'W-205b', 42: 'W-205d', 43: 'W-207a', 44: 'W-207b', 45: 'W-207c', 46: 'W-208', 47: 'W-209', 48: 'W-210', 49: 'W-219', 50: 'W-224', 51: 'W-225', 52: 'W-227', 53: 'W-233', 54: 'W-235', 55: 'W-245a'}",
+    "args": "{'data': None, 'batch': 1, 'fraction': 1.0, 'half': False, 'int8': False, 'dynamic': False, 'simplify': True, 'opset': 12, 'nms': False}",
+    "channels": "3",
+    "end2end": "False"
+  },
+  "onnxruntime": "1.31.0",
+  "inputs": [
+    {
+      "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_sign_conflict\\model-added\\candidates.json",
+      "sha256": "5ea87089efc2e8652d5d85dee8cb810965fb655e702867691f0995f81002ae4d"
+    }
+  ],
+  "confidenceThreshold": 0.25,
+  "nmsIoU": 0.45,
+  "matchIoU": 0.3,
+  "scope": "Cross-domain development samples; no exhaustive truth, not production",
+  "uniqueInferences": 2,
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-00",
+      "sessionId": "20261022_073907",
+      "time": 2131.0406444444443,
+      "imageSha256": "b3aca870f8581f63b2982e21f9da8de0b1df19a8eac1589a1ee3b5b7ef36d05c",
+      "candidateBox": [
+        0.7493813633918762,
+        0.3394005596637726,
+        0.8025091886520386,
+        0.4277201294898987
+      ],
+      "mode": "full",
+      "cropPixels": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "predictions": [
+        {
+          "box": [
+            0.7493813633918762,
+            0.3394005596637726,
+            0.8025091886520386,
+            0.4277201294898987
+          ],
+          "score": 0.3999304175376892,
+          "modelClass": "P-127"
+        }
+      ],
+      "matches": [
+        {
+          "box": [
+            0.7493813633918762,
+            0.3394005596637726,
+            0.8025091886520386,
+            0.4277201294898987
+          ],
+          "score": 0.3999304175376892,
+          "modelClass": "P-127",
+          "overlap": 1.0
+        }
+      ],
+      "inferenceSeconds": 0.2583998999907635,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-00",
+      "sessionId": "20261022_073907",
+      "time": 2131.0406444444443,
+      "imageSha256": "b3aca870f8581f63b2982e21f9da8de0b1df19a8eac1589a1ee3b5b7ef36d05c",
+      "candidateBox": [
+        0.7493813633918762,
+        0.3394005596637726,
+        0.8025091886520386,
+        0.4277201294898987
+      ],
+      "mode": "context",
+      "cropPixels": [
+        857,
+        148,
+        1130,
+        404
+      ],
+      "predictions": [],
+      "matches": [],
+      "inferenceSeconds": 0.2119111000065459,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    }
+  ]
+}

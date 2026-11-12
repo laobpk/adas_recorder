@@ -1,0 +1,59 @@
+[
+  {
+    "case": "day",
+    "output": "det_out",
+    "maxAbsError": 0.00038909912109375,
+    "boxes": 13,
+    "maxBoxError": 0.0
+  },
+  {
+    "case": "day",
+    "output": "drive_area_seg",
+    "maxAbsError": 1.2934207916259766e-05,
+    "maskDisagreement": 0
+  },
+  {
+    "case": "day",
+    "output": "lane_line_seg",
+    "maxAbsError": 1.1444091796875e-05,
+    "maskDisagreement": 0
+  },
+  {
+    "case": "night",
+    "output": "det_out",
+    "maxAbsError": 0.000762939453125,
+    "boxes": 4,
+    "maxBoxError": 0.0
+  },
+  {
+    "case": "night",
+    "output": "drive_area_seg",
+    "maxAbsError": 7.987022399902344e-06,
+    "maskDisagreement": 0
+  },
+  {
+    "case": "night",
+    "output": "lane_line_seg",
+    "maxAbsError": 1.4066696166992188e-05,
+    "maskDisagreement": 0
+  },
+  {
+    "case": "occlusion",
+    "output": "det_out",
+    "maxAbsError": 0.000644683837890625,
+    "boxes": 4,
+    "maxBoxError": 0.0
+  },
+  {
+    "case": "occlusion",
+    "output": "drive_area_seg",
+    "maxAbsError": 5.841255187988281e-06,
+    "maskDisagreement": 0
+  },
+  {
+    "case": "occlusion",
+    "output": "lane_line_seg",
+    "maxAbsError": 7.748603820800781e-06,
+    "maskDisagreement": 0
+  }
+]

@@ -1,0 +1,271 @@
+{
+  "inputSha256": "2ffb487e41a5ef0c030f405715aacf29eee88ae957d68dc60bf81990b84df535",
+  "scope": "OCR only; no sign semantics or effective speed limit",
+  "versions": {
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.31.0",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "modelHashes": {
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+  },
+  "rows": [
+    {
+      "caseId": "frame-01-candidate-00",
+      "sessionId": "20261023_073854",
+      "time": 1749.5101444444444,
+      "imageSha256": "3e37584aa717c4d0d4f161be74c92d6ae2fffe7fd71c98350e88c7e57cf6afd3",
+      "candidatePixels": [
+        658,
+        358,
+        682,
+        380
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        658,
+        358,
+        682,
+        402
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.414655299995502,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.374793300004967,
+          "readings": [
+            {
+              "text": "01",
+              "score": 0.58234,
+              "integerReading": 1,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                23.75,
+                0.0
+              ],
+              [
+                23.75,
+                43.75
+              ],
+              [
+                0.0,
+                43.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 1.0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "frame-02-candidate-01",
+      "sessionId": "20261023_073854",
+      "time": 1750.0433777777778,
+      "imageSha256": "6629ad73d336e4adf2446dff299724fcdc37f29e6d61b8db32bf7ab40c124093",
+      "candidatePixels": [
+        714,
+        342,
+        744,
+        373
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        714,
+        342,
+        744,
+        404
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.2602513000019826,
+          "readings": [
+            {
+              "text": "18",
+              "score": 0.71508,
+              "integerReading": 18,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                29.0,
+                0.0
+              ],
+              [
+                29.0,
+                61.0
+              ],
+              [
+                0.0,
+                61.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.22448979999899166,
+          "readings": [
+            {
+              "text": "18",
+              "score": 0.73508,
+              "integerReading": 18,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                29.75,
+                0.0
+              ],
+              [
+                29.75,
+                61.75
+              ],
+              [
+                0.0,
+                61.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 1.0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "frame-03-candidate-02",
+      "sessionId": "20261023_073854",
+      "time": 1750.5099666666667,
+      "imageSha256": "4b431c794bde1f7f67da68cabbe0dc2caefcfeed5ba2059b2da32207a5a4f670",
+      "candidatePixels": [
+        818,
+        310,
+        864,
+        356
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        818,
+        310,
+        864,
+        402
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.20140130000072531,
+          "readings": [
+            {
+              "text": "80",
+              "score": 0.99782,
+              "integerReading": 80,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                1.0
+              ],
+              [
+                45.0,
+                0.0
+              ],
+              [
+                45.0,
+                40.0
+              ],
+              [
+                0.0,
+                43.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.19588750000548316,
+          "readings": [
+            {
+              "text": "80",
+              "score": 0.9945,
+              "integerReading": 80,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                45.75,
+                0.0
+              ],
+              [
+                45.75,
+                42.0
+              ],
+              [
+                0.0,
+                42.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 1.0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "modelSha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+  "runtime": "1.20.1",
+  "cases": [
+    {
+      "name": "day",
+      "session": "20261022_073907",
+      "time": 539.0487111111111,
+      "inputSha256": "5e0ce338cfb7e22803ac1677dcb27919d12b5e2a83c079a45a275ab1d33a1558",
+      "outputs": [
+        {
+          "name": "det_out",
+          "shape": [
+            1,
+            25200,
+            6
+          ]
+        },
+        {
+          "name": "drive_area_seg",
+          "shape": [
+            1,
+            2,
+            640,
+            640
+          ]
+        },
+        {
+          "name": "lane_line_seg",
+          "shape": [
+            1,
+            2,
+            640,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "name": "night",
+      "session": "20261020_202922",
+      "time": 1800.065488888889,
+      "inputSha256": "f1609b69bedd4f87f6ddcd6ec3f212cbb59910f8c69541dfdb3b7ce5d09eb46e",
+      "outputs": [
+        {
+          "name": "det_out",
+          "shape": [
+            1,
+            25200,
+            6
+          ]
+        },
+        {
+          "name": "drive_area_seg",
+          "shape": [
+            1,
+            2,
+            640,
+            640
+          ]
+        },
+        {
+          "name": "lane_line_seg",
+          "shape": [
+            1,
+            2,
+            640,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "name": "occlusion",
+      "session": "20261021_073437",
+      "time": 2125.4606777777776,
+      "inputSha256": "234bf47a860f089c349d5a2ef63311e0cf24759df3d0700953cf2d4cd97e1da8",
+      "outputs": [
+        {
+          "name": "det_out",
+          "shape": [
+            1,
+            25200,
+            6
+          ]
+        },
+        {
+          "name": "drive_area_seg",
+          "shape": [
+            1,
+            2,
+            640,
+            640
+          ]
+        },
+        {
+          "name": "lane_line_seg",
+          "shape": [
+            1,
+            2,
+            640,
+            640
+          ]
+        }
+      ]
+    }
+  ]
+}

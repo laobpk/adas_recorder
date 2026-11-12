@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "before": "20261031_175639",
+  "after": "20261031_175639",
+  "rows": [
+    {
+      "metric": "sessionSeconds",
+      "before": 2409.318475487,
+      "after": 2409.318475487,
+      "difference": 0.0
+    },
+    {
+      "metric": "videoSpanSeconds",
+      "before": 2342.953466666667,
+      "after": 2342.953466666667,
+      "difference": 0.0
+    },
+    {
+      "metric": "batteryPeakC",
+      "before": 47.3,
+      "after": 47.3,
+      "difference": 0.0
+    },
+    {
+      "metric": "analysisMedianMs",
+      "before": 876.105104,
+      "after": 876.105104,
+      "difference": 0.0
+    },
+    {
+      "metric": "analysisIntervalMs",
+      "before": null,
+      "after": null,
+      "difference": null
+    },
+    {
+      "metric": "videoGapsPerMinute",
+      "before": 20.5381799871854,
+      "after": 20.5381799871854,
+      "difference": 0.0
+    },
+    {
+      "metric": "maxVideoGapSeconds",
+      "before": 0.7332111111111317,
+      "after": 0.7332111111111317,
+      "difference": 0.0
+    },
+    {
+      "metric": "stopSaveMs",
+      "before": null,
+      "after": null,
+      "difference": null
+    }
+  ],
+  "conditions": [
+    "analysisIntervalMs: unknown",
+    "Ambient conditions, cooling installation, initial chip temperature, camera settings and driving scenes are not controlled by these reports"
+  ],
+  "conclusion": "Descriptive comparison only; no cooling benefit or reliability verdict",
+  "sources": [
+    [
+      {
+        "name": "session.json",
+        "bytes": 2126,
+        "sha256": "5522e542344b947e32198480fe9c6b4d7dd37a1a6d08529da151e4479d3b1d0a",
+        "mtimeNs": 1793443009000000000
+      },
+      {
+        "name": "camera_timestamps.csv",
+        "bytes": 2824482,
+        "sha256": "bcb40424c4fe194ec6974b0d787b60928ce6d63475ef1e6b552c5eb9c5bd0a74",
+        "mtimeNs": 1793443009000000000
+      },
+      {
+        "name": "health.csv",
+        "bytes": 206988,
+        "sha256": "9d8785f1bcf10ab7ea5125a128ff6443dd64b8375c50397cd2e4bf8e342ca482",
+        "mtimeNs": 1793443009000000000
+      },
+      {
+        "name": "perception.jsonl",
+        "bytes": 530654,
+        "sha256": "e26d23c5186d3009c54b840cafc1c3e9ca4385e104b022818f26e47e6ba98c6f",
+        "mtimeNs": 1793442946000000000
+      },
+      {
+        "name": "camera.mp4",
+        "bytes": 877384711,
+        "sha256": "9c2a0bb782c51fa217913f53d60814432cd80cfd1570ae76f8d19bad5977b67d",
+        "mtimeNs": 1793443009000000000
+      }
+    ],
+    [
+      {
+        "name": "session.json",
+        "bytes": 2126,
+        "sha256": "5522e542344b947e32198480fe9c6b4d7dd37a1a6d08529da151e4479d3b1d0a",
+        "mtimeNs": 1793443009000000000
+      },
+      {
+        "name": "camera_timestamps.csv",
+        "bytes": 2824482,
+        "sha256": "bcb40424c4fe194ec6974b0d787b60928ce6d63475ef1e6b552c5eb9c5bd0a74",
+        "mtimeNs": 1793443009000000000
+      },
+      {
+        "name": "health.csv",
+        "bytes": 206988,
+        "sha256": "9d8785f1bcf10ab7ea5125a128ff6443dd64b8375c50397cd2e4bf8e342ca482",
+        "mtimeNs": 1793443009000000000
+      },
+      {
+        "name": "perception.jsonl",
+        "bytes": 530654,
+        "sha256": "e26d23c5186d3009c54b840cafc1c3e9ca4385e104b022818f26e47e6ba98c6f",
+        "mtimeNs": 1793442946000000000
+      },
+      {
+        "name": "camera.mp4",
+        "bytes": 877384711,
+        "sha256": "9c2a0bb782c51fa217913f53d60814432cd80cfd1570ae76f8d19bad5977b67d",
+        "mtimeNs": 1793443009000000000
+      }
+    ]
+  ]
+}

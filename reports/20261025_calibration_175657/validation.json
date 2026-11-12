@@ -1,0 +1,349 @@
+{
+  "session": "20261025_175657",
+  "sourceFitSha256": "75de7337b83b0b83fd1f1fbbe3a2aee4a6387ea50cb3b8e2589d2bb74349fed9",
+  "intrinsicsRefitted": false,
+  "decodedFrames": 1852,
+  "sampled": 62,
+  "found": 28,
+  "distinct": 27,
+  "frames": [
+    {
+      "time": 0.0,
+      "found": false
+    },
+    {
+      "time": 2.066311111111111,
+      "found": false
+    },
+    {
+      "time": 4.065966666666666,
+      "found": false
+    },
+    {
+      "time": 6.065622222222222,
+      "found": false
+    },
+    {
+      "time": 8.065277777777778,
+      "found": false
+    },
+    {
+      "time": 10.064933333333334,
+      "found": false
+    },
+    {
+      "time": 12.064588888888888,
+      "found": false
+    },
+    {
+      "time": 14.064244444444444,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.36294296383857727
+    },
+    {
+      "time": 16.0639,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.2559300661087036
+    },
+    {
+      "time": 18.063555555555556,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.2569604516029358
+    },
+    {
+      "time": 20.0632,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.41707050800323486
+    },
+    {
+      "time": 22.062855555555554,
+      "found": false
+    },
+    {
+      "time": 24.06251111111111,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.23252856731414795
+    },
+    {
+      "time": 26.062166666666666,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.2215527445077896
+    },
+    {
+      "time": 28.061822222222222,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.3255607783794403
+    },
+    {
+      "time": 30.061477777777778,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.3369310796260834
+    },
+    {
+      "time": 32.06113333333333,
+      "found": false
+    },
+    {
+      "time": 34.06078888888889,
+      "found": false
+    },
+    {
+      "time": 36.06044444444444,
+      "found": false
+    },
+    {
+      "time": 38.0601,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.2516452670097351
+    },
+    {
+      "time": 40.059755555555554,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.36278098821640015
+    },
+    {
+      "time": 42.05941111111111,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.6195695996284485
+    },
+    {
+      "time": 44.059066666666666,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.3565213978290558
+    },
+    {
+      "time": 46.05872222222222,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.1887635439634323
+    },
+    {
+      "time": 48.05837777777778,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.6135384440422058
+    },
+    {
+      "time": 50.058033333333334,
+      "found": true,
+      "distinct": false,
+      "poseSolved": true,
+      "rmsPx": 0.3038640022277832
+    },
+    {
+      "time": 52.05768888888889,
+      "found": false
+    },
+    {
+      "time": 54.057344444444446,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.6413292288780212
+    },
+    {
+      "time": 56.05698888888889,
+      "found": false
+    },
+    {
+      "time": 58.056644444444444,
+      "found": false
+    },
+    {
+      "time": 60.0563,
+      "found": false
+    },
+    {
+      "time": 62.055955555555556,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.30293598771095276
+    },
+    {
+      "time": 64.0556111111111,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.26830625534057617
+    },
+    {
+      "time": 66.05526666666667,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 1.0084936618804932
+    },
+    {
+      "time": 68.05492222222222,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.5172155499458313
+    },
+    {
+      "time": 70.05457777777778,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.22850662469863892
+    },
+    {
+      "time": 72.05423333333333,
+      "found": false
+    },
+    {
+      "time": 74.05388888888889,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.309569388628006
+    },
+    {
+      "time": 76.05354444444444,
+      "found": false
+    },
+    {
+      "time": 78.0532,
+      "found": false
+    },
+    {
+      "time": 80.05285555555555,
+      "found": false
+    },
+    {
+      "time": 82.05251111111112,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 1.0960450172424316
+    },
+    {
+      "time": 84.05216666666666,
+      "found": false
+    },
+    {
+      "time": 86.05182222222223,
+      "found": false
+    },
+    {
+      "time": 88.05147777777778,
+      "found": false
+    },
+    {
+      "time": 90.05113333333334,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 3.162322759628296
+    },
+    {
+      "time": 92.05078888888889,
+      "found": false
+    },
+    {
+      "time": 94.05044444444444,
+      "found": false
+    },
+    {
+      "time": 96.0500888888889,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 1.0008656978607178
+    },
+    {
+      "time": 98.04974444444444,
+      "found": false
+    },
+    {
+      "time": 100.0494,
+      "found": false
+    },
+    {
+      "time": 102.04905555555555,
+      "found": false
+    },
+    {
+      "time": 104.04871111111112,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 1.4100537300109863
+    },
+    {
+      "time": 106.04836666666667,
+      "found": false
+    },
+    {
+      "time": 108.04802222222222,
+      "found": false
+    },
+    {
+      "time": 110.04767777777778,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 2.785470962524414
+    },
+    {
+      "time": 112.04733333333333,
+      "found": false
+    },
+    {
+      "time": 114.04698888888889,
+      "found": true,
+      "distinct": true,
+      "poseSolved": true,
+      "rmsPx": 0.29716676473617554
+    },
+    {
+      "time": 116.04664444444444,
+      "found": false
+    },
+    {
+      "time": 118.0463,
+      "found": false
+    },
+    {
+      "time": 120.04595555555555,
+      "found": false
+    },
+    {
+      "time": 122.04561111111111,
+      "found": false
+    }
+  ],
+  "medianErrorPx": 0.3565213978290558,
+  "p95ErrorPx": 2.3728457927703848,
+  "maxErrorPx": 3.162322759628296,
+  "over1_5Px": 2,
+  "coverageFraction": 0.5976062343111905,
+  "centroidGridCells": 9
+}

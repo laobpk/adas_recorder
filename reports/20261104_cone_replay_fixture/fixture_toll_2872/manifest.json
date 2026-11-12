@@ -1,0 +1,49 @@
+{
+  "fixture": true,
+  "note": "Not a phone recording. Clip re-encoded from real footage; cone boxes are real model output on the decoded clip frames; cadence/timestamps synthesized.",
+  "sourceSession": "20261104_073801",
+  "sourceVideoSha256": "7876db3dc26014d78dd6954981fc40881cc36a7f3c0936a1fa6ff7ac7fdbc547",
+  "sourceRangeSeconds": [
+    2866.0,
+    2882.0
+  ],
+  "clipSeconds": 15.933,
+  "clipFrames": 240,
+  "clipSha256": "7ab4cb9c5ccd3f45e0d423857690fe34a2df89483037946d32358712405d1cae",
+  "imageSize": [
+    1280,
+    720
+  ],
+  "model": "models\\coneslayer-experiment\\coneslayer-simplified.onnx",
+  "modelSha256": "67c8dd8922fa793a0577297c8936de1fc5decaebfb7c79c1f9a7aa1542f93faf",
+  "threshold": 0.54,
+  "sampleStepSeconds": 3.2,
+  "samples": [
+    {
+      "sourceSeconds": 1.0,
+      "boxes": 2
+    },
+    {
+      "sourceSeconds": 4.2,
+      "boxes": 2
+    },
+    {
+      "sourceSeconds": 7.4,
+      "boxes": 2
+    },
+    {
+      "sourceSeconds": 10.6,
+      "boxes": 1
+    },
+    {
+      "sourceSeconds": 13.8,
+      "boxes": 0
+    }
+  ],
+  "limits": [
+    "orange cones only",
+    "no clearance or accuracy claim",
+    "not phone timing",
+    "single scene, not an independent validation set"
+  ]
+}

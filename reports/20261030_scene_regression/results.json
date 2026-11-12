@@ -1,0 +1,105 @@
+{
+  "cases": [
+    {
+      "name": "day",
+      "role": "development_regression",
+      "passed": true,
+      "aligned": true,
+      "changedCoreFrames": 0,
+      "frames": 13,
+      "objects": 143,
+      "laneCandidateFrames": 13,
+      "roadFrames": 13,
+      "sameTimeEvidence": true,
+      "roadSupport": {
+        "unknown": 126,
+        "below_only": 15,
+        "not_evaluated": 2
+      },
+      "evidenceItems": 143,
+      "accuracy": "not_measured_no_ground_truth",
+      "runId": "2359db69-da21-4a6d-8171-44cc52c1af48",
+      "timing": {
+        "sampleCount": 13,
+        "sampleMeanMs": 359.30769230769175,
+        "sampleP50Ms": 375.0,
+        "sampleP95Ms": 403.0000000000086,
+        "scope": "RGB conversion + inference + evidence; elapsedSeconds includes initialization and decode, excludes final JSON write"
+      },
+      "elapsedSeconds": 5.42,
+      "modelSha256": {
+        "yolop-640.onnx": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+        "yolox.onnx": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063"
+      }
+    },
+    {
+      "name": "night",
+      "role": "development_regression",
+      "passed": true,
+      "aligned": true,
+      "changedCoreFrames": 0,
+      "frames": 150,
+      "objects": 1110,
+      "laneCandidateFrames": 150,
+      "roadFrames": 150,
+      "sameTimeEvidence": true,
+      "roadSupport": {
+        "below_only": 130,
+        "unknown": 977,
+        "not_evaluated": 1,
+        "direct": 2
+      },
+      "evidenceItems": 1110,
+      "accuracy": "not_measured_no_ground_truth",
+      "runId": "863cb184-2ad4-487d-8328-5bb9a236b8f6",
+      "timing": {
+        "sampleCount": 150,
+        "sampleMeanMs": 379.79333333333255,
+        "sampleP50Ms": 375.0,
+        "sampleP95Ms": 452.99999999997453,
+        "scope": "RGB conversion + inference + evidence; elapsedSeconds includes initialization and decode, excludes final JSON write"
+      },
+      "elapsedSeconds": 58.78,
+      "modelSha256": {
+        "yolop-640.onnx": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+        "yolox.onnx": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063"
+      }
+    },
+    {
+      "name": "occlusion",
+      "role": "development_regression",
+      "passed": true,
+      "aligned": true,
+      "changedCoreFrames": 0,
+      "frames": 6,
+      "objects": 27,
+      "laneCandidateFrames": 6,
+      "roadFrames": 6,
+      "sameTimeEvidence": true,
+      "roadSupport": {
+        "below_only": 3,
+        "unknown": 24
+      },
+      "evidenceItems": 27,
+      "accuracy": "not_measured_no_ground_truth",
+      "runId": "f64537fc-9a0b-4aca-96aa-d59ce03f0600",
+      "timing": {
+        "sampleCount": 6,
+        "sampleMeanMs": 335.83333333333104,
+        "sampleP50Ms": 335.9999999999559,
+        "sampleP95Ms": 355.2500000000407,
+        "scope": "RGB conversion + inference + evidence; elapsedSeconds includes initialization and decode, excludes final JSON write"
+      },
+      "elapsedSeconds": 2.16,
+      "modelSha256": {
+        "yolop-640.onnx": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+        "yolox.onnx": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063"
+      }
+    }
+  ],
+  "gaps": [
+    "独立验收集",
+    "城市交通灯状态真值",
+    "车型分档及连续降速标牌"
+  ]
+}

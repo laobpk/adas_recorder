@@ -1,0 +1,65 @@
+{
+  "session": "20261106_073531",
+  "time": 341.0,
+  "side": "right",
+  "clicked": [
+    [
+      0.52167,
+      0.51169
+    ],
+    [
+      0.6225,
+      0.71762
+    ]
+  ],
+  "snapped": [
+    [
+      0.515625,
+      0.51169
+    ],
+    [
+      0.6225,
+      0.71762
+    ]
+  ],
+  "snapInfo": [
+    {
+      "clicked": [
+        0.52167,
+        0.51169
+      ],
+      "snapped": [
+        0.515625,
+        0.51169
+      ],
+      "runWidth": 0.0094,
+      "row": 0.5
+    },
+    {
+      "clicked": [
+        0.6225,
+        0.71762
+      ],
+      "snapped": [
+        0.6225,
+        0.71762
+      ],
+      "runWidth": null
+    }
+  ],
+  "clickedLine": {
+    "slope": 0.48963239935900577,
+    "intercept": 0.2711299975719903
+  },
+  "snappedLine": {
+    "slope": 0.518987034429175,
+    "intercept": 0.2500645243529354
+  },
+  "driftClickedPx": 7.0,
+  "driftSnappedPx": 3.6,
+  "snapShiftPx": [
+    -7.7,
+    0.0
+  ],
+  "image": "right-341.png"
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "requested": 208,
+    "sourceSeconds": 208.511006827,
+    "rowCount": 5,
+    "segmentCount": 12,
+    "maxNormalizedSegmentWidth": 0.10781249403953552,
+    "segmentsWiderThan8Percent": 2,
+    "note": "diagnostic width only, no filtering or ground truth"
+  },
+  {
+    "requested": 210,
+    "sourceSeconds": 209.577489483,
+    "rowCount": 6,
+    "segmentCount": 13,
+    "maxNormalizedSegmentWidth": 0.2265625,
+    "segmentsWiderThan8Percent": 1,
+    "note": "diagnostic width only, no filtering or ground truth"
+  },
+  {
+    "requested": 212,
+    "sourceSeconds": 211.643799588,
+    "rowCount": 5,
+    "segmentCount": 21,
+    "maxNormalizedSegmentWidth": 0.10312500596046448,
+    "segmentsWiderThan8Percent": 1,
+    "note": "diagnostic width only, no filtering or ground truth"
+  },
+  {
+    "requested": 335,
+    "sourceSeconds": 334.616551577,
+    "rowCount": 6,
+    "segmentCount": 20,
+    "maxNormalizedSegmentWidth": 0.06718748807907104,
+    "segmentsWiderThan8Percent": 0,
+    "note": "diagnostic width only, no filtering or ground truth"
+  },
+  {
+    "requested": 337,
+    "sourceSeconds": 336.684196253,
+    "rowCount": 6,
+    "segmentCount": 19,
+    "maxNormalizedSegmentWidth": 0.07187497615814209,
+    "segmentsWiderThan8Percent": 0,
+    "note": "diagnostic width only, no filtering or ground truth"
+  },
+  {
+    "requested": 339,
+    "sourceSeconds": 338.750506357,
+    "rowCount": 6,
+    "segmentCount": 28,
+    "maxNormalizedSegmentWidth": 0.07187503576278687,
+    "segmentsWiderThan8Percent": 0,
+    "note": "diagnostic width only, no filtering or ground truth"
+  }
+]

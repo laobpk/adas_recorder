@@ -1,0 +1,9 @@
+__pycache__/
+*.log
+desktop.png
+mobile.png
+installation-desktop.png
+installation-mobile.png
+.venv/
+materials-desktop.png
+materials-mobile.png

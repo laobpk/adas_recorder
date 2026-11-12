@@ -1,0 +1,168 @@
+{
+  "scope": "selected_visible_motor_vehicles",
+  "samples": [
+    {
+      "sessionId": "20261020_202922",
+      "sourceSignature": {
+        "videoBytes": 1028347650,
+        "videoMtimeNs": 1792511127781251600,
+        "metadataSha256": "a0623f39616e118c55b526e680680754bd16f61323a91031727d0b019e296fbb"
+      },
+      "time": 1801.8651777777777,
+      "imageSize": [
+        1280,
+        720
+      ],
+      "imageSha256": "a32bb13a3396ee71e54fe417326875e09f7b9277ebb784159d37eac6a44bd699",
+      "reviewer": "assistant_visual_review",
+      "visibility": "visible",
+      "objects": [
+        {
+          "classId": 2,
+          "box": [
+            0.4171875,
+            0.5194444444444445,
+            0.4609375,
+            0.5944444444444444
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.47578125,
+            0.5361111111111111,
+            0.496875,
+            0.5722222222222222
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.51171875,
+            0.5194444444444445,
+            0.54609375,
+            0.5819444444444445
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.5765625,
+            0.5277777777777778,
+            0.6375,
+            0.6125
+          ]
+        }
+      ]
+    },
+    {
+      "sessionId": "20261020_202922",
+      "sourceSignature": {
+        "videoBytes": 1028347650,
+        "videoMtimeNs": 1792511127781251600,
+        "metadataSha256": "a0623f39616e118c55b526e680680754bd16f61323a91031727d0b019e296fbb"
+      },
+      "time": 1802.4650777777779,
+      "imageSize": [
+        1280,
+        720
+      ],
+      "imageSha256": "fe62c1790c79f277d68453b06bcc7065a42d021c86a02406ca02e22015e9257f",
+      "reviewer": "assistant_visual_review",
+      "visibility": "visible",
+      "objects": [
+        {
+          "classId": 2,
+          "box": [
+            0.40625,
+            0.5208333333333334,
+            0.4515625,
+            0.5930555555555556
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.4734375,
+            0.5375,
+            0.4953125,
+            0.5722222222222222
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.51328125,
+            0.5138888888888888,
+            0.55078125,
+            0.5861111111111111
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.5953125,
+            0.5194444444444445,
+            0.68203125,
+            0.625
+          ]
+        }
+      ]
+    },
+    {
+      "sessionId": "20261020_202922",
+      "sourceSignature": {
+        "videoBytes": 1028347650,
+        "videoMtimeNs": 1792511127781251600,
+        "metadataSha256": "a0623f39616e118c55b526e680680754bd16f61323a91031727d0b019e296fbb"
+      },
+      "time": 1802.865011111111,
+      "imageSize": [
+        1280,
+        720
+      ],
+      "imageSha256": "62ebdfcb2bcdaf8212d5a8c69d0e71f9aea6a5dd9638d1939a08f423b620a561",
+      "reviewer": "assistant_visual_review",
+      "visibility": "visible",
+      "objects": [
+        {
+          "classId": 2,
+          "box": [
+            0.3984375,
+            0.5208333333333334,
+            0.4453125,
+            0.5916666666666667
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.4734375,
+            0.5388888888888889,
+            0.4953125,
+            0.5722222222222222
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.51171875,
+            0.5083333333333333,
+            0.55390625,
+            0.5875
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.6171875,
+            0.5083333333333333,
+            0.7390625,
+            0.6444444444444445
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": "Assistant-drawn on raw images; previously inspected model outputs; development only"
+}

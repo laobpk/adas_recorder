@@ -1,0 +1,522 @@
+{
+  "modelSha256": "08586b55e8761ba257035a4c1fcd12aeec5ae5206eb737f4fe16029e64c01854",
+  "modelMetadata": {
+    "stride": "32",
+    "onnx.infer": "onnxruntime.quant",
+    "date": "2026-06-21T11:08:28.051320",
+    "description": "Ultralytics best model trained on /content/drive/MyDrive/VTSR/YOLO_Dataset/Vietnam-Traffic-Sign-3/data.yaml",
+    "author": "Ultralytics",
+    "version": "8.4.72",
+    "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+    "docs": "https://docs.ultralytics.com",
+    "task": "detect",
+    "batch": "1",
+    "imgsz": "[640, 640]",
+    "names": "{0: 'DP-135', 1: 'P-102', 2: 'P-103a', 3: 'P-103b', 4: 'P-103c', 5: 'P-104', 6: 'P-106a', 7: 'P-106b', 8: 'P-107a', 9: 'P-112', 10: 'P-115', 11: 'P-117', 12: 'P-123a', 13: 'P-123b', 14: 'P-124a', 15: 'P-124b', 16: 'P-124c', 17: 'P-127', 18: 'P-128', 19: 'P-130', 20: 'P-131a', 21: 'P-137', 22: 'P-245a', 23: 'R-301c', 24: 'R-301d', 25: 'R-301e', 26: 'R-302a', 27: 'R-302b', 28: 'R-303', 29: 'R-407a', 30: 'R-409', 31: 'R-425', 32: 'R-434', 33: 'S-509a', 34: 'W-201a', 35: 'W-201b', 36: 'W-202a', 37: 'W-202b', 38: 'W-203b', 39: 'W-203c', 40: 'W-205a', 41: 'W-205b', 42: 'W-205d', 43: 'W-207a', 44: 'W-207b', 45: 'W-207c', 46: 'W-208', 47: 'W-209', 48: 'W-210', 49: 'W-219', 50: 'W-224', 51: 'W-225', 52: 'W-227', 53: 'W-233', 54: 'W-235', 55: 'W-245a'}",
+    "args": "{'data': None, 'batch': 1, 'fraction': 1.0, 'half': False, 'int8': False, 'dynamic': False, 'simplify': True, 'opset': 12, 'nms': False}",
+    "channels": "3",
+    "end2end": "False"
+  },
+  "onnxruntime": "1.31.0",
+  "inputs": [
+    {
+      "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261025_sign_independent\\day\\cases.json",
+      "sha256": "abea6b281f1682504725c612c7d653d7f917c8a4b49da689d5ac646df31afa27"
+    },
+    {
+      "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261025_sign_independent\\night\\cases.json",
+      "sha256": "e27651495e62b4c1a2b8cdb4693a1b2b2ab1d62d8925f184f5f947d297e0d027"
+    }
+  ],
+  "confidenceThreshold": 0.25,
+  "nmsIoU": 0.45,
+  "matchIoU": 0.3,
+  "scope": "Cross-domain development samples; no exhaustive truth, not production",
+  "uniqueInferences": 9,
+  "rows": [
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-000",
+      "sessionId": "20261022_073907",
+      "time": 540.0485333333334,
+      "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+      "candidateBox": [
+        0.48021966218948364,
+        0.348251074552536,
+        0.4965348243713379,
+        0.38135451078414917
+      ],
+      "mode": "full",
+      "cropPixels": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "predictions": [
+        {
+          "box": [
+            0.48021966218948364,
+            0.348251074552536,
+            0.4965348243713379,
+            0.38135451078414917
+          ],
+          "score": 0.5693808197975159,
+          "modelClass": "P-127"
+        },
+        {
+          "box": [
+            0.5577191114425659,
+            0.48108723759651184,
+            0.5689326524734497,
+            0.504694938659668
+          ],
+          "score": 0.290729284286499,
+          "modelClass": "P-130"
+        },
+        {
+          "box": [
+            0.6295608282089233,
+            0.35052362084388733,
+            0.6444779634475708,
+            0.38133418560028076
+          ],
+          "score": 0.2835261821746826,
+          "modelClass": "P-127"
+        }
+      ],
+      "matches": [
+        {
+          "box": [
+            0.48021966218948364,
+            0.348251074552536,
+            0.4965348243713379,
+            0.38135451078414917
+          ],
+          "score": 0.5693808197975159,
+          "modelClass": "P-127",
+          "overlap": 1.0
+        }
+      ],
+      "inferenceSeconds": 0.28105830001004506,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-000",
+      "sessionId": "20261022_073907",
+      "time": 540.0485333333334,
+      "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+      "candidateBox": [
+        0.48021966218948364,
+        0.348251074552536,
+        0.4965348243713379,
+        0.38135451078414917
+      ],
+      "mode": "context",
+      "cropPixels": [
+        561,
+        198,
+        690,
+        327
+      ],
+      "predictions": [
+        {
+          "box": [
+            0.4791333741741255,
+            0.34992406417926153,
+            0.49647110919468107,
+            0.38167069231470424
+          ],
+          "score": 0.34742945432662964,
+          "modelClass": "P-127"
+        }
+      ],
+      "matches": [
+        {
+          "box": [
+            0.4791333741741255,
+            0.34992406417926153,
+            0.49647110919468107,
+            0.38167069231470424
+          ],
+          "score": 0.34742945432662964,
+          "modelClass": "P-127",
+          "overlap": 0.8811098535715266
+        }
+      ],
+      "inferenceSeconds": 0.24534290000156034,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-001",
+      "sessionId": "20261022_073907",
+      "time": 540.0485333333334,
+      "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+      "candidateBox": [
+        0.6295608282089233,
+        0.35052362084388733,
+        0.6444779634475708,
+        0.38133418560028076
+      ],
+      "mode": "full",
+      "cropPixels": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "predictions": [
+        {
+          "box": [
+            0.48021966218948364,
+            0.348251074552536,
+            0.4965348243713379,
+            0.38135451078414917
+          ],
+          "score": 0.5693808197975159,
+          "modelClass": "P-127"
+        },
+        {
+          "box": [
+            0.5577191114425659,
+            0.48108723759651184,
+            0.5689326524734497,
+            0.504694938659668
+          ],
+          "score": 0.290729284286499,
+          "modelClass": "P-130"
+        },
+        {
+          "box": [
+            0.6295608282089233,
+            0.35052362084388733,
+            0.6444779634475708,
+            0.38133418560028076
+          ],
+          "score": 0.2835261821746826,
+          "modelClass": "P-127"
+        }
+      ],
+      "matches": [
+        {
+          "box": [
+            0.6295608282089233,
+            0.35052362084388733,
+            0.6444779634475708,
+            0.38133418560028076
+          ],
+          "score": 0.2835261821746826,
+          "modelClass": "P-127",
+          "overlap": 1.0
+        }
+      ],
+      "inferenceSeconds": 0.28105830001004506,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-001",
+      "sessionId": "20261022_073907",
+      "time": 540.0485333333334,
+      "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+      "candidateBox": [
+        0.6295608282089233,
+        0.35052362084388733,
+        0.6444779634475708,
+        0.38133418560028076
+      ],
+      "mode": "context",
+      "cropPixels": [
+        751,
+        199,
+        880,
+        328
+      ],
+      "predictions": [
+        {
+          "box": [
+            0.6305208367994055,
+            0.351784037757251,
+            0.6462331294082105,
+            0.38202883882655037
+          ],
+          "score": 0.9465250968933105,
+          "modelClass": "P-127"
+        }
+      ],
+      "matches": [
+        {
+          "box": [
+            0.6305208367994055,
+            0.351784037757251,
+            0.6462331294082105,
+            0.38202883882655037
+          ],
+          "score": 0.9465250968933105,
+          "modelClass": "P-127",
+          "overlap": 0.7895227927422663
+        }
+      ],
+      "inferenceSeconds": 0.301757399996859,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-002",
+      "sessionId": "20261022_073907",
+      "time": 1260.057388888889,
+      "imageSha256": "c10edcafe7009652a75183cd0d5193e693eae96397e152fb83730a82f4cf67dd",
+      "candidateBox": [
+        0.38774213194847107,
+        0.4304361045360565,
+        0.4218437075614929,
+        0.4604148864746094
+      ],
+      "mode": "full",
+      "cropPixels": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "predictions": [
+        {
+          "box": [
+            0.38774213194847107,
+            0.4304361045360565,
+            0.4218437075614929,
+            0.4604148864746094
+          ],
+          "score": 0.3903135657310486,
+          "modelClass": "P-127"
+        }
+      ],
+      "matches": [
+        {
+          "box": [
+            0.38774213194847107,
+            0.4304361045360565,
+            0.4218437075614929,
+            0.4604148864746094
+          ],
+          "score": 0.3903135657310486,
+          "modelClass": "P-127",
+          "overlap": 1.0
+        }
+      ],
+      "inferenceSeconds": 0.7185150000004796,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-002",
+      "sessionId": "20261022_073907",
+      "time": 1260.057388888889,
+      "imageSha256": "c10edcafe7009652a75183cd0d5193e693eae96397e152fb83730a82f4cf67dd",
+      "candidateBox": [
+        0.38774213194847107,
+        0.4304361045360565,
+        0.4218437075614929,
+        0.4604148864746094
+      ],
+      "mode": "context",
+      "cropPixels": [
+        430,
+        256,
+        606,
+        385
+      ],
+      "predictions": [],
+      "matches": [],
+      "inferenceSeconds": 0.6602609999972628,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-003",
+      "sessionId": "20261022_073907",
+      "time": 2130.0408222222222,
+      "imageSha256": "1fad6c25c9e79a8e2e0ab0e4c2675b12cef22805fde0464afe6217950a5e43e4",
+      "candidateBox": [
+        0.6585790514945984,
+        0.39902055263519287,
+        0.6902532577514648,
+        0.4590815305709839
+      ],
+      "mode": "full",
+      "cropPixels": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "predictions": [
+        {
+          "box": [
+            0.6585790514945984,
+            0.39902055263519287,
+            0.6902532577514648,
+            0.4590815305709839
+          ],
+          "score": 0.8716814517974854,
+          "modelClass": "P-127"
+        }
+      ],
+      "matches": [
+        {
+          "box": [
+            0.6585790514945984,
+            0.39902055263519287,
+            0.6902532577514648,
+            0.4590815305709839
+          ],
+          "score": 0.8716814517974854,
+          "modelClass": "P-127",
+          "overlap": 1.0
+        }
+      ],
+      "inferenceSeconds": 0.4867727999953786,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 0,
+      "caseId": "model-candidate-003",
+      "sessionId": "20261022_073907",
+      "time": 2130.0408222222222,
+      "imageSha256": "1fad6c25c9e79a8e2e0ab0e4c2675b12cef22805fde0464afe6217950a5e43e4",
+      "candidateBox": [
+        0.6585790514945984,
+        0.39902055263519287,
+        0.6902532577514648,
+        0.4590815305709839
+      ],
+      "mode": "context",
+      "cropPixels": [
+        782,
+        222,
+        945,
+        396
+      ],
+      "predictions": [
+        {
+          "box": [
+            0.6566071535926312,
+            0.3993228596945604,
+            0.692214548913762,
+            0.46152158081531525
+          ],
+          "score": 0.9118572473526001,
+          "modelClass": "P-127"
+        }
+      ],
+      "matches": [
+        {
+          "box": [
+            0.6566071535926312,
+            0.3993228596945604,
+            0.692214548913762,
+            0.46152158081531525
+          ],
+          "score": 0.9118572473526001,
+          "modelClass": "P-127",
+          "overlap": 0.8509644104235162
+        }
+      ],
+      "inferenceSeconds": 0.6328766000078758,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 1,
+      "caseId": "model-candidate-000",
+      "sessionId": "20261023_180335",
+      "time": 180.00601111111112,
+      "imageSha256": "b47364b1535f8876b85ba8fb247190ecbe77cbb4476dfbce2d9352c92780c93e",
+      "candidateBox": [
+        0.47385796904563904,
+        0.2944774925708771,
+        0.512610912322998,
+        0.35188597440719604
+      ],
+      "mode": "full",
+      "cropPixels": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "predictions": [
+        {
+          "box": [
+            0.47385796904563904,
+            0.2944774925708771,
+            0.512610912322998,
+            0.35188597440719604
+          ],
+          "score": 0.36608654260635376,
+          "modelClass": "P-127"
+        }
+      ],
+      "matches": [
+        {
+          "box": [
+            0.47385796904563904,
+            0.2944774925708771,
+            0.512610912322998,
+            0.35188597440719604
+          ],
+          "score": 0.36608654260635376,
+          "modelClass": "P-127",
+          "overlap": 1.0
+        }
+      ],
+      "inferenceSeconds": 0.5899288999935379,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    },
+    {
+      "sourceIndex": 1,
+      "caseId": "model-candidate-000",
+      "sessionId": "20261023_180335",
+      "time": 180.00601111111112,
+      "imageSha256": "b47364b1535f8876b85ba8fb247190ecbe77cbb4476dfbce2d9352c92780c93e",
+      "candidateBox": [
+        0.47385796904563904,
+        0.2944774925708771,
+        0.512610912322998,
+        0.35188597440719604
+      ],
+      "mode": "context",
+      "cropPixels": [
+        532,
+        150,
+        731,
+        316
+      ],
+      "predictions": [],
+      "matches": [],
+      "inferenceSeconds": 0.5865076000045519,
+      "objectType": "unknown",
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null
+    }
+  ]
+}

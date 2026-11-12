@@ -1,0 +1,10 @@
+{
+  "review": "../20261024_occlusion_review/review.json",
+  "reviewer": "assistant_visual_review",
+  "note": "Manually drawn on raw frames before this comparison. Selected visible SUV and adjacent sedan only. Occluded trucks excluded; not exhaustive or held-out.",
+  "samples": [
+    {"frameIndex":127,"visibility":"visible","pixelBoxes":[[522,375,583,425],[606,388,643,418]]},
+    {"frameIndex":130,"visibility":"visible","pixelBoxes":[[522,377,582,426],[607,388,647,419]]},
+    {"frameIndex":132,"visibility":"visible","pixelBoxes":[[521,377,580,425],[609,388,651,419]]}
+  ]
+}

@@ -1,0 +1,3 @@
+  USB powered: true
+  level: 37
+  temperature: 351

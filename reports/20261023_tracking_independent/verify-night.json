@@ -1,0 +1,70 @@
+{
+  "framesVerified": 150,
+  "internalStatesExactlyEqual": true,
+  "counts": {
+    "added": 8,
+    "removed": 0,
+    "differentId": 0,
+    "same": 1101
+  },
+  "changes": [
+    {
+      "time": 1804.0648,
+      "objectIndex": 2,
+      "before": null,
+      "after": "0:2",
+      "kind": "added"
+    },
+    {
+      "time": 1807.4642111111111,
+      "objectIndex": 3,
+      "before": null,
+      "after": "0:22",
+      "kind": "added"
+    },
+    {
+      "time": 1812.863288888889,
+      "objectIndex": 1,
+      "before": null,
+      "after": "0:45",
+      "kind": "added"
+    },
+    {
+      "time": 1813.0632555555555,
+      "objectIndex": 2,
+      "before": null,
+      "after": "0:45",
+      "kind": "added"
+    },
+    {
+      "time": 1817.0625555555555,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:1",
+      "kind": "added"
+    },
+    {
+      "time": 1817.4624888888889,
+      "objectIndex": 3,
+      "before": null,
+      "after": "0:74",
+      "kind": "added"
+    },
+    {
+      "time": 1828.2606222222223,
+      "objectIndex": 3,
+      "before": null,
+      "after": "0:137",
+      "kind": "added"
+    },
+    {
+      "time": 1829.8603555555555,
+      "objectIndex": 1,
+      "before": null,
+      "after": "0:137",
+      "kind": "added"
+    }
+  ],
+  "scope": "Implementation equivalence, not accuracy or identity verification",
+  "inputSha256": "c465fdfee115262786181a460ea5ae9b318b680f188e2b7dcf48b94853626273"
+}

@@ -1,0 +1,7 @@
+{
+  "pixels": 230400,
+  "channelValues": 691200,
+  "differentChannelValues": 0,
+  "maxAbsoluteDifference": 0,
+  "scope": "Real captured YUV plane reconstruction using unchanged pre-optimization formula; checks this sample only"
+}

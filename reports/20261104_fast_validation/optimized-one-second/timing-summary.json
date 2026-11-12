@@ -1,0 +1,40 @@
+{
+  "folder": "reports\\20261104_fast_validation\\optimized-one-second",
+  "records": 58,
+  "errors": 0,
+  "inputAllocationMs": {
+    "median": 0.5091144999999999,
+    "max": 1.360886
+  },
+  "colorConversionMs": {
+    "median": 40.137448,
+    "max": 50.603281
+  },
+  "previewPreparationMs": {
+    "median": 0.059636,
+    "max": 0.082239
+  },
+  "prepareThreadCpuMs": {
+    "median": 39.822398,
+    "max": 50.379894
+  },
+  "preprocessMs": {
+    "median": 40.701145999999994,
+    "max": 51.25875
+  },
+  "inferenceAndDecodeMs": {
+    "median": 291.54997449999996,
+    "max": 319.01224
+  },
+  "pipelineMs": {
+    "median": 329.938437,
+    "max": 353.575729
+  },
+  "completionHz": 0.9608528761380603,
+  "video": {
+    "frames": 896,
+    "spanSeconds": 59.72303333333333,
+    "maxGapSeconds": 0.1333111111111111,
+    "gapsOver200ms": 0
+  }
+}

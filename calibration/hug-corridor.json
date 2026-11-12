@@ -1,0 +1,34 @@
+{
+  "name": "hug-corridor-20261106",
+  "vehicle": "领克03",
+  "session": "20261106_073531",
+  "mount": "前挡风玻璃后固定安装；跨日安装姿态可能有小幅变化，未逐日复核",
+  "image": {"width": 1280, "height": 720},
+  "horizonNormalizedY": 0.445,
+  "observationRows": [0.62, 0.80],
+  "boundaries": {
+    "left": {
+      "line": "x = 0.613 - 0.335 * y",
+      "slope": -0.335,
+      "intercept": 0.613,
+      "sourceSeconds": 209.577,
+      "sourceLine": "左侧黄色边缘线（左轮外沿贴线）"
+    },
+    "right": {
+      "line": "x = 0.227 + 0.550 * y",
+      "slope": 0.55,
+      "intercept": 0.227,
+      "sourceSeconds": 336.684,
+      "sourceLine": "右侧白色虚线（右轮外沿贴线）"
+    }
+  },
+  "marginPx": 0,
+  "laneWidthAssumptionM": 3.5,
+  "metricValidated": false,
+  "notes": [
+    "图像空间边界，不是米制车身边界",
+    "两条边界来自不同路段，跨道路外推存在约 20-45 px 误差",
+    "弯道、换道、标线缺失时边界不适用，应输出 UNKNOWN",
+    "跨日安装微差未量化"
+  ]
+}

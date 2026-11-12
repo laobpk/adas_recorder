@@ -1,0 +1,1 @@
+[{"scene": "day", "frames": 13, "observations": 143, "relations": {"left_of_pair": 13, "unknown": 130}}, {"scene": "night", "frames": 150, "observations": 1110, "relations": {"unknown": 1023, "right_of_pair": 31, "crosses_boundary": 2, "left_of_pair": 49, "inside_pair": 5}}, {"scene": "occlusion", "frames": 6, "observations": 27, "relations": {"unknown": 27}}]

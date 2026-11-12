@@ -1,0 +1,14 @@
+{
+  "schemaVersion":1,
+  "reviewer":"assistant_visual_review",
+  "scope":"Visual triage of selected candidate contact sheets; not automatic recognition, exhaustive labels or independent validation",
+  "records":[
+    {"caseId":"case-001","kind":"traffic_light","visibleState":"unknown","applicability":"unknown","note":"Side-facing lamp housing; do not interpret dark appearance as red or off."},
+    {"caseId":"case-002","kind":"traffic_light","visibleState":"unknown","applicability":"unknown","note":"Side-facing lamp housing; front illuminated aspect not reliably visible."},
+    {"caseId":"case-003","kind":"traffic_light","visibleState":"unknown","applicability":"unknown","note":"Side-facing lamp housing; vehicle lane applicability unconfirmed."},
+    {"caseId":"case-004","kind":"traffic_light","visibleState":"green","direction":"unknown","applicability":"unknown","note":"Visible green glow; saturated center prevents reliable arrow/shape judgment."},
+    {"caseId":"case-005","kind":"traffic_light","visibleState":"green","direction":"unknown","applicability":"unknown","note":"Visible green glow; not permission to proceed."},
+    {"caseId":"case-006","kind":"traffic_light","visibleState":"green","direction":"unknown","applicability":"unknown","note":"Visible green glow; saturated, no direction label."},
+    {"caseId":"case-007","kind":"road_sign","signType":"unknown","speedLimitKmh":null,"applicability":"unknown","note":"Circular roadside signs, not a traffic light. Do not infer speed restriction from red ring or uncertain digits; weight/height/other restriction not ruled out."}
+  ]
+}

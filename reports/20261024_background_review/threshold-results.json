@@ -1,0 +1,156 @@
+{
+  "scope": "Selected development targets and reviewed class errors; not precision or safety validation",
+  "labels": [
+    {
+      "frameIndex": 306,
+      "objectIndex": 6,
+      "label": "not_motor_vehicle",
+      "reviewer": "assistant_visual_review",
+      "note": "Right roadside small upright shape, not a visible motor vehicle; exact person/object category uncertain. Not an empty-space label.",
+      "score": 0.3513,
+      "box": [
+        0.612458,
+        0.542481,
+        0.636954,
+        0.569492
+      ],
+      "time": 320.4556777777778
+    },
+    {
+      "frameIndex": 321,
+      "objectIndex": 2,
+      "label": "not_motor_vehicle",
+      "reviewer": "assistant_visual_review",
+      "note": "Right roadside upright figure-like shape, not a visible motor vehicle; may be a person. Do not suppress all obstacle categories here.",
+      "score": 0.369,
+      "box": [
+        0.620216,
+        0.543468,
+        0.635281,
+        0.565708
+      ],
+      "time": 321.4555111111111
+    }
+  ],
+  "inputHashes": {
+    "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_selected_comparison_details\\dataset.json": "43ec8ccc79d38ebc38b6121f4015d96df0b64071979d65dd801e77856eaf7725",
+    "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_tracking_replay\\city-hybrid.json": "0ba7d9697d7ae6e55c9cf15d6ff127194b77acba3bdb01936753e67edbb6b37f",
+    "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_expanded_visible\\day-results\\dataset.json": "06f6c1c8c08e72b98e476d16bc5f7ca311871d2f36567c10cd96ff0eaac914e0",
+    "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261022_yolop_audit\\road-day.json": "8085599aeb30d189ba7613904f23ff588edd6e8bec407233c3911e421c88121a",
+    "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_expanded_visible\\night-results\\dataset.json": "bf316be3c6f549935752a5d4eaedab7cacb4cbdcd2d5be17ce48b45fbf176e61",
+    "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261022_yolop_audit\\road-night.json": "c465fdfee115262786181a460ea5ae9b318b680f188e2b7dcf48b94853626273",
+    "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_background_review\\source-01\\review.json": "e284bcb329d06b2ef332906bc1c16a4199d5c9993369a7c8a546b41c9eb22dab"
+  },
+  "rows": [
+    {
+      "scoreThreshold": 0.35,
+      "positiveGroups": [
+        {
+          "name": "city-night",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-day",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-night",
+          "matched": 12,
+          "selectedTargets": 12
+        }
+      ],
+      "reviewedClassErrorsRetained": 2,
+      "reviewedClassErrorsTotal": 2
+    },
+    {
+      "scoreThreshold": 0.4,
+      "positiveGroups": [
+        {
+          "name": "city-night",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-day",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-night",
+          "matched": 12,
+          "selectedTargets": 12
+        }
+      ],
+      "reviewedClassErrorsRetained": 0,
+      "reviewedClassErrorsTotal": 2
+    },
+    {
+      "scoreThreshold": 0.5,
+      "positiveGroups": [
+        {
+          "name": "city-night",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-day",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-night",
+          "matched": 12,
+          "selectedTargets": 12
+        }
+      ],
+      "reviewedClassErrorsRetained": 0,
+      "reviewedClassErrorsTotal": 2
+    },
+    {
+      "scoreThreshold": 0.6,
+      "positiveGroups": [
+        {
+          "name": "city-night",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-day",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-night",
+          "matched": 12,
+          "selectedTargets": 12
+        }
+      ],
+      "reviewedClassErrorsRetained": 0,
+      "reviewedClassErrorsTotal": 2
+    },
+    {
+      "scoreThreshold": 0.7,
+      "positiveGroups": [
+        {
+          "name": "city-night",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-day",
+          "matched": 6,
+          "selectedTargets": 6
+        },
+        {
+          "name": "highway-night",
+          "matched": 10,
+          "selectedTargets": 12
+        }
+      ],
+      "reviewedClassErrorsRetained": 0,
+      "reviewedClassErrorsTotal": 2
+    }
+  ]
+}

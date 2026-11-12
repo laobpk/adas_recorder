@@ -1,0 +1,113 @@
+{
+  "inputSha256": "5629da48c9084cc58e9de146f8bcca8b5446688575a951452806ec39d1272270",
+  "scope": "OCR only; no sign semantics or effective speed limit",
+  "versions": {
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.31.0",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "modelHashes": {
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+  },
+  "rows": [
+    {
+      "caseId": "case-004",
+      "sessionId": "20261022_180717",
+      "time": 300.25916666666666,
+      "imageSha256": "1de35d92725509a5fb47f577b38042f763e08e68dcc0af2916787c6d8c9717a4",
+      "cropPixels": [
+        522,
+        275,
+        552,
+        304
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": true,
+          "elapsedSeconds": 0.18002079999860143,
+          "readings": [
+            {
+              "text": "0",
+              "score": 0.5394,
+              "integerReading": 0,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": true,
+          "elapsedSeconds": 0.009530600000289269,
+          "readings": [
+            {
+              "text": "0",
+              "score": 0.51761,
+              "integerReading": 0,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "case-007",
+      "sessionId": "20261020_202922",
+      "time": 1802.265111111111,
+      "imageSha256": "fcd26f05d3435210a93010f6bef58ce4b21db2f17e60974a68fea91fdf3380fd",
+      "cropPixels": [
+        847,
+        351,
+        875,
+        395
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": true,
+          "elapsedSeconds": 0.01059680000616936,
+          "readings": [
+            {
+              "text": "80",
+              "score": 0.468,
+              "integerReading": 80,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": true,
+          "elapsedSeconds": 0.008430900001258124,
+          "readings": [
+            {
+              "text": "8",
+              "score": 0.5616,
+              "integerReading": 8,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    }
+  ]
+}

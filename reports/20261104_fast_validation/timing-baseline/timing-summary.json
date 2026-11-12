@@ -1,0 +1,40 @@
+{
+  "folder": "reports\\20261104_fast_validation\\timing-baseline",
+  "records": 15,
+  "errors": 0,
+  "inputAllocationMs": {
+    "median": 12.741719,
+    "max": 16.288541
+  },
+  "colorConversionMs": {
+    "median": 42.437031,
+    "max": 50.826094
+  },
+  "previewPreparationMs": {
+    "median": 0.052657,
+    "max": 0.08901
+  },
+  "prepareThreadCpuMs": {
+    "median": 52.073912,
+    "max": 65.416356
+  },
+  "preprocessMs": {
+    "median": 55.246614,
+    "max": 66.473438
+  },
+  "inferenceAndDecodeMs": {
+    "median": 282.270312,
+    "max": 316.04375
+  },
+  "pipelineMs": {
+    "median": 337.67375,
+    "max": 367.412135
+  },
+  "completionHz": 0.9693704859858598,
+  "video": {
+    "frames": 221,
+    "spanSeconds": 14.730788888888888,
+    "maxGapSeconds": 0.1333111111111111,
+    "gapsOver200ms": 0
+  }
+}

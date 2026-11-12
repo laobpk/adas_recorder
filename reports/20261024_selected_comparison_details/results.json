@@ -1,0 +1,92 @@
+[
+  {
+    "runId": "646dbf80-0b67-4feb-b083-7e85038991d2",
+    "scope": "selected_visible_motor_vehicles",
+    "iouThreshold": 0.5,
+    "selectedTargets": 6,
+    "matched": 6,
+    "unmatched": 0,
+    "selectedTargetMatchRate": 1.0,
+    "precision": null,
+    "falsePositives": null,
+    "limitation": "Selected development samples only; not full-scene recall, miss duration or safety accuracy",
+    "rows": [
+      {
+        "time": 325.78808888888886,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.8419655753262478,
+          0.7808726655738687
+        ]
+      },
+      {
+        "time": 326.2546777777778,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.8694412911238538,
+          0.7358445590839517
+        ]
+      },
+      {
+        "time": 326.7212666666667,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.837947197907201,
+          0.8914202135100758
+        ]
+      }
+    ],
+    "inputSha256": "0ba7d9697d7ae6e55c9cf15d6ff127194b77acba3bdb01936753e67edbb6b37f"
+  },
+  {
+    "runId": "cccfc5a5-eadf-4b27-8828-f47a1c8bfd2d",
+    "scope": "selected_visible_motor_vehicles",
+    "iouThreshold": 0.5,
+    "selectedTargets": 6,
+    "matched": 3,
+    "unmatched": 3,
+    "selectedTargetMatchRate": 0.5,
+    "precision": null,
+    "falsePositives": null,
+    "limitation": "Selected development samples only; not full-scene recall, miss duration or safety accuracy",
+    "rows": [
+      {
+        "time": 325.78808888888886,
+        "selectedTargets": 2,
+        "matched": 1,
+        "unmatched": 1,
+        "bestIouPerTarget": [
+          0.7359625414878546,
+          0.0
+        ]
+      },
+      {
+        "time": 326.2546777777778,
+        "selectedTargets": 2,
+        "matched": 1,
+        "unmatched": 1,
+        "bestIouPerTarget": [
+          0.8757362950856219,
+          0.0
+        ]
+      },
+      {
+        "time": 326.7212666666667,
+        "selectedTargets": 2,
+        "matched": 1,
+        "unmatched": 1,
+        "bestIouPerTarget": [
+          0.7348321592939535,
+          0.0
+        ]
+      }
+    ],
+    "inputSha256": "91b00d0cdd70c688c51cb9e61ef140b7db3f349b1539d203b3d1610c865b651c"
+  }
+]

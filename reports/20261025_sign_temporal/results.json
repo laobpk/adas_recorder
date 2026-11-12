@@ -1,0 +1,574 @@
+{
+  "scope": "Direct evidence continuity only; no vehicle command or effective limit",
+  "framesSha256": "8478da6d4246192c2a0a3870f77e484bdb91a0f906a1bb036fb4fce139bdbacd",
+  "inputs": [
+    {
+      "jointSha256": "0f8e200c1f04240dfcc1e2d9bb9914ed2b74eb9ed7850ecf2ccc4e211ea344aa",
+      "modelSha256": "380836c740e10e84502ff0d8d7928600979b9fb6cf619abf095f8a2e507c4cf3"
+    },
+    {
+      "jointSha256": "519f07e652ebb4b9a524fceb9154acabc0b2a54efd0fbb50a4350d036e39690e",
+      "modelSha256": "58c1a311edd3539dd59616adb855b1643781a8a83c556a3b6aba637afcf69a76"
+    }
+  ],
+  "policy": {
+    "maxGapSeconds": 0.8,
+    "minimumPairwiseIoU": 0.2,
+    "missingSampleBreaksContinuity": true
+  },
+  "snapshots": [
+    {
+      "time": 2128.5077444444446,
+      "items": [
+        {
+          "value": 60,
+          "count": 1,
+          "time": 2128.5077444444446,
+          "expiresAt": 2129.307744444445,
+          "sourceCount": 1
+        }
+      ],
+      "decisions": [
+        {
+          "time": 2128.5077444444446,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2128.5077444444446,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2128.5077444444446,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2128.5077444444446,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2128.5077444444446,
+          "reason": "joint_candidate",
+          "value": 60,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2128.7743666666665,
+      "items": [],
+      "decisions": [
+        {
+          "time": 2128.7743666666665,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2128.7743666666665,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2128.7743666666665,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2128.7743666666665,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2128.7743666666665,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2128.7743666666665,
+          "reason": "type_conflict",
+          "value": null,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2129.040988888889,
+      "items": [],
+      "decisions": [
+        {
+          "time": 2129.040988888889,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.040988888889,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.040988888889,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.040988888889,
+          "reason": "type_conflict",
+          "value": null,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2129.3076111111113,
+      "items": [],
+      "decisions": [
+        {
+          "time": 2129.3076111111113,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.3076111111113,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.3076111111113,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.3076111111113,
+          "reason": "type_conflict",
+          "value": null,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2129.507577777778,
+      "items": [],
+      "decisions": [
+        {
+          "time": 2129.507577777778,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.507577777778,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.507577777778,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.507577777778,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.507577777778,
+          "reason": "type_conflict",
+          "value": null,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2129.7742,
+      "items": [
+        {
+          "value": 60,
+          "count": 1,
+          "time": 2129.7742,
+          "expiresAt": 2130.5742,
+          "sourceCount": 1
+        }
+      ],
+      "decisions": [
+        {
+          "time": 2129.7742,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.7742,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.7742,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2129.7742,
+          "reason": "joint_candidate",
+          "value": 60,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2130.0408222222222,
+      "items": [],
+      "decisions": [
+        {
+          "time": 2130.0408222222222,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.0408222222222,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.0408222222222,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.0408222222222,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.0408222222222,
+          "reason": "type_conflict",
+          "value": null,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2130.3074333333334,
+      "items": [
+        {
+          "value": 60,
+          "count": 1,
+          "time": 2130.3074333333334,
+          "expiresAt": 2131.1074333333336,
+          "sourceCount": 1
+        }
+      ],
+      "decisions": [
+        {
+          "time": 2130.3074333333334,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.3074333333334,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.3074333333334,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.3074333333334,
+          "reason": "joint_candidate",
+          "value": 60,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2130.5074,
+      "items": [
+        {
+          "value": 60,
+          "count": 2,
+          "time": 2130.5074,
+          "expiresAt": 2131.3074,
+          "sourceCount": 1
+        }
+      ],
+      "decisions": [
+        {
+          "time": 2130.5074,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.5074,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.5074,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.5074,
+          "reason": "joint_candidate",
+          "value": 60,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2130.7740222222224,
+      "items": [
+        {
+          "value": 60,
+          "count": 3,
+          "time": 2130.7740222222224,
+          "expiresAt": 2131.5740222222225,
+          "sourceCount": 1
+        }
+      ],
+      "decisions": [
+        {
+          "time": 2130.7740222222224,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.7740222222224,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.7740222222224,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2130.7740222222224,
+          "reason": "joint_candidate",
+          "value": 60,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2131.0406444444443,
+      "items": [
+        {
+          "value": 60,
+          "count": 1,
+          "time": 2131.0406444444443,
+          "expiresAt": 2131.8406444444445,
+          "sourceCount": 1
+        }
+      ],
+      "decisions": [
+        {
+          "time": 2131.0406444444443,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.0406444444443,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.0406444444443,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.0406444444443,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.0406444444443,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.0406444444443,
+          "reason": "joint_candidate",
+          "value": 60,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2131.3072666666667,
+      "items": [],
+      "decisions": [
+        {
+          "time": 2131.3072666666667,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.3072666666667,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.3072666666667,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.3072666666667,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.3072666666667,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        }
+      ]
+    },
+    {
+      "time": 2131.5072333333333,
+      "items": [],
+      "decisions": [
+        {
+          "time": 2131.5072333333333,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.5072333333333,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.5072333333333,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.5072333333333,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": null,
+          "sourceCount": 1
+        },
+        {
+          "time": 2131.5072333333333,
+          "reason": "no_joint_support",
+          "value": null,
+          "rawIntegerReading": 60,
+          "sourceCount": 1
+        }
+      ]
+    }
+  ]
+}

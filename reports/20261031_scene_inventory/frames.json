@@ -1,0 +1,282 @@
+[
+  {
+    "requested": 30,
+    "time": 30.019222222222222,
+    "file": "frame-0030.jpg"
+  },
+  {
+    "requested": 60,
+    "time": 60.01405555555556,
+    "file": "frame-0060.jpg"
+  },
+  {
+    "requested": 90,
+    "time": 90.00887777777778,
+    "file": "frame-0090.jpg"
+  },
+  {
+    "requested": 120,
+    "time": 120.0037,
+    "file": "frame-0120.jpg"
+  },
+  {
+    "requested": 150,
+    "time": 150.0651777777778,
+    "file": "frame-0150.jpg"
+  },
+  {
+    "requested": 180,
+    "time": 180.00335555555554,
+    "file": "frame-0180.jpg"
+  },
+  {
+    "requested": 210,
+    "time": 210.05483333333333,
+    "file": "frame-0210.jpg"
+  },
+  {
+    "requested": 240,
+    "time": 240.04965555555555,
+    "file": "frame-0240.jpg"
+  },
+  {
+    "requested": 270,
+    "time": 270.0444777777778,
+    "file": "frame-0270.jpg"
+  },
+  {
+    "requested": 300,
+    "time": 300.0393,
+    "file": "frame-0300.jpg"
+  },
+  {
+    "requested": 330,
+    "time": 330.0341222222222,
+    "file": "frame-0330.jpg"
+  },
+  {
+    "requested": 360,
+    "time": 360.04227777777777,
+    "file": "frame-0360.jpg"
+  },
+  {
+    "requested": 390,
+    "time": 390.02043333333336,
+    "file": "frame-0390.jpg"
+  },
+  {
+    "requested": 420,
+    "time": 420.0186,
+    "file": "frame-0420.jpg"
+  },
+  {
+    "requested": 450,
+    "time": 450.02343333333334,
+    "file": "frame-0450.jpg"
+  },
+  {
+    "requested": 480,
+    "time": 480.0182555555556,
+    "file": "frame-0480.jpg"
+  },
+  {
+    "requested": 510,
+    "time": 510.00306666666665,
+    "file": "frame-0510.jpg"
+  },
+  {
+    "requested": 540,
+    "time": 540.0645555555556,
+    "file": "frame-0540.jpg"
+  },
+  {
+    "requested": 570,
+    "time": 570.0593777777777,
+    "file": "frame-0570.jpg"
+  },
+  {
+    "requested": 600,
+    "time": 600.0542,
+    "file": "frame-0600.jpg"
+  },
+  {
+    "requested": 630,
+    "time": 630.0490222222222,
+    "file": "frame-0630.jpg"
+  },
+  {
+    "requested": 660,
+    "time": 660.0438444444444,
+    "file": "frame-0660.jpg"
+  },
+  {
+    "requested": 690,
+    "time": 690.0386777777778,
+    "file": "frame-0690.jpg"
+  },
+  {
+    "requested": 720,
+    "time": 720.0335,
+    "file": "frame-0720.jpg"
+  },
+  {
+    "requested": 750,
+    "time": 750.0283222222222,
+    "file": "frame-0750.jpg"
+  },
+  {
+    "requested": 780,
+    "time": 780.0231444444445,
+    "file": "frame-0780.jpg"
+  },
+  {
+    "requested": 810,
+    "time": 810.0279777777778,
+    "file": "frame-0810.jpg"
+  },
+  {
+    "requested": 840,
+    "time": 840.0128,
+    "file": "frame-0840.jpg"
+  },
+  {
+    "requested": 870,
+    "time": 870.0076222222223,
+    "file": "frame-0870.jpg"
+  },
+  {
+    "requested": 900,
+    "time": 900.0124555555556,
+    "file": "frame-0900.jpg"
+  },
+  {
+    "requested": 930,
+    "time": 930.0639222222222,
+    "file": "frame-0930.jpg"
+  },
+  {
+    "requested": 960,
+    "time": 960.0021,
+    "file": "frame-0960.jpg"
+  },
+  {
+    "requested": 990,
+    "time": 990.063588888889,
+    "file": "frame-0990.jpg"
+  },
+  {
+    "requested": 1020,
+    "time": 1020.0584111111111,
+    "file": "frame-1020.jpg"
+  },
+  {
+    "requested": 1050,
+    "time": 1050.1098777777777,
+    "file": "frame-1050.jpg"
+  },
+  {
+    "requested": 1080,
+    "time": 1080.0380444444445,
+    "file": "frame-1080.jpg"
+  },
+  {
+    "requested": 1110,
+    "time": 1110.0328666666667,
+    "file": "frame-1110.jpg"
+  },
+  {
+    "requested": 1140,
+    "time": 1140.037711111111,
+    "file": "frame-1140.jpg"
+  },
+  {
+    "requested": 1170,
+    "time": 1170.0891777777779,
+    "file": "frame-1170.jpg"
+  },
+  {
+    "requested": 1200,
+    "time": 1200.0273555555555,
+    "file": "frame-1200.jpg"
+  },
+  {
+    "requested": 1230,
+    "time": 1230.0121666666666,
+    "file": "frame-1230.jpg"
+  },
+  {
+    "requested": 1260,
+    "time": 1260.017,
+    "file": "frame-1260.jpg"
+  },
+  {
+    "requested": 1290,
+    "time": 1290.001811111111,
+    "file": "frame-1290.jpg"
+  },
+  {
+    "requested": 1320,
+    "time": 1320.0633,
+    "file": "frame-1320.jpg"
+  },
+  {
+    "requested": 1350,
+    "time": 1350.0014777777778,
+    "file": "frame-1350.jpg"
+  },
+  {
+    "requested": 1380,
+    "time": 1380.0529444444444,
+    "file": "frame-1380.jpg"
+  },
+  {
+    "requested": 1410,
+    "time": 1410.0477666666666,
+    "file": "frame-1410.jpg"
+  },
+  {
+    "requested": 1440,
+    "time": 1440.042588888889,
+    "file": "frame-1440.jpg"
+  },
+  {
+    "requested": 1470,
+    "time": 1470.0374222222222,
+    "file": "frame-1470.jpg"
+  },
+  {
+    "requested": 1500,
+    "time": 1500.0322444444444,
+    "file": "frame-1500.jpg"
+  },
+  {
+    "requested": 1530,
+    "time": 1530.0270666666668,
+    "file": "frame-1530.jpg"
+  },
+  {
+    "requested": 1560,
+    "time": 1560.021888888889,
+    "file": "frame-1560.jpg"
+  },
+  {
+    "requested": 1590,
+    "time": 1590.0833666666667,
+    "file": "frame-1590.jpg"
+  },
+  {
+    "requested": 1620,
+    "time": 1620.0115444444446,
+    "file": "frame-1620.jpg"
+  },
+  {
+    "requested": 1650,
+    "time": 1650.0163777777777,
+    "file": "frame-1650.jpg"
+  },
+  {
+    "requested": 1680,
+    "time": 1680.001188888889,
+    "file": "frame-1680.jpg"
+  }
+]

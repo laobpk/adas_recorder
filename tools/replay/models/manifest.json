@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "file": "yolox_m.onnx",
+      "purpose": "Experimental COCO detector comparison only; not default",
+      "source": "https://github.com/Megvii-BaseDetection/YOLOX/releases/tag/0.1.1rc0",
+      "download": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_m.onnx",
+      "bytes": 101259744,
+      "sha256": "21ff6cfdeb53b013bac2249599e55f00bff3cfdfdab37ed7a4620818c1d15b3f",
+      "hashOrigin": "Locally computed; upstream release did not supply a digest",
+      "licenseFile": "LICENSE-YOLOX"
+    },
+    {
+      "file": "yolop-640.onnx",
+      "purpose": "lane segmentation candidates",
+      "source": "https://github.com/hustvl/YOLOP",
+      "commit": "8d8f68df318c71f01d6f813c024df646c7d1978f",
+      "download": "https://raw.githubusercontent.com/hustvl/YOLOP/8d8f68df318c71f01d6f813c024df646c7d1978f/weights/yolop-640-640.onnx",
+      "sha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+      "licenseFile": "LICENSE-YOLOP"
+    },
+    {
+      "file": "yolox.onnx",
+      "purpose": "COCO object detection subset",
+      "source": "https://github.com/opencv/opencv_zoo/tree/main/models/object_detection_yolox",
+      "commit": "47534e27c9851bb1128ccc0102f1145e27f23f98",
+      "download": "https://media.githubusercontent.com/media/opencv/opencv_zoo/47534e27c9851bb1128ccc0102f1145e27f23f98/models/object_detection_yolox/object_detection_yolox_2022nov.onnx",
+      "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+      "licenseFile": "LICENSE-YOLOX"
+    }
+  ]
+}

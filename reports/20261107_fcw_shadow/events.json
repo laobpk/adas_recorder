@@ -1,0 +1,41 @@
+{
+  "scope": "offline shadow FCW/TTC from box height growth; image-space; no control",
+  "warnTtcS": 3.0,
+  "minFrames": 2,
+  "frames": 3385,
+  "framesWithLead": 2922,
+  "framesWithTtc": 1823,
+  "eventCount": 5,
+  "events": [
+    {
+      "start": 63.268,
+      "end": 66.334,
+      "frames": 4,
+      "minTtcS": 1.59
+    },
+    {
+      "start": 136.388,
+      "end": 137.455,
+      "frames": 2,
+      "minTtcS": 1.42
+    },
+    {
+      "start": 199.179,
+      "end": 200.246,
+      "frames": 2,
+      "minTtcS": 1.89
+    },
+    {
+      "start": 1091.627,
+      "end": 1094.76,
+      "frames": 4,
+      "minTtcS": 1.91
+    },
+    {
+      "start": 2794.533,
+      "end": 2796.6,
+      "frames": 3,
+      "minTtcS": 0.97
+    }
+  ]
+}

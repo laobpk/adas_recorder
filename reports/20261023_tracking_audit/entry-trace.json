@@ -1,0 +1,442 @@
+{
+  "inputSha256": "cf66df3b600534f555d9fc4ef22ba39a43437038168c32ffcde7a0195e694bf3",
+  "rows": [
+    {
+      "time": 304.5251,
+      "objectIndex": 1,
+      "score": 0.8360000252723694,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.3993620287369392,
+          "box": [
+            26.863124709470686,
+            388.83110910839054,
+            72.76113888733076,
+            560.410391994231
+          ]
+        }
+      ]
+    },
+    {
+      "time": 304.59175555555555,
+      "objectIndex": 0,
+      "score": 0.8914999961853027,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.3723918759567292,
+          "box": [
+            40.20812770744285,
+            365.79592132332493,
+            94.67874886630665,
+            560.389910055703
+          ]
+        }
+      ]
+    },
+    {
+      "time": 304.6584111111111,
+      "objectIndex": 0,
+      "score": 0.8946999907493591,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.37869900729066713,
+          "box": [
+            49.211613523368094,
+            335.8156999819152,
+            115.8274345068941,
+            560.6073948872361
+          ]
+        }
+      ]
+    },
+    {
+      "time": 304.72505555555557,
+      "objectIndex": 0,
+      "score": 0.8812999725341797,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.39514246134350495,
+          "box": [
+            57.366861651547026,
+            315.19411173886397,
+            136.359297322753,
+            563.6828553436285
+          ]
+        }
+      ]
+    },
+    {
+      "time": 304.7917111111111,
+      "objectIndex": 0,
+      "score": 0.9088000059127808,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.4113139428307034,
+          "box": [
+            64.10648204988601,
+            303.32703204253005,
+            153.86866420656355,
+            563.1754059194488
+          ]
+        }
+      ]
+    },
+    {
+      "time": 304.85836666666665,
+      "objectIndex": 0,
+      "score": 0.9151999950408936,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.4065439034894265,
+          "box": [
+            70.67372371507017,
+            300.53312772222847,
+            169.29185431812564,
+            559.1075974309231
+          ]
+        }
+      ]
+    },
+    {
+      "time": 304.9250222222222,
+      "objectIndex": 0,
+      "score": 0.9046000242233276,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.4196695549394718,
+          "box": [
+            75.93819443466793,
+            302.6707547430604,
+            184.12140877170054,
+            558.4950040759062
+          ]
+        }
+      ]
+    },
+    {
+      "time": 304.9916777777778,
+      "objectIndex": 0,
+      "score": 0.9253000020980835,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.4246703408173269,
+          "box": [
+            79.7472371053286,
+            308.0772596458997,
+            196.5382045643733,
+            555.2494833670062
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.05833333333334,
+      "objectIndex": 0,
+      "score": 0.9251999855041504,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.4343739841397618,
+          "box": [
+            83.8762541101041,
+            312.5515660220017,
+            212.13995609078913,
+            555.4156202093227
+          ]
+        },
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 97,
+          "iou": 0.02227925695478916,
+          "box": [
+            249.61279296875,
+            372.3508605957031,
+            309.3043212890625,
+            408.3055114746094
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.1249888888889,
+      "objectIndex": 0,
+      "score": 0.9276999831199646,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.4573083894779966,
+          "box": [
+            83.29947439303278,
+            319.39849084056834,
+            222.83928374646933,
+            557.188267528895
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.1916444444444,
+      "objectIndex": 0,
+      "score": 0.934499979019165,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.4840701188663353,
+          "box": [
+            82.60814612223768,
+            322.97729713945614,
+            234.9659479733572,
+            558.3851490375839
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.2583,
+      "objectIndex": 0,
+      "score": 0.9294999837875366,
+      "returnedIds": [],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.49392735502099006,
+          "box": [
+            84.426694009369,
+            327.051448309365,
+            247.0660231615396,
+            554.4916551714358
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.32495555555556,
+      "objectIndex": 0,
+      "score": 0.9320999979972839,
+      "returnedIds": [
+        91
+      ],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.5242815196693025,
+          "box": [
+            82.55452142716213,
+            326.4760969792931,
+            258.7469478740071,
+            551.9220821550853
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.3916111111111,
+      "objectIndex": 0,
+      "score": 0.9301999807357788,
+      "returnedIds": [
+        91
+      ],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.5427341312244792,
+          "box": [
+            80.93336439734368,
+            327.53795814327157,
+            267.7168147978072,
+            547.077865503557
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.45826666666665,
+      "objectIndex": 0,
+      "score": 0.9221000075340271,
+      "returnedIds": [
+        91
+      ],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.540766891526385,
+          "box": [
+            82.94954853869999,
+            328.6381601712093,
+            278.7060966436036,
+            539.3973267124192
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.52492222222224,
+      "objectIndex": 0,
+      "score": 0.9114000201225281,
+      "returnedIds": [
+        91
+      ],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.550534365644338,
+          "box": [
+            83.40909764504408,
+            328.55577838312416,
+            287.59253418493813,
+            530.4007309851233
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.5915777777778,
+      "objectIndex": 1,
+      "score": 0.8511999845504761,
+      "returnedIds": [
+        91
+      ],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.5633144428431028,
+          "box": [
+            87.94667628401062,
+            334.6144597980025,
+            295.68429913587386,
+            523.6965909045605
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.6582333333333,
+      "objectIndex": 0,
+      "score": 0.9283000230789185,
+      "returnedIds": [
+        91
+      ],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.611393934923053,
+          "box": [
+            99.99179929458981,
+            338.3078665879678,
+            311.5634112709214,
+            518.395576957142
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.72488888888887,
+      "objectIndex": 0,
+      "score": 0.9261000156402588,
+      "returnedIds": [
+        91
+      ],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.6490672519785395,
+          "box": [
+            116.07266542448875,
+            341.4095038908725,
+            327.87151941107106,
+            511.65790893575837
+          ]
+        }
+      ]
+    },
+    {
+      "time": 305.79154444444447,
+      "objectIndex": 0,
+      "score": 0.9282000064849854,
+      "returnedIds": [
+        91
+      ],
+      "overlappingInternalTracks": [
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 91,
+          "iou": 0.6932429185331319,
+          "box": [
+            130.65976979133774,
+            343.7422324939728,
+            342.92409373261967,
+            506.6052584668258
+          ]
+        }
+      ]
+    }
+  ],
+  "trackingSummary": {
+    "vehicleObservations": 2964,
+    "assignedObservations": 2431,
+    "unassignedObservations": 533,
+    "tracklets": 123,
+    "trackletsWithAtLeast3Observations": 91,
+    "sameIdAcrossSampleGaps": 229,
+    "resets": 0
+  }
+}

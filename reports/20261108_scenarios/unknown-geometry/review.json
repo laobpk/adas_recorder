@@ -1,0 +1,13 @@
+{
+  "scope": "manual review of the 15 unknown_geometry LDW events on 2026-11-07; visual judgement only, no per-frame truth",
+  "reviewed": 15,
+  "plausible": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14],
+  "uncertain": [12, 13],
+  "false_positive": [15],
+  "notes": {
+    "12": "路边停车带，标线不完整，左侧黄线与路缘混在一起",
+    "13": "路边停车/出入口区域，车道线不清晰，可能拟合到路缘",
+    "15": "地下车库，无车道标线，拟合到地面反光/墙边——明确误报"
+  },
+  "conclusion": "unknown_geometry 的 15 个事件里，12 个看起来是真实的贴线；2 个因标线不完整无法确认；1 个是地下车库的明确误报。主要风险不是几何噪声，而是无标线场景仍能拟合出线。"
+}

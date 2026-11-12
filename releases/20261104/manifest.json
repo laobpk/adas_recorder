@@ -1,0 +1,19 @@
+{
+  "sha256": "4426c48f4aa7378aab359bc3c2088d79789888dc0ccb0f69e25730371fb00d5a",
+  "versionName": "0.3",
+  "modelsIncluded": false,
+  "features": [
+    "preview toggle",
+    "500ms experimental interval",
+    "reusable YUV and tensor buffers",
+    "phase and thread CPU timings"
+  ],
+  "recommendedIntervalMs": 1000,
+  "verifiedDevicePreference": {
+    "renderPreview": false,
+    "intervalMs": 1000,
+    "enabled": true
+  },
+  "validation": "build/lint; six synthetic layouts pixel/tensor parity; real 230400 pixel parity; 60s 1000ms and 500ms smoke; preview-on 5s",
+  "limitation": "500ms still had 2 MP4 gaps >200ms in 60s. Not promoted to default."
+}

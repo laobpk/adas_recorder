@@ -1,0 +1,9 @@
+test_speed_limit_rejects_out_of_range (test_hud.HudTests.test_speed_limit_rejects_out_of_range) ... ok
+test_speed_limits_sorted_and_bom_tolerant (test_hud.HudTests.test_speed_limits_sorted_and_bom_tolerant) ... ok
+test_vote_drops_isolated_colour (test_hud.HudTests.test_vote_drops_isolated_colour) ... ok
+test_vote_keeps_repeated_colour (test_hud.HudTests.test_vote_keeps_repeated_colour) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK

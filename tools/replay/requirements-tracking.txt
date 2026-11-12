@@ -1,0 +1,2 @@
+# Isolated environment: do not install over the replay runtime.
+supervision==0.26.1

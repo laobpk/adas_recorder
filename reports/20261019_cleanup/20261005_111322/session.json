@@ -1,0 +1,57 @@
+{
+  "id": "20261005_111322",
+  "status": "STOPPED",
+  "startedElapsedNs": 825008156548432,
+  "startedWallMs": 1791170002683,
+  "dir": "\/storage\/emulated\/0\/Android\/data\/com.example.adasrecorder\/files\/ADAS\/20261005_111322",
+  "cameraMp4": "camera.mp4",
+  "cameraTimestampCsv": "camera_timestamps.csv",
+  "imuCsv": "imu.csv",
+  "gpsCsv": "gps.csv",
+  "healthCsv": "health.csv",
+  "cameraCapabilitiesTxt": "camera_capabilities.txt",
+  "events": [
+    {
+      "elapsedNs": 825008163468120,
+      "wallMs": 1791170002690,
+      "type": "session_created",
+      "message": "\/storage\/emulated\/0\/Android\/data\/com.example.adasrecorder\/files\/ADAS\/20261005_111322"
+    },
+    {
+      "elapsedNs": 825008163492807,
+      "wallMs": 1791170002690,
+      "type": "recording_mode",
+      "message": "video_720p15"
+    },
+    {
+      "elapsedNs": 825008189544578,
+      "wallMs": 1791170002716,
+      "type": "recorder_started",
+      "message": "ImuRecorder"
+    },
+    {
+      "elapsedNs": 825008195665880,
+      "wallMs": 1791170002722,
+      "type": "recorder_started",
+      "message": "GpsRecorder"
+    },
+    {
+      "elapsedNs": 825008196920255,
+      "wallMs": 1791170002723,
+      "type": "recorder_started",
+      "message": "HealthRecorder"
+    },
+    {
+      "elapsedNs": 825008548371922,
+      "wallMs": 1791170003075,
+      "type": "recorder_started",
+      "message": "CameraRecorder"
+    },
+    {
+      "elapsedNs": 825129420665886,
+      "wallMs": 1791170123947,
+      "type": "session_stopped",
+      "message": "user_request"
+    }
+  ]
+}

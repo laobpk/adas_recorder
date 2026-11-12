@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "inputSha256": "5629da48c9084cc58e9de146f8bcca8b5446688575a951452806ec39d1272270",
+  "policy": "HSV heuristic, uncalibrated; no type classification, signal command, or limit OCR",
+  "rows": [
+    {
+      "colorCue": "unknown",
+      "reason": "insufficient_color",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 0
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.0
+      },
+      "minimumPixels": 71,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null,
+      "caseId": "case-001",
+      "sessionId": "20261022_073907",
+      "time": 3001.2237777777777,
+      "box": [
+        0.388722,
+        0.380545,
+        0.404997,
+        0.433466
+      ],
+      "cropPixels": [
+        497,
+        273,
+        519,
+        313
+      ],
+      "imageSha256": "623f45abac78ea915194768ef913ef42ac15e40219a6d05fe56ccb7a7d14208a"
+    },
+    {
+      "colorCue": "unknown",
+      "reason": "insufficient_color",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 205
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.06507936507936508
+      },
+      "minimumPixels": 252,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null,
+      "caseId": "case-002",
+      "sessionId": "20261022_073907",
+      "time": 3005.2230777777777,
+      "box": [
+        0.313056,
+        0.223036,
+        0.345242,
+        0.326013
+      ],
+      "cropPixels": [
+        400,
+        160,
+        442,
+        235
+      ],
+      "imageSha256": "0e34e5ef66bf783782b568ecdf942c6f45b25b525cae07087caf9ff305f7a29a"
+    },
+    {
+      "colorCue": "unknown",
+      "reason": "insufficient_color",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 212
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.06641604010025062
+      },
+      "minimumPixels": 256,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null,
+      "caseId": "case-003",
+      "sessionId": "20261022_073907",
+      "time": 3010.222222222222,
+      "box": [
+        0.317181,
+        0.230741,
+        0.348727,
+        0.335269
+      ],
+      "cropPixels": [
+        405,
+        166,
+        447,
+        242
+      ],
+      "imageSha256": "b4b6b6413a5d8f76a8e3d2e0fa44b6c9b7ba76ca721d5ef3476add7d4436db24"
+    },
+    {
+      "colorCue": "green",
+      "reason": "color_evidence",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 551
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.6333333333333333
+      },
+      "minimumPixels": 70,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null,
+      "caseId": "case-004",
+      "sessionId": "20261022_180717",
+      "time": 300.25916666666666,
+      "box": [
+        0.407988,
+        0.382343,
+        0.430507,
+        0.421929
+      ],
+      "cropPixels": [
+        522,
+        275,
+        552,
+        304
+      ],
+      "imageSha256": "1de35d92725509a5fb47f577b38042f763e08e68dcc0af2916787c6d8c9717a4"
+    },
+    {
+      "colorCue": "green",
+      "reason": "color_evidence",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 449
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.5345238095238095
+      },
+      "minimumPixels": 68,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null,
+      "caseId": "case-005",
+      "sessionId": "20261022_180717",
+      "time": 300.85906666666665,
+      "box": [
+        0.398565,
+        0.348582,
+        0.419645,
+        0.387998
+      ],
+      "cropPixels": [
+        510,
+        250,
+        538,
+        280
+      ],
+      "imageSha256": "1a61938b9d2e3d6ba095251d5ad12cb3c5110e7e8c190d4103cd899f8e733de4"
+    },
+    {
+      "colorCue": "green",
+      "reason": "color_evidence",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 714
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.5833333333333334
+      },
+      "minimumPixels": 98,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null,
+      "caseId": "case-006",
+      "sessionId": "20261022_180717",
+      "time": 301.2589888888889,
+      "box": [
+        0.388868,
+        0.31213,
+        0.414408,
+        0.360559
+      ],
+      "cropPixels": [
+        497,
+        224,
+        531,
+        260
+      ],
+      "imageSha256": "f161da6a900d957ad975390e14506a5c79cdf1c41bab4a2dcb851b85f7e0e220"
+    },
+    {
+      "colorCue": "unknown",
+      "reason": "insufficient_color",
+      "pixelCounts": {
+        "red": 4,
+        "yellow": 0,
+        "green": 0
+      },
+      "pixelFractions": {
+        "red": 0.003246753246753247,
+        "yellow": 0.0,
+        "green": 0.0
+      },
+      "minimumPixels": 99,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null,
+      "caseId": "case-007",
+      "sessionId": "20261020_202922",
+      "time": 1802.265111111111,
+      "box": [
+        0.661867,
+        0.488186,
+        0.683179,
+        0.547919
+      ],
+      "cropPixels": [
+        847,
+        351,
+        875,
+        395
+      ],
+      "imageSha256": "fcd26f05d3435210a93010f6bef58ce4b21db2f17e60974a68fea91fdf3380fd"
+    }
+  ]
+}

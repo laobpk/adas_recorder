@@ -1,0 +1,16 @@
+{
+  "records": 106,
+  "errors": 0,
+  "observedHz": 1.7499598655162982,
+  "pipelineMedian": 531.3147919999999,
+  "preprocessMedian": 52.705052,
+  "frames": 785,
+  "videoSeconds": 59.3231,
+  "maxGap": 0.3999333333333297,
+  "config": {
+    "analysisIntervalMs": 500,
+    "renderPreview": false,
+    "samplingPolicy": "minimum_start_to_start_no_backlog",
+    "observationExpiryMs": 2500
+  }
+}

@@ -1,0 +1,962 @@
+[
+  {
+    "id": 0,
+    "session": "20261031_175639",
+    "time": 200.05655555555555,
+    "box": [
+      0.4236746,
+      0.09120586666666666,
+      0.44475224999999996,
+      0.17832346666666668
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.9999954700469971,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 1,
+    "session": "20261031_175639",
+    "time": 208.05517777777777,
+    "box": [
+      0.364183,
+      0.28675,
+      0.383895,
+      0.32346
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.9379943013191223,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 2,
+    "session": "20261031_175639",
+    "time": 210.05483333333333,
+    "box": [
+      0.361606,
+      0.290861,
+      0.381967,
+      0.330272
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.9965314269065857,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 3,
+    "session": "20261031_175639",
+    "time": 212.05447777777778,
+    "box": [
+      0.359749,
+      0.294613,
+      0.381635,
+      0.331775
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.8593254685401917,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 4,
+    "session": "20261031_175639",
+    "time": 214.05413333333334,
+    "box": [
+      0.360483,
+      0.293528,
+      0.381444,
+      0.33073
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.9579679369926453,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 5,
+    "session": "20261031_175639",
+    "time": 216.0537888888889,
+    "box": [
+      0.360621,
+      0.292112,
+      0.38113,
+      0.330706
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.713221549987793,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 6,
+    "session": "20261031_175639",
+    "time": 218.05344444444444,
+    "box": [
+      0.360922,
+      0.292374,
+      0.381385,
+      0.330531
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.8918219208717346,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 7,
+    "session": "20261031_175639",
+    "time": 220.0531,
+    "box": [
+      0.36081,
+      0.29478,
+      0.381955,
+      0.331714
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.6343029141426086,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 8,
+    "session": "20261031_175639",
+    "time": 222.05275555555556,
+    "box": [
+      0.361387,
+      0.292764,
+      0.380879,
+      0.330613
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.6192420125007629,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 9,
+    "session": "20261031_175639",
+    "time": 224.0524111111111,
+    "box": [
+      0.360261,
+      0.292507,
+      0.381932,
+      0.331965
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.8217233419418335,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 10,
+    "session": "20261031_175639",
+    "time": 226.05206666666666,
+    "box": [
+      0.361645,
+      0.292007,
+      0.38221,
+      0.330625
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.9003819823265076,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 11,
+    "session": "20261031_175639",
+    "time": 228.05172222222222,
+    "box": [
+      0.362226,
+      0.292724,
+      0.381503,
+      0.330133
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.5697305798530579,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 12,
+    "session": "20261031_175639",
+    "time": 230.0513777777778,
+    "box": [
+      0.359927,
+      0.292027,
+      0.380526,
+      0.33058
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.9114404320716858,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 13,
+    "session": "20261031_175639",
+    "time": 232.05103333333332,
+    "box": [
+      0.360641,
+      0.294219,
+      0.380797,
+      0.332032
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.9868956208229065,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 14,
+    "session": "20261031_175639",
+    "time": 234.05068888888889,
+    "box": [
+      0.360328,
+      0.295005,
+      0.381044,
+      0.330819
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.7342633605003357,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 15,
+    "session": "20261031_175639",
+    "time": 236.05034444444445,
+    "box": [
+      0.360367,
+      0.293895,
+      0.380989,
+      0.332153
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.6310626864433289,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 16,
+    "session": "20261031_175639",
+    "time": 238.05,
+    "box": [
+      0.361381,
+      0.295954,
+      0.381341,
+      0.331827
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.8268619775772095,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 17,
+    "session": "20261031_175639",
+    "time": 240.04965555555555,
+    "box": [
+      0.360837,
+      0.294619,
+      0.381049,
+      0.331144
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.6610015630722046,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 18,
+    "session": "20261031_175639",
+    "time": 240.04965555555555,
+    "box": [
+      0.41202835000000004,
+      0.2697962666666667,
+      0.42121005,
+      0.29203106666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "green",
+    "colorModelRawScore": 0.9541290402412415,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 19,
+    "session": "20261031_175639",
+    "time": 242.0493111111111,
+    "box": [
+      0.360755,
+      0.292316,
+      0.381486,
+      0.3325
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.8000020384788513,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 20,
+    "session": "20261031_175639",
+    "time": 242.0493111111111,
+    "box": [
+      0.5563412,
+      0.31347306666666663,
+      0.5659926000000001,
+      0.34017746666666665
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "green",
+    "colorModelRawScore": 0.9999949932098389,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 21,
+    "session": "20261031_175639",
+    "time": 244.05897777777778,
+    "box": [
+      0.360203,
+      0.293054,
+      0.380686,
+      0.331935
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.9278833270072937,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 22,
+    "session": "20261031_175639",
+    "time": 246.05863333333335,
+    "box": [
+      0.360118,
+      0.294517,
+      0.379945,
+      0.331089
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.9570145606994629,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 23,
+    "session": "20261031_175639",
+    "time": 248.05828888888888,
+    "box": [
+      0.361542,
+      0.29179,
+      0.38082,
+      0.329742
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "yellow",
+    "colorModelRawScore": 0.9735106825828552,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 24,
+    "session": "20261031_175639",
+    "time": 250.05794444444444,
+    "box": [
+      0.361009,
+      0.291624,
+      0.380983,
+      0.330154
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.9598674774169922,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 25,
+    "session": "20261031_175639",
+    "time": 250.05794444444444,
+    "box": [
+      0.55521645,
+      0.31647346666666665,
+      0.5659458500000001,
+      0.34180346666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "green",
+    "colorModelRawScore": 0.9999985694885254,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 26,
+    "session": "20261031_175639",
+    "time": 396.0194,
+    "box": [
+      0.7200245,
+      0.27552866666666664,
+      0.7343662999999999,
+      0.3193034666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9210659265518188,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 27,
+    "session": "20261031_175639",
+    "time": 398.01905555555555,
+    "box": [
+      0.57124125,
+      0.2633370666666667,
+      0.5827709,
+      0.30607866666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9999974966049194,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 28,
+    "session": "20261031_175639",
+    "time": 398.01905555555555,
+    "box": [
+      0.45591725,
+      0.30078226666666663,
+      0.46646515,
+      0.32221146666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "green",
+    "colorModelRawScore": 0.999872088432312,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 29,
+    "session": "20261031_175639",
+    "time": 400.02702222222223,
+    "box": [
+      0.5887846,
+      0.20627906666666668,
+      0.6111250500000001,
+      0.2649850666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9999006986618042,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 30,
+    "session": "20261031_175639",
+    "time": 400.02702222222223,
+    "box": [
+      0.4414176,
+      0.24457506666666667,
+      0.46427065,
+      0.2959134666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "green",
+    "colorModelRawScore": 0.9998461008071899,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 31,
+    "session": "20261031_175639",
+    "time": 442.0248111111111,
+    "box": [
+      0.56249075,
+      0.40210266666666666,
+      0.5711945,
+      0.45372866666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.85648512840271,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 32,
+    "session": "20261031_175639",
+    "time": 456.0224,
+    "box": [
+      0.64245525,
+      0.25355346666666667,
+      0.66113765,
+      0.31836106666666664
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.8698642253875732,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 33,
+    "session": "20261031_175639",
+    "time": 456.0224,
+    "box": [
+      0.437961,
+      0.220639,
+      0.462514,
+      0.270063
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.8970675468444824,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 34,
+    "session": "20261031_175639",
+    "time": 458.02205555555554,
+    "box": [
+      0.40223945,
+      0.10127746666666666,
+      0.42463875,
+      0.14554066666666665
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9576160311698914,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 35,
+    "session": "20261031_175639",
+    "time": 460.02171111111113,
+    "box": [
+      0.654481,
+      0.307475,
+      0.676178,
+      0.377117
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.8019228577613831,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 36,
+    "session": "20261031_175639",
+    "time": 460.02171111111113,
+    "box": [
+      0.667719,
+      0.225295,
+      0.689624,
+      0.296393
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "unknown",
+    "colorModelRawScore": 0.5678609609603882,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 37,
+    "session": "20261031_175639",
+    "time": 460.02171111111113,
+    "box": [
+      0.058334,
+      0.244832,
+      0.079232,
+      0.301332
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9999994039535522,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 38,
+    "session": "20261031_175639",
+    "time": 478.0085888888889,
+    "box": [
+      0.609144,
+      0.341152,
+      0.624971,
+      0.397434
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "green",
+    "colorModelRawScore": 0.9997366070747375,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 39,
+    "session": "20261031_175639",
+    "time": 480.0182555555556,
+    "box": [
+      0.48855645000000003,
+      0.2559830666666667,
+      0.5001279000000001,
+      0.30352866666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9998788833618164,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 40,
+    "session": "20261031_175639",
+    "time": 480.0182555555556,
+    "box": [
+      0.51773615,
+      0.2657578666666667,
+      0.5327720499999999,
+      0.2955182666666667
+    ],
+    "numericReadings": [
+      {
+        "text": "19",
+        "score": 0.9951
+      }
+    ],
+    "numericDisplaySuspect": true,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.92719566822052,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "numeric_evidence_requires_type_review"
+  },
+  {
+    "id": 41,
+    "session": "20261031_175639",
+    "time": 482.0079,
+    "box": [
+      0.4785855,
+      0.19184626666666665,
+      0.49430725,
+      0.25523746666666663
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9997833371162415,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 42,
+    "session": "20261031_175639",
+    "time": 482.0079,
+    "box": [
+      0.52530415,
+      0.20736026666666668,
+      0.53706535,
+      0.2457386666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9997995495796204,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 43,
+    "session": "20261031_175639",
+    "time": 482.0079,
+    "box": [
+      0.5113853,
+      0.20761746666666667,
+      0.52391815,
+      0.24511146666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9999805688858032,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 44,
+    "session": "20261031_175639",
+    "time": 484.01756666666665,
+    "box": [
+      0.46655535,
+      0.11942706666666666,
+      0.48553035,
+      0.19881226666666668
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9999878406524658,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 45,
+    "session": "20261031_175639",
+    "time": 484.01756666666665,
+    "box": [
+      0.5244362499999999,
+      0.13488426666666667,
+      0.5435064000000001,
+      0.1867714666666667
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9237709641456604,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 46,
+    "session": "20261031_175639",
+    "time": 486.01722222222224,
+    "box": [
+      0.454961,
+      0.052954,
+      0.479075,
+      0.151453
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9999837875366211,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 47,
+    "session": "20261031_175639",
+    "time": 486.01722222222224,
+    "box": [
+      0.521398,
+      0.076916,
+      0.546717,
+      0.140384
+    ],
+    "numericReadings": [
+      {
+        "text": "13",
+        "score": 0.95356
+      }
+    ],
+    "numericDisplaySuspect": true,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9943397641181946,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "numeric_evidence_requires_type_review"
+  },
+  {
+    "id": 48,
+    "session": "20261031_175639",
+    "time": 488.0168777777778,
+    "box": [
+      0.451858,
+      0.040114,
+      0.476357,
+      0.139406
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9999957084655762,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  },
+  {
+    "id": 49,
+    "session": "20261031_175639",
+    "time": 490.0165333333333,
+    "box": [
+      0.451818,
+      0.04171,
+      0.476779,
+      0.142178
+    ],
+    "numericReadings": [],
+    "numericDisplaySuspect": false,
+    "colorModelLabel": "red",
+    "colorModelRawScore": 0.9999936819076538,
+    "objectType": "unknown",
+    "signalState": "unknown",
+    "applicability": "unknown",
+    "reason": "lamp_identity_unverified"
+  }
+]

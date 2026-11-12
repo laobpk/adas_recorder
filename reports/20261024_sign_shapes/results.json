@@ -1,0 +1,1970 @@
+{
+  "policy": {
+    "minimumSide": 12,
+    "aspectRange": [
+      0.65,
+      1.5
+    ],
+    "minimumRingRed": 0.12,
+    "minimumWhiteCenter": 0.35,
+    "minimumRingContrast": 0.06,
+    "minimumRedSectors": 6
+  },
+  "scope": "Development appearance experiment, no validated type classifier",
+  "datasets": [
+    {
+      "input": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_day_sign_scan\\cases.json",
+      "inputSha256": "5fbea4cb0cd83a84fc47bc7dcc0ee7867d81291d6e14b5f873193aa6acff9b01",
+      "rows": [
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 32,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.5212765957446809,
+            "centerRed": 0.875,
+            "centerWhite": 1.0,
+            "redSectors": 7,
+            "aspect": 1.0
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-00",
+          "sessionId": "20261023_073854",
+          "time": 20.007366666666666,
+          "cropPixels": [
+            390,
+            142,
+            410,
+            162
+          ],
+          "imageSha256": "63c39bb0b38c4490b22c95ac2a1dbfdcc65fe65a4446673be922c4e37adb6227",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 1260,
+              "yellow": 168,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.46944858420268254,
+              "yellow": 0.06259314456035768,
+              "green": 0.0
+            },
+            "minimumPixels": 215,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.805863708399366,
+            "centerRed": 0.5849056603773585,
+            "centerWhite": 0.5830188679245283,
+            "redSectors": 8,
+            "aspect": 0.7213114754098361
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-01",
+          "sessionId": "20261023_073854",
+          "time": 80.06428888888888,
+          "cropPixels": [
+            842,
+            314,
+            886,
+            375
+          ],
+          "imageSha256": "5e036330e2899f1815ad0ba35af41e723ed241974c7e5330a9fce430b4f3c1b4",
+          "assistantReview": {
+            "caseId": "candidate-01",
+            "kind": "other_text_board",
+            "visibleNumber": null,
+            "applicability": "unknown",
+            "note": "Red roadside notice board, not a speed sign."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 124,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.21678321678321677,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 46,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6325757575757576,
+            "centerRed": 0.9537037037037037,
+            "centerWhite": 0.28703703703703703,
+            "redSectors": 8,
+            "aspect": 1.1818181818181819
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-02",
+          "sessionId": "20261023_073854",
+          "time": 210.04082222222223,
+          "cropPixels": [
+            810,
+            356,
+            836,
+            378
+          ],
+          "imageSha256": "fa6259acda3971a6db7aa854603da29a7987eef1cd6f82d16819ef6e44e6ea2e",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 23,
+              "yellow": 20,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.05808080808080808,
+              "yellow": 0.050505050505050504,
+              "green": 0.0
+            },
+            "minimumPixels": 32,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.29347826086956524,
+            "centerRed": 0.9444444444444444,
+            "centerWhite": 0.08333333333333333,
+            "redSectors": 5,
+            "aspect": 1.2222222222222223
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-03",
+          "sessionId": "20261023_073854",
+          "time": 810.0056333333333,
+          "cropPixels": [
+            100,
+            420,
+            122,
+            438
+          ],
+          "imageSha256": "ca7b8c5414cb68c10ba2a4d3e65f5f00bbe9a8a0cf4023a1ea08730be2b229cc",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 2,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.004132231404958678,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 39,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.5660377358490566,
+            "centerRed": 0.9545454545454546,
+            "centerWhite": 0.9318181818181818,
+            "redSectors": 8,
+            "aspect": 1.0
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-04",
+          "sessionId": "20261023_073854",
+          "time": 820.0038333333333,
+          "cropPixels": [
+            16,
+            128,
+            38,
+            150
+          ],
+          "imageSha256": "8e90c40a47ec14f302628f4720726388be480634db85e395e5e20cd430dcfd39",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 58,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.0725,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 64,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.4148936170212766,
+            "centerRed": 0.95625,
+            "centerWhite": 0.6125,
+            "redSectors": 8,
+            "aspect": 1.28
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-05",
+          "sessionId": "20261023_073854",
+          "time": 840.0004555555555,
+          "cropPixels": [
+            532,
+            382,
+            564,
+            407
+          ],
+          "imageSha256": "a452a6ab4517a3072ccfc005ed0e7cd98e5230af1b341cf6bed88298f65bbc07",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "yellow",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 20,
+              "yellow": 170,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.047619047619047616,
+              "yellow": 0.40476190476190477,
+              "green": 0.0
+            },
+            "minimumPixels": 34,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.4292929292929293,
+            "centerRed": 0.8837209302325582,
+            "centerWhite": 0.37209302325581395,
+            "redSectors": 7,
+            "aspect": 1.05
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-06",
+          "sessionId": "20261023_073854",
+          "time": 1330.0491777777777,
+          "cropPixels": [
+            660,
+            406,
+            681,
+            426
+          ],
+          "imageSha256": "63d379175d30180df16c399cb65b4d29e69127f80818983cc0f597b24db67896",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "yellow",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 63,
+              "yellow": 399,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.06363636363636363,
+              "yellow": 0.403030303030303,
+              "green": 0.0
+            },
+            "minimumPixels": 80,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.5384615384615384,
+            "centerRed": 0.75,
+            "centerWhite": 0.5561224489795918,
+            "redSectors": 8,
+            "aspect": 1.1
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-07",
+          "sessionId": "20261023_073854",
+          "time": 1340.047388888889,
+          "cropPixels": [
+            791,
+            412,
+            824,
+            442
+          ],
+          "imageSha256": "834ea18ef3f17653005116fd2a942ed16ba7ced043e94ecd541132f746e22c04",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 23,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.024731182795698924,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 75,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6355140186915887,
+            "centerRed": 0.0,
+            "centerWhite": 0.6166666666666667,
+            "redSectors": 8,
+            "aspect": 0.967741935483871
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-08",
+          "sessionId": "20261023_073854",
+          "time": 1750.0433777777778,
+          "cropPixels": [
+            714,
+            342,
+            744,
+            373
+          ],
+          "imageSha256": "6629ad73d336e4adf2446dff299724fcdc37f29e6d61b8db32bf7ab40c124093",
+          "assistantReview": {
+            "caseId": "candidate-08",
+            "kind": "speed_limit_sign",
+            "visibleNumber": 80,
+            "supplementaryText": "unresolved",
+            "applicability": "unknown",
+            "note": "Full original image inspected. Red-ring 80 visible; supplementary plate present but not transcribed. Does not establish current effective vehicle speed limit."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 41,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.30701754385964913,
+            "centerRed": 0.79,
+            "centerWhite": 0.38,
+            "redSectors": 6,
+            "aspect": 1.0454545454545454
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-09",
+          "sessionId": "20261023_073854",
+          "time": 1990.0019666666667,
+          "cropPixels": [
+            817,
+            463,
+            840,
+            485
+          ],
+          "imageSha256": "23f95030bff3ac948b04969b9738570e852f9afb266e6e6efac08cdcf3b8472b",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 108,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.08585055643879173,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 101,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6322033898305085,
+            "centerRed": 0.0,
+            "centerWhite": 0.7235772357723578,
+            "redSectors": 8,
+            "aspect": 0.918918918918919
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-10",
+          "sessionId": "20261023_073854",
+          "time": 2030.0617777777777,
+          "cropPixels": [
+            700,
+            322,
+            734,
+            359
+          ],
+          "imageSha256": "0b7c832a1567973d8e1786c2192cb1bc385b25786321da80d4312af63f9e3c72",
+          "assistantReview": {
+            "caseId": "candidate-10",
+            "kind": "speed_limit_sign",
+            "visibleNumber": 60,
+            "supplementaryText": "出口",
+            "applicability": "unknown",
+            "note": "Full original image inspected. Exit supplementary plate visible; do not generalize to every lane or main road."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 233,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.2869458128078818,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 65,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.656084656084656,
+            "centerRed": 0.6419753086419753,
+            "centerWhite": 0.41975308641975306,
+            "redSectors": 8,
+            "aspect": 0.9655172413793104
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-11",
+          "sessionId": "20261023_073854",
+          "time": 2270.020233333333,
+          "cropPixels": [
+            530,
+            412,
+            558,
+            441
+          ],
+          "imageSha256": "055b8306a3d7d269c523874115c17192a820153848f1a3540a2a24b566a06320",
+          "assistantReview": {
+            "caseId": "candidate-11",
+            "kind": "vehicle_lamp",
+            "visibleNumber": null,
+            "applicability": "unknown",
+            "note": "Circular red tail lamp in contact sheet, not evidence of a traffic signal."
+          }
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 587,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.33295519001701646,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 142,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.8481927710843373,
+            "centerRed": 0.6376811594202898,
+            "centerWhite": 0.463768115942029,
+            "redSectors": 8,
+            "aspect": 1.048780487804878
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-12",
+          "sessionId": "20261023_073854",
+          "time": 2330.0096444444443,
+          "cropPixels": [
+            372,
+            413,
+            415,
+            454
+          ],
+          "imageSha256": "83659742ff41eedbe9a80348507dc9b0ac6bd4ef6040be461f2abd75fd4c5310",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 399,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.25609756097560976,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 125,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.8391891891891892,
+            "centerRed": 0.5194805194805194,
+            "centerWhite": 0.5454545454545454,
+            "redSectors": 8,
+            "aspect": 0.926829268292683
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-13",
+          "sessionId": "20261023_073854",
+          "time": 2330.0096444444443,
+          "cropPixels": [
+            668,
+            422,
+            706,
+            463
+          ],
+          "imageSha256": "83659742ff41eedbe9a80348507dc9b0ac6bd4ef6040be461f2abd75fd4c5310",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 168,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.5516194331983806,
+            "centerRed": 0.1188118811881188,
+            "centerWhite": 0.5198019801980198,
+            "redSectors": 7,
+            "aspect": 0.84
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-14",
+          "sessionId": "20261023_073854",
+          "time": 2370.0028666666667,
+          "cropPixels": [
+            347,
+            338,
+            389,
+            388
+          ],
+          "imageSha256": "a400a9576eaf12558ed136e33545e1ba7a2dcb4e081466a3704441eef0e8c2be",
+          "assistantReview": {
+            "caseId": "candidate-14",
+            "kind": "other_road_sign",
+            "visibleNumber": null,
+            "applicability": "unknown",
+            "note": "Turn-prohibition symbol in contact sheet, not a speed digit sign."
+          }
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 5,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.0020408163265306124,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 196,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.7551903114186851,
+            "centerRed": 0.06485355648535565,
+            "centerWhite": 0.5146443514644351,
+            "redSectors": 8,
+            "aspect": 1.0204081632653061
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-15",
+          "sessionId": "20261023_073854",
+          "time": 2390.0659,
+          "cropPixels": [
+            310,
+            321,
+            360,
+            370
+          ],
+          "imageSha256": "131e4b992d19ccccba5f51f02a988372b6f9fdf541b821539a0b5492bd5b6016",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 208,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.742671009771987,
+            "centerRed": 0.06944444444444445,
+            "centerWhite": 0.5218253968253969,
+            "redSectors": 8,
+            "aspect": 1.04
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-16",
+          "sessionId": "20261023_073854",
+          "time": 2400.064177777778,
+          "cropPixels": [
+            316,
+            318,
+            368,
+            368
+          ],
+          "imageSha256": "6bf95966f387f4b87cb68e7bc6d2af16b241a15592eeff00c002b9696c241285",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 63,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.016137295081967214,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 313,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.7761437908496732,
+            "centerRed": 0.07421875,
+            "centerWhite": 0.5455729166666666,
+            "redSectors": 8,
+            "aspect": 1.0491803278688525
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-17",
+          "sessionId": "20261023_073854",
+          "time": 2410.0622444444443,
+          "cropPixels": [
+            278,
+            293,
+            342,
+            354
+          ],
+          "imageSha256": "6f0004e12f843443305848de990102e3d78e00358119289d49d36c35cae7b9f5",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 2,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.002777777777777778,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 58,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.35714285714285715,
+            "centerRed": 0.7714285714285715,
+            "centerWhite": 0.19285714285714287,
+            "redSectors": 6,
+            "aspect": 0.8
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-18",
+          "sessionId": "20261023_073854",
+          "time": 2780.0657333333334,
+          "cropPixels": [
+            722,
+            214,
+            746,
+            244
+          ],
+          "imageSha256": "20ea6423ab717aba63742e22d24a21978b783e9b29c6ea6665243e1bb37ed434",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 819,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.3276,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 200,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.9360068259385665,
+            "centerRed": 0.40702479338842973,
+            "centerWhite": 0.762396694214876,
+            "redSectors": 8,
+            "aspect": 1.0
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-19",
+          "sessionId": "20261023_073854",
+          "time": 2800.0622,
+          "cropPixels": [
+            996,
+            160,
+            1046,
+            210
+          ],
+          "imageSha256": "611158b9bd448bcf8488c00dee0975bb46a7091bf11a05db48d53630f2aec5ff",
+          "assistantReview": {
+            "caseId": "candidate-19",
+            "kind": "stop_sign_candidate",
+            "visibleText": "停",
+            "visibleNumber": null,
+            "applicability": "unknown",
+            "note": "Octagonal sign with visible text; road applicability not assessed."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 92,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.24210526315789474,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 31,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6206896551724138,
+            "centerRed": 0.782051282051282,
+            "centerWhite": 0.717948717948718,
+            "redSectors": 8,
+            "aspect": 1.0526315789473684
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-20",
+          "sessionId": "20261023_073854",
+          "time": 2900.0449555555556,
+          "cropPixels": [
+            492,
+            348,
+            512,
+            367
+          ],
+          "imageSha256": "2ac4890003b2e683b20e54162b3b4316277d61b4ce280f77d99aee0dba107dfd",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 1169,
+              "yellow": 0,
+              "green": 1
+            },
+            "pixelFractions": {
+              "red": 0.302536231884058,
+              "yellow": 0.0,
+              "green": 0.0002587991718426501
+            },
+            "minimumPixels": 310,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.8528446389496718,
+            "centerRed": 0.4775132275132275,
+            "centerWhite": 0.6970899470899471,
+            "redSectors": 8,
+            "aspect": 1.2321428571428572
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-21",
+          "sessionId": "20261023_073854",
+          "time": 2910.0432333333333,
+          "cropPixels": [
+            52,
+            238,
+            121,
+            294
+          ],
+          "imageSha256": "715869a97db669e597502382d130fd2fc31141d75552307e8f978031bcc1d336",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 1069,
+              "yellow": 0,
+              "green": 30
+            },
+            "pixelFractions": {
+              "red": 0.29112200435729846,
+              "yellow": 0.0,
+              "green": 0.008169934640522876
+            },
+            "minimumPixels": 294,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.8954965357967667,
+            "centerRed": 0.4958100558659218,
+            "centerWhite": 0.7108938547486033,
+            "redSectors": 8,
+            "aspect": 1.2592592592592593
+          },
+          "reason": "appearance_only",
+          "caseId": "candidate-22",
+          "sessionId": "20261023_073854",
+          "time": 2940.0380555555557,
+          "cropPixels": [
+            52,
+            242,
+            120,
+            296
+          ],
+          "imageSha256": "82164a841a04288b614629a488e2f3508ab91c240d614f28a822146769e6026f",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 21,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.03230769230769231,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 52,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.635483870967742,
+            "centerRed": 0.7384615384615385,
+            "centerWhite": 0.9538461538461539,
+            "redSectors": 8,
+            "aspect": 1.04
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "candidate-23",
+          "sessionId": "20261023_073854",
+          "time": 2990.0294777777776,
+          "cropPixels": [
+            726,
+            286,
+            752,
+            311
+          ],
+          "imageSha256": "7c1cfc3967c4d2db37ad0e12e3ab6513f69d4c345e98a81e5590be474a4c53df",
+          "assistantReview": null
+        }
+      ]
+    },
+    {
+      "input": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_signal_sign_start\\cases.json",
+      "inputSha256": "5629da48c9084cc58e9de146f8bcca8b5446688575a951452806ec39d1272270",
+      "rows": [
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 71,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.0,
+            "centerRed": 0.0,
+            "centerWhite": 0.36046511627906974,
+            "redSectors": 0,
+            "aspect": 0.55
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "case-001",
+          "sessionId": "20261022_073907",
+          "time": 3001.2237777777777,
+          "cropPixels": [
+            497,
+            273,
+            519,
+            313
+          ],
+          "imageSha256": "623f45abac78ea915194768ef913ef42ac15e40219a6d05fe56ccb7a7d14208a",
+          "assistantReview": {
+            "caseId": "case-001",
+            "kind": "traffic_light",
+            "visibleState": "unknown",
+            "applicability": "unknown",
+            "note": "Side-facing lamp housing; do not interpret dark appearance as red or off."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 205
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.06507936507936508
+            },
+            "minimumPixels": 252,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.0,
+            "centerRed": 0.0,
+            "centerWhite": 0.33114754098360655,
+            "redSectors": 0,
+            "aspect": 0.56
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "case-002",
+          "sessionId": "20261022_073907",
+          "time": 3005.2230777777777,
+          "cropPixels": [
+            400,
+            160,
+            442,
+            235
+          ],
+          "imageSha256": "0e34e5ef66bf783782b568ecdf942c6f45b25b525cae07087caf9ff305f7a29a",
+          "assistantReview": {
+            "caseId": "case-002",
+            "kind": "traffic_light",
+            "visibleState": "unknown",
+            "applicability": "unknown",
+            "note": "Side-facing lamp housing; front illuminated aspect not reliably visible."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 212
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.06641604010025062
+            },
+            "minimumPixels": 256,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.0,
+            "centerRed": 0.0,
+            "centerWhite": 0.30357142857142855,
+            "redSectors": 0,
+            "aspect": 0.5526315789473685
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "case-003",
+          "sessionId": "20261022_073907",
+          "time": 3010.222222222222,
+          "cropPixels": [
+            405,
+            166,
+            447,
+            242
+          ],
+          "imageSha256": "b4b6b6413a5d8f76a8e3d2e0fa44b6c9b7ba76ca721d5ef3476add7d4436db24",
+          "assistantReview": {
+            "caseId": "case-003",
+            "kind": "traffic_light",
+            "visibleState": "unknown",
+            "applicability": "unknown",
+            "note": "Side-facing lamp housing; vehicle lane applicability unconfirmed."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "green",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 551
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.6333333333333333
+            },
+            "minimumPixels": 70,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.0,
+            "centerRed": 0.0,
+            "centerWhite": 1.0,
+            "redSectors": 0,
+            "aspect": 1.0344827586206897
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "case-004",
+          "sessionId": "20261022_180717",
+          "time": 300.25916666666666,
+          "cropPixels": [
+            522,
+            275,
+            552,
+            304
+          ],
+          "imageSha256": "1de35d92725509a5fb47f577b38042f763e08e68dcc0af2916787c6d8c9717a4",
+          "assistantReview": {
+            "caseId": "case-004",
+            "kind": "traffic_light",
+            "visibleState": "green",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "note": "Visible green glow; saturated center prevents reliable arrow/shape judgment."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "green",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 449
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.5345238095238095
+            },
+            "minimumPixels": 68,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.0,
+            "centerRed": 0.0,
+            "centerWhite": 1.0,
+            "redSectors": 0,
+            "aspect": 0.9333333333333333
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "case-005",
+          "sessionId": "20261022_180717",
+          "time": 300.85906666666665,
+          "cropPixels": [
+            510,
+            250,
+            538,
+            280
+          ],
+          "imageSha256": "1a61938b9d2e3d6ba095251d5ad12cb3c5110e7e8c190d4103cd899f8e733de4",
+          "assistantReview": {
+            "caseId": "case-005",
+            "kind": "traffic_light",
+            "visibleState": "green",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "note": "Visible green glow; not permission to proceed."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "green",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 0,
+              "yellow": 0,
+              "green": 714
+            },
+            "pixelFractions": {
+              "red": 0.0,
+              "yellow": 0.0,
+              "green": 0.5833333333333334
+            },
+            "minimumPixels": 98,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.0,
+            "centerRed": 0.0,
+            "centerWhite": 1.0,
+            "redSectors": 0,
+            "aspect": 0.9444444444444444
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "case-006",
+          "sessionId": "20261022_180717",
+          "time": 301.2589888888889,
+          "cropPixels": [
+            497,
+            224,
+            531,
+            260
+          ],
+          "imageSha256": "f161da6a900d957ad975390e14506a5c79cdf1c41bab4a2dcb851b85f7e0e220",
+          "assistantReview": {
+            "caseId": "case-006",
+            "kind": "traffic_light",
+            "visibleState": "green",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "note": "Visible green glow; saturated, no direction label."
+          }
+        },
+        {
+          "typeCue": "unknown",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 4,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.003246753246753247,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 99,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.16379310344827586,
+            "centerRed": 0.25,
+            "centerWhite": 0.75,
+            "redSectors": 5,
+            "aspect": 0.6363636363636364
+          },
+          "reason": "insufficient_ring_structure",
+          "caseId": "case-007",
+          "sessionId": "20261020_202922",
+          "time": 1802.265111111111,
+          "cropPixels": [
+            847,
+            351,
+            875,
+            395
+          ],
+          "imageSha256": "fcd26f05d3435210a93010f6bef58ce4b21db2f17e60974a68fea91fdf3380fd",
+          "assistantReview": {
+            "caseId": "case-007",
+            "kind": "road_sign",
+            "signType": "unknown",
+            "speedLimitKmh": null,
+            "applicability": "unknown",
+            "note": "Circular roadside signs, not a traffic light. Do not infer speed restriction from red ring or uncertain digits; weight/height/other restriction not ruled out."
+          }
+        }
+      ]
+    },
+    {
+      "input": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_sign_sequence\\limit80\\candidates.json",
+      "inputSha256": "2ffb487e41a5ef0c030f405715aacf29eee88ae957d68dc60bf81990b84df535",
+      "rows": [
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 2,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.003787878787878788,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 43,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.5040322580645161,
+            "centerRed": 0.0,
+            "centerWhite": 0.79,
+            "redSectors": 8,
+            "aspect": 1.0909090909090908
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-01-candidate-00",
+          "sessionId": "20261023_073854",
+          "time": 1749.5101444444444,
+          "cropPixels": [
+            658,
+            358,
+            682,
+            380
+          ],
+          "imageSha256": "3e37584aa717c4d0d4f161be74c92d6ae2fffe7fd71c98350e88c7e57cf6afd3",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 23,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.024731182795698924,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 75,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6355140186915887,
+            "centerRed": 0.0,
+            "centerWhite": 0.6166666666666667,
+            "redSectors": 8,
+            "aspect": 0.967741935483871
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-02-candidate-01",
+          "sessionId": "20261023_073854",
+          "time": 1750.0433777777778,
+          "cropPixels": [
+            714,
+            342,
+            744,
+            373
+          ],
+          "imageSha256": "6629ad73d336e4adf2446dff299724fcdc37f29e6d61b8db32bf7ab40c124093",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 62,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.02930056710775047,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 170,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6011904761904762,
+            "centerRed": 0.0,
+            "centerWhite": 0.5637254901960784,
+            "redSectors": 8,
+            "aspect": 1.0
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-03-candidate-02",
+          "sessionId": "20261023_073854",
+          "time": 1750.5099666666667,
+          "cropPixels": [
+            818,
+            310,
+            864,
+            356
+          ],
+          "imageSha256": "4b431c794bde1f7f67da68cabbe0dc2caefcfeed5ba2059b2da32207a5a4f670",
+          "assistantReview": null
+        }
+      ]
+    },
+    {
+      "input": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_sign_sequence\\limit60\\candidates.json",
+      "inputSha256": "411008c0d3ceabb044aa37095bac94815818e32bc71e3dd02ee02a16f792118c",
+      "rows": [
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 12,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.02,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 48,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.5441176470588235,
+            "centerRed": 0.0,
+            "centerWhite": 0.8951612903225806,
+            "redSectors": 8,
+            "aspect": 0.96
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-00-candidate-00",
+          "sessionId": "20261023_073854",
+          "time": 2029.0619555555556,
+          "cropPixels": [
+            634,
+            350,
+            658,
+            375
+          ],
+          "imageSha256": "541e53e9ab9fe7f8f05d437499c2fdf4978a1c9b0864ea26d505e3afbcbac52a",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "unknown",
+            "reason": "insufficient_color",
+            "pixelCounts": {
+              "red": 32,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.042440318302387266,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 61,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6,
+            "centerRed": 0.0,
+            "centerWhite": 0.84,
+            "redSectors": 8,
+            "aspect": 0.896551724137931
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-01-candidate-01",
+          "sessionId": "20261023_073854",
+          "time": 2029.5285444444444,
+          "cropPixels": [
+            658,
+            342,
+            684,
+            371
+          ],
+          "imageSha256": "dee8efa43ced7eedd2f119d894ae2acc664c8b83e22c60af9bcd4641070b7bf0",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 108,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.08585055643879173,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 101,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6322033898305085,
+            "centerRed": 0.0,
+            "centerWhite": 0.7235772357723578,
+            "redSectors": 8,
+            "aspect": 0.918918918918919
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-02-candidate-02",
+          "sessionId": "20261023_073854",
+          "time": 2030.0617777777777,
+          "cropPixels": [
+            700,
+            322,
+            734,
+            359
+          ],
+          "imageSha256": "0b7c832a1567973d8e1786c2192cb1bc385b25786321da80d4312af63f9e3c72",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 350,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.1519097222222222,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 185,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6272563176895307,
+            "centerRed": 0.0,
+            "centerWhite": 0.6830357142857143,
+            "redSectors": 8,
+            "aspect": 1.0
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-03-candidate-03",
+          "sessionId": "20261023_073854",
+          "time": 2030.5283666666667,
+          "cropPixels": [
+            768,
+            294,
+            816,
+            342
+          ],
+          "imageSha256": "7ac48919e88e1f730e239e5f03bbef9b6082ef9be89257d1397cc7d9535ce2a7",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 1264,
+              "yellow": 0,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.14656771799628943,
+              "yellow": 0.0,
+              "green": 0.0
+            },
+            "minimumPixels": 690,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.5883218842001963,
+            "centerRed": 0.0017814726840855108,
+            "centerWhite": 0.671021377672209,
+            "redSectors": 8,
+            "aspect": 1.1136363636363635
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-04-candidate-04",
+          "sessionId": "20261023_073854",
+          "time": 2031.061611111111,
+          "cropPixels": [
+            976,
+            204,
+            1074,
+            292
+          ],
+          "imageSha256": "2e6155dbca4c9799a65221777d6cf84fda19cfaa44cff43e4e8c01059421e0e7",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 55,
+              "yellow": 10,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.08487654320987655,
+              "yellow": 0.015432098765432098,
+              "green": 0.0
+            },
+            "minimumPixels": 52,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.7162162162162162,
+            "centerRed": 0.03125,
+            "centerWhite": 0.8359375,
+            "redSectors": 8,
+            "aspect": 0.8888888888888888
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-05-candidate-05",
+          "sessionId": "20261023_073854",
+          "time": 2031.5282,
+          "cropPixels": [
+            654,
+            346,
+            678,
+            373
+          ],
+          "imageSha256": "df13a7593c1a451cfcaaee2a63a443d8404c02326712d7eb405dd45199de2a85",
+          "assistantReview": null
+        },
+        {
+          "typeCue": "red_ring_white_center",
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "colorEvidence": {
+            "colorCue": "red",
+            "reason": "color_evidence",
+            "pixelCounts": {
+              "red": 125,
+              "yellow": 6,
+              "green": 0
+            },
+            "pixelFractions": {
+              "red": 0.10850694444444445,
+              "yellow": 0.005208333333333333,
+              "green": 0.0
+            },
+            "minimumPixels": 93,
+            "trafficLightType": "unverified",
+            "signalState": "unknown",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "speedLimitKmh": null
+          },
+          "features": {
+            "ringRed": 0.6672932330827067,
+            "centerRed": 0.0043859649122807015,
+            "centerWhite": 0.7456140350877193,
+            "redSectors": 8,
+            "aspect": 0.8888888888888888
+          },
+          "reason": "appearance_only",
+          "caseId": "frame-06-candidate-06",
+          "sessionId": "20261023_073854",
+          "time": 2032.0614333333333,
+          "cropPixels": [
+            690,
+            330,
+            722,
+            366
+          ],
+          "imageSha256": "6a8907cfa52b05b8a6ec0cbc31c8e2d5ef637d0bd38e058b59f19c9dcea3f97a",
+          "assistantReview": null
+        }
+      ]
+    }
+  ]
+}

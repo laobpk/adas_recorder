@@ -1,0 +1,282 @@
+{
+  "summary": {
+    "frames": 20,
+    "laneChangeFrames": [
+      "1103pm-02"
+    ],
+    "sides": {
+      "ok": 28,
+      "drawn": 10,
+      "unsure": 0
+    },
+    "sidesJudged": 38,
+    "okRate": 0.737,
+    "drawnErrorPx": {
+      "count": 20,
+      "median": 119.1,
+      "max": 443.0
+    },
+    "note": "\"ok\" is the reviewer judgement, not a measured value; drawn sides give the pixel error. Lane-change frames are excluded from boundary accuracy."
+  },
+  "frames": [
+    {
+      "sample": "1103am-01",
+      "sides": {
+        "left": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": -45.8,
+            "0.8": 80.8
+          },
+          "slopeDiff": 0.55
+        },
+        "right": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": 19.1,
+            "0.8": -151.7
+          },
+          "slopeDiff": -0.741
+        }
+      }
+    },
+    {
+      "sample": "1103am-03",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": -104.4,
+            "0.8": -284.7
+          },
+          "slopeDiff": -0.783
+        }
+      }
+    },
+    {
+      "sample": "1103am-04",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": -132.7,
+            "0.8": -443.0
+          },
+          "slopeDiff": -1.347
+        }
+      }
+    },
+    {
+      "sample": "1103am-05",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1103am-06",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1103am-08",
+      "sides": {
+        "left": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": 120.2,
+            "0.8": 369.0
+          },
+          "slopeDiff": 1.08
+        },
+        "right": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": -50.3,
+            "0.8": -221.5
+          },
+          "slopeDiff": -0.743
+        }
+      }
+    },
+    {
+      "sample": "1103am-10",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": -100.9,
+            "0.8": -282.0
+          },
+          "slopeDiff": -0.786
+        }
+      }
+    },
+    {
+      "sample": "1104am-02",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": 0.9,
+            "0.8": -226.1
+          },
+          "slopeDiff": -0.985
+        }
+      }
+    },
+    {
+      "sample": "1104am-03",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1104am-04",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1104am-05",
+      "sides": {
+        "left": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": -64.3,
+            "0.8": -117.9
+          },
+          "slopeDiff": -0.233
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1104am-06",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1104am-07",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1103pm-05",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1103pm-06",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1103pm-07",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1103pm-08",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "drawn",
+          "deltaPx": {
+            "0.62": -41.9,
+            "0.8": -195.2
+          },
+          "slopeDiff": -0.666
+        }
+      }
+    },
+    {
+      "sample": "1103pm-09",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "sample": "1103pm-11",
+      "sides": {
+        "left": {
+          "verdict": "ok"
+        },
+        "right": {
+          "verdict": "ok"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+test_center_ambiguity (test_lane_relation.LaneTests.test_center_ambiguity) ... ok
+test_input_and_unknown_meaning (test_lane_relation.LaneTests.test_input_and_unknown_meaning) ... ok
+test_local_gap (test_lane_relation.LaneTests.test_local_gap) ... ok
+test_missing (test_lane_relation.LaneTests.test_missing) ... ok
+test_no_extrapolation (test_lane_relation.LaneTests.test_no_extrapolation) ... ok
+test_relations (test_lane_relation.LaneTests.test_relations) ... ok
+test_stale (test_lane_relation.LaneTests.test_stale) ... ok
+test_branch (test_lane_shape.ShapeTests.test_branch) ... ok
+test_long_narrow (test_lane_shape.ShapeTests.test_long_narrow) ... ok
+test_rejected_pair_not_replaced (test_lane_shape.ShapeTests.test_rejected_pair_not_replaced) ... ok
+test_short_marking (test_lane_shape.ShapeTests.test_short_marking) ... ok
+test_wide (test_lane_shape.ShapeTests.test_wide) ... ok
+test_arrow_stem_is_not_semantic_confirmation (test_lane_local_support.LocalSupportTests.test_arrow_stem_is_not_semantic_confirmation) ... ok
+test_missing_and_invalid (test_lane_local_support.LocalSupportTests.test_missing_and_invalid) ... ok
+test_remote_branch_does_not_remove_local_evidence (test_lane_local_support.LocalSupportTests.test_remote_branch_does_not_remove_local_evidence) ... ok
+test_short_visible_piece_has_no_extrapolation (test_lane_local_support.LocalSupportTests.test_short_visible_piece_has_no_extrapolation) ... ok
+test_straight_and_immutable (test_lane_local_support.LocalSupportTests.test_straight_and_immutable) ... ok
+test_clipped_small_box (test_road_context.RoadContextTests.test_clipped_small_box) ... ok
+test_full_and_empty (test_road_context.RoadContextTests.test_full_and_empty) ... ok
+test_holes (test_road_context.RoadContextTests.test_holes) ... ok
+test_input_unchanged (test_road_context.RoadContextTests.test_input_unchanged) ... ok
+test_invalid (test_road_context.RoadContextTests.test_invalid) ... ok
+test_below_only_not_contact (test_attention_evidence.EvidenceTests.test_below_only_not_contact) ... ok
+test_clipped_unknown (test_attention_evidence.EvidenceTests.test_clipped_unknown) ... ok
+test_direct_and_side (test_attention_evidence.EvidenceTests.test_direct_and_side) ... ok
+test_expired (test_attention_evidence.EvidenceTests.test_expired) ... ok
+test_no_search_far_below (test_attention_evidence.EvidenceTests.test_no_search_far_below) ... ok
+test_position_survives_missing_mask (test_attention_evidence.EvidenceTests.test_position_survives_missing_mask) ... ok
+test_empty_is_not_perfect (test_segmentation_stability.StabilityTests.test_empty_is_not_perfect) ... ok
+test_gap_first_and_order (test_segmentation_stability.StabilityTests.test_gap_first_and_order) ... ok
+test_hole_and_invalid (test_segmentation_stability.StabilityTests.test_hole_and_invalid) ... ok
+test_identical_and_disjoint (test_segmentation_stability.StabilityTests.test_identical_and_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.012s
+
+OK

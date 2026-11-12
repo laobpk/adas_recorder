@@ -1,0 +1,15 @@
+{
+  "reviewer": "assistant_visual_review",
+  "scope": "Selected frozen development-output audit; not independent human ground truth or exhaustive recall",
+  "records": [
+    {"sourceIndex":0,"caseId":"candidate-01","visibleNumber":5,"reviewBasis":"day contact sheet","result":"no joint evidence","note":"Embedded digit sign; type and OCR missing. Applicability unknown."},
+    {"sourceIndex":0,"caseId":"candidate-11","visibleNumber":60,"reviewBasis":"full original day/frame-11.png","result":"rejected type conflict","note":"Clear 60 with exit supplementary plate; full P-127 correct-looking, context P-106b conflicts. OCR60 preserved."},
+    {"sourceIndex":0,"caseId":"candidate-12","visibleNumber":40,"reviewBasis":"full original day/frame-12.png","result":"no type evidence","note":"40 embedded above speed feedback display. OCR40 but no matched model type in either branch."},
+    {"sourceIndex":0,"caseId":"candidate-14","visibleNumber":20,"reviewBasis":"full original day/frame-14.png","result":"joint candidate agrees with visible number","note":"Adjacent horn-prohibition sign remains separate; lane applicability unconfirmed."},
+    {"sourceIndex":0,"caseId":"candidate-18","visibleNumber":40,"reviewBasis":"full original day/frame-18.png","result":"joint candidate agrees with visible number","note":"40 and60 visible simultaneously on separated road branches; do not collapse into one speed."},
+    {"sourceIndex":0,"caseId":"candidate-19","visibleNumber":60,"reviewBasis":"same original image as day/frame-18.png","result":"joint candidate agrees with visible number","note":"Distinct box from40 at the same timestamp. No lane assignment."},
+    {"sourceIndex":1,"caseId":"candidate-00","visibleNumber":null,"reviewBasis":"night contact sheet","result":"OCR0 blocked by missing speed type","note":"No-entry sign; model P-102. Not a zero speed limit."},
+    {"sourceIndex":1,"caseId":"candidate-01","visibleNumber":null,"reviewBasis":"night contact sheet","result":"OCR0 blocked by missing speed type","note":"No-entry sign; model P-102. Same physical sign may repeat."},
+    {"sourceIndex":1,"caseId":"candidate-11","visibleNumber":null,"reviewBasis":"night contact sheet","result":"OCR1 blocked by missing speed type","note":"Vehicle tail lamp, not a digit sign."}
+  ]
+}

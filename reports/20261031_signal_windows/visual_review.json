@@ -1,0 +1,887 @@
+[
+  {
+    "method": "baseline",
+    "index": 0,
+    "time": 200.05655555555555,
+    "image": "frame-0200.jpg",
+    "box": [
+      0.42306,
+      0.093913,
+      0.444811,
+      0.181326
+    ],
+    "visualCategory": "signal_housing_state_unknown",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 1,
+    "time": 208.05517777777777,
+    "image": "frame-0208.jpg",
+    "box": [
+      0.364183,
+      0.28675,
+      0.383895,
+      0.32346
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 2,
+    "time": 210.05483333333333,
+    "image": "frame-0210.jpg",
+    "box": [
+      0.361606,
+      0.290861,
+      0.381967,
+      0.330272
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 3,
+    "time": 212.05447777777778,
+    "image": "frame-0212.jpg",
+    "box": [
+      0.359749,
+      0.294613,
+      0.381635,
+      0.331775
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 4,
+    "time": 214.05413333333334,
+    "image": "frame-0214.jpg",
+    "box": [
+      0.360483,
+      0.293528,
+      0.381444,
+      0.33073
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 5,
+    "time": 216.0537888888889,
+    "image": "frame-0216.jpg",
+    "box": [
+      0.360621,
+      0.292112,
+      0.38113,
+      0.330706
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 6,
+    "time": 218.05344444444444,
+    "image": "frame-0218.jpg",
+    "box": [
+      0.360922,
+      0.292374,
+      0.381385,
+      0.330531
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 7,
+    "time": 220.0531,
+    "image": "frame-0220.jpg",
+    "box": [
+      0.36081,
+      0.29478,
+      0.381955,
+      0.331714
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 8,
+    "time": 222.05275555555556,
+    "image": "frame-0222.jpg",
+    "box": [
+      0.361387,
+      0.292764,
+      0.380879,
+      0.330613
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 9,
+    "time": 224.0524111111111,
+    "image": "frame-0224.jpg",
+    "box": [
+      0.360261,
+      0.292507,
+      0.381932,
+      0.331965
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 10,
+    "time": 226.05206666666666,
+    "image": "frame-0226.jpg",
+    "box": [
+      0.361645,
+      0.292007,
+      0.38221,
+      0.330625
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 11,
+    "time": 228.05172222222222,
+    "image": "frame-0228.jpg",
+    "box": [
+      0.362226,
+      0.292724,
+      0.381503,
+      0.330133
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 12,
+    "time": 230.0513777777778,
+    "image": "frame-0230.jpg",
+    "box": [
+      0.359927,
+      0.292027,
+      0.380526,
+      0.33058
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 13,
+    "time": 232.05103333333332,
+    "image": "frame-0232.jpg",
+    "box": [
+      0.360641,
+      0.294219,
+      0.380797,
+      0.332032
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 14,
+    "time": 234.05068888888889,
+    "image": "frame-0234.jpg",
+    "box": [
+      0.360328,
+      0.295005,
+      0.381044,
+      0.330819
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 15,
+    "time": 236.05034444444445,
+    "image": "frame-0236.jpg",
+    "box": [
+      0.360367,
+      0.293895,
+      0.380989,
+      0.332153
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 16,
+    "time": 238.05,
+    "image": "frame-0238.jpg",
+    "box": [
+      0.361381,
+      0.295954,
+      0.381341,
+      0.331827
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 17,
+    "time": 240.04965555555555,
+    "image": "frame-0240.jpg",
+    "box": [
+      0.360837,
+      0.294619,
+      0.381049,
+      0.331144
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 18,
+    "time": 242.0493111111111,
+    "image": "frame-0242.jpg",
+    "box": [
+      0.360755,
+      0.292316,
+      0.381486,
+      0.3325
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 19,
+    "time": 244.05897777777778,
+    "image": "frame-0244.jpg",
+    "box": [
+      0.360203,
+      0.293054,
+      0.380686,
+      0.331935
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 20,
+    "time": 246.05863333333335,
+    "image": "frame-0246.jpg",
+    "box": [
+      0.360118,
+      0.294517,
+      0.379945,
+      0.331089
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 21,
+    "time": 248.05828888888888,
+    "image": "frame-0248.jpg",
+    "box": [
+      0.361542,
+      0.29179,
+      0.38082,
+      0.329742
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 22,
+    "time": 250.05794444444444,
+    "image": "frame-0250.jpg",
+    "box": [
+      0.361009,
+      0.291624,
+      0.380983,
+      0.330154
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 23,
+    "time": 400.02702222222223,
+    "image": "frame-0400.jpg",
+    "box": [
+      0.439092,
+      0.247231,
+      0.466049,
+      0.30154
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 24,
+    "time": 456.0224,
+    "image": "frame-0456.jpg",
+    "box": [
+      0.642522,
+      0.257609,
+      0.660469,
+      0.320302
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 25,
+    "time": 456.0224,
+    "image": "frame-0456.jpg",
+    "box": [
+      0.437961,
+      0.220639,
+      0.462514,
+      0.270063
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 26,
+    "time": 460.02171111111113,
+    "image": "frame-0460.jpg",
+    "box": [
+      0.654481,
+      0.307475,
+      0.676178,
+      0.377117
+    ],
+    "visualCategory": "road_sign",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 27,
+    "time": 460.02171111111113,
+    "image": "frame-0460.jpg",
+    "box": [
+      0.667719,
+      0.225295,
+      0.689624,
+      0.296393
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 28,
+    "time": 460.02171111111113,
+    "image": "frame-0460.jpg",
+    "box": [
+      0.058334,
+      0.244832,
+      0.079232,
+      0.301332
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 29,
+    "time": 478.0085888888889,
+    "image": "frame-0478.jpg",
+    "box": [
+      0.609144,
+      0.341152,
+      0.624971,
+      0.397434
+    ],
+    "visualCategory": "display_or_reflection_uncertain",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 30,
+    "time": 482.0079,
+    "image": "frame-0482.jpg",
+    "box": [
+      0.478466,
+      0.191662,
+      0.49512,
+      0.256188
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 31,
+    "time": 484.01756666666665,
+    "image": "frame-0484.jpg",
+    "box": [
+      0.466142,
+      0.114175,
+      0.486775,
+      0.199592
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 32,
+    "time": 484.01756666666665,
+    "image": "frame-0484.jpg",
+    "box": [
+      0.520602,
+      0.136555,
+      0.543616,
+      0.187741
+    ],
+    "visualCategory": "countdown",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 33,
+    "time": 486.01722222222224,
+    "image": "frame-0486.jpg",
+    "box": [
+      0.454961,
+      0.052954,
+      0.479075,
+      0.151453
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 34,
+    "time": 486.01722222222224,
+    "image": "frame-0486.jpg",
+    "box": [
+      0.521398,
+      0.076916,
+      0.546717,
+      0.140384
+    ],
+    "visualCategory": "countdown",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 35,
+    "time": 488.0168777777778,
+    "image": "frame-0488.jpg",
+    "box": [
+      0.451858,
+      0.040114,
+      0.476357,
+      0.139406
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "baseline",
+    "index": 36,
+    "time": 490.0165333333333,
+    "image": "frame-0490.jpg",
+    "box": [
+      0.451818,
+      0.04171,
+      0.476779,
+      0.142178
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 0,
+    "time": 200.05655555555555,
+    "image": "frame-0200.jpg",
+    "box": [
+      0.4236746,
+      0.09120586666666666,
+      0.44475224999999996,
+      0.17832346666666668
+    ],
+    "visualCategory": "signal_housing_state_unknown",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 1,
+    "time": 240.04965555555555,
+    "image": "frame-0240.jpg",
+    "box": [
+      0.41202835000000004,
+      0.2697962666666667,
+      0.42121005,
+      0.29203106666666667
+    ],
+    "visualCategory": "illumination_or_glow",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 2,
+    "time": 242.0493111111111,
+    "image": "frame-0242.jpg",
+    "box": [
+      0.5563412,
+      0.31347306666666663,
+      0.5659926000000001,
+      0.34017746666666665
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 3,
+    "time": 250.05794444444444,
+    "image": "frame-0250.jpg",
+    "box": [
+      0.55521645,
+      0.31647346666666665,
+      0.5659458500000001,
+      0.34180346666666667
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 4,
+    "time": 396.0194,
+    "image": "frame-0396.jpg",
+    "box": [
+      0.7200245,
+      0.27552866666666664,
+      0.7343662999999999,
+      0.3193034666666667
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 5,
+    "time": 398.01905555555555,
+    "image": "frame-0398.jpg",
+    "box": [
+      0.57124125,
+      0.2633370666666667,
+      0.5827709,
+      0.30607866666666667
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 6,
+    "time": 398.01905555555555,
+    "image": "frame-0398.jpg",
+    "box": [
+      0.45591725,
+      0.30078226666666663,
+      0.46646515,
+      0.32221146666666667
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 7,
+    "time": 400.02702222222223,
+    "image": "frame-0400.jpg",
+    "box": [
+      0.5887846,
+      0.20627906666666668,
+      0.6111250500000001,
+      0.2649850666666667
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 8,
+    "time": 400.02702222222223,
+    "image": "frame-0400.jpg",
+    "box": [
+      0.4414176,
+      0.24457506666666667,
+      0.46427065,
+      0.2959134666666667
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 9,
+    "time": 442.0248111111111,
+    "image": "frame-0442.jpg",
+    "box": [
+      0.56249075,
+      0.40210266666666666,
+      0.5711945,
+      0.45372866666666667
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 10,
+    "time": 456.0224,
+    "image": "frame-0456.jpg",
+    "box": [
+      0.64245525,
+      0.25355346666666667,
+      0.66113765,
+      0.31836106666666664
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 11,
+    "time": 456.0224,
+    "image": "frame-0456.jpg",
+    "box": [
+      0.43863405,
+      0.21905066666666664,
+      0.4616356,
+      0.27276306666666666
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 12,
+    "time": 458.02205555555554,
+    "image": "frame-0458.jpg",
+    "box": [
+      0.40223945,
+      0.10127746666666666,
+      0.42463875,
+      0.14554066666666665
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 13,
+    "time": 480.0182555555556,
+    "image": "frame-0480.jpg",
+    "box": [
+      0.48855645000000003,
+      0.2559830666666667,
+      0.5001279000000001,
+      0.30352866666666667
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 14,
+    "time": 480.0182555555556,
+    "image": "frame-0480.jpg",
+    "box": [
+      0.51773615,
+      0.2657578666666667,
+      0.5327720499999999,
+      0.2955182666666667
+    ],
+    "visualCategory": "countdown",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 15,
+    "time": 482.0079,
+    "image": "frame-0482.jpg",
+    "box": [
+      0.4785855,
+      0.19184626666666665,
+      0.49430725,
+      0.25523746666666663
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 16,
+    "time": 482.0079,
+    "image": "frame-0482.jpg",
+    "box": [
+      0.52530415,
+      0.20736026666666668,
+      0.53706535,
+      0.2457386666666667
+    ],
+    "visualCategory": "countdown",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 17,
+    "time": 482.0079,
+    "image": "frame-0482.jpg",
+    "box": [
+      0.5113853,
+      0.20761746666666667,
+      0.52391815,
+      0.24511146666666667
+    ],
+    "visualCategory": "countdown",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 18,
+    "time": 484.01756666666665,
+    "image": "frame-0484.jpg",
+    "box": [
+      0.46655535,
+      0.11942706666666666,
+      0.48553035,
+      0.19881226666666668
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 19,
+    "time": 484.01756666666665,
+    "image": "frame-0484.jpg",
+    "box": [
+      0.5244362499999999,
+      0.13488426666666667,
+      0.5435064000000001,
+      0.1867714666666667
+    ],
+    "visualCategory": "countdown",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 20,
+    "time": 486.01722222222224,
+    "image": "frame-0486.jpg",
+    "box": [
+      0.45523854999999996,
+      0.07976586666666667,
+      0.47850574999999995,
+      0.15208586666666665
+    ],
+    "visualCategory": "signal_candidate",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  },
+  {
+    "method": "roi",
+    "index": 21,
+    "time": 486.01722222222224,
+    "image": "frame-0486.jpg",
+    "box": [
+      0.52030135,
+      0.08177226666666668,
+      0.5470247500000001,
+      0.13912186666666668
+    ],
+    "visualCategory": "countdown",
+    "reviewer": "assistant visual inspection; development labels, not independent ground truth",
+    "applicability": "unknown"
+  }
+]

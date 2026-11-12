@@ -1,0 +1,20 @@
+[
+  {
+    "mode": "2s",
+    "records": 8,
+    "minIntervalMs": 2000.897604,
+    "medianIntervalMs": 2010.34302,
+    "videoFrames": 221,
+    "videoSpan": 14.730788888888888,
+    "maxVideoGap": 0.1333111111111111
+  },
+  {
+    "mode": "3s",
+    "records": 5,
+    "minIntervalMs": 3010.573071,
+    "medianIntervalMs": 3036.661666,
+    "videoFrames": 221,
+    "videoSpan": 14.730788888888888,
+    "maxVideoGap": 0.1333111111111111
+  }
+]

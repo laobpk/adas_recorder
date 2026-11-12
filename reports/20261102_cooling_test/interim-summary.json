@@ -1,0 +1,14 @@
+{
+  "samples": 57,
+  "temperatureMax": 37.8,
+  "last10SamplesMin": 34.6,
+  "last10SamplesMax": 36.0,
+  "analysisRecords": 2114,
+  "analysisErrors": 0,
+  "pipelineMedianMs": 392.70669250000003,
+  "first100Median": 349.43174450000004,
+  "last100Median": 416.921536,
+  "thermalStatuses": [
+    "0"
+  ]
+}

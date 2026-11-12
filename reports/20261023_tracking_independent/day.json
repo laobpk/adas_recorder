@@ -1,0 +1,7042 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "20261021_073437",
+  "parentRunId": "182ae50c-fc26-4860-b0b2-817c2837bace",
+  "sourceSignature": {
+    "videoBytes": 1314643930,
+    "videoMtimeNs": 1792592260485709500,
+    "metadataSha256": "4741f7269bda8dee2a17f76dfd466d5f1b23b7137995322aa87a06e553f75270"
+  },
+  "library": "supervision",
+  "version": "0.26.1",
+  "policy": {
+    "track_activation_threshold": 0.25,
+    "lost_track_buffer": 30,
+    "minimum_matching_threshold": 0.8,
+    "frame_rate": 5,
+    "minimum_consecutive_frames": 1
+  },
+  "resetGapSeconds": 0.3,
+  "scope": "Experimental IDs only; no added/removed boxes, no identity ground truth, no ReID",
+  "limitations": "Input confidence already truncated; low-score ByteTrack stage cannot recover absent detections",
+  "summary": {
+    "vehicleObservations": 691,
+    "assignedObservations": 626,
+    "unassignedObservations": 65,
+    "tracklets": 27,
+    "trackletsWithAtLeast3Observations": 20,
+    "sameIdAcrossSampleGaps": 12,
+    "resets": 0
+  },
+  "frames": [
+    {
+      "time": 2100.065055555556,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:2"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2100.2650222222223,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:2"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2100.464988888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:2"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2100.6649555555555,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2100.864922222222,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2101.064877777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2101.2648444444444,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2101.464811111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2101.664777777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2101.8647444444446,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2102.064711111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2102.2646777777777,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2102.4646444444443,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:6"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 6,
+          "trackId": null
+        },
+        {
+          "objectIndex": 7,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2102.6646111111113,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:1"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 6,
+          "trackId": "0:6"
+        }
+      ]
+    },
+    {
+      "time": 2102.864577777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": null
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:6"
+        },
+        {
+          "objectIndex": 6,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2103.064533333333,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:11"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        },
+        {
+          "objectIndex": 6,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2103.2645,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2103.464466666667,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:3"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2103.6644333333334,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2103.8644,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:14"
+        }
+      ]
+    },
+    {
+      "time": 2104.0643666666665,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2104.2643333333335,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:14"
+        }
+      ]
+    },
+    {
+      "time": 2104.4643,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:14"
+        }
+      ]
+    },
+    {
+      "time": 2104.6642666666667,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2104.8642333333332,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2105.064188888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2105.2641555555556,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2105.464122222222,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2105.6640888888887,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2105.8640555555558,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2106.0640222222223,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2106.263988888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2106.4639555555555,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2106.663922222222,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2106.863877777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2107.0638444444444,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2107.263811111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:10"
+        }
+      ]
+    },
+    {
+      "time": 2107.463777777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2107.6637444444445,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:5"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2107.863711111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:10"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2108.0636777777777,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2108.2636444444443,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2108.4636111111113,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2108.6635666666666,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2108.863533333333,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:23"
+        }
+      ]
+    },
+    {
+      "time": 2109.0635,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:23"
+        }
+      ]
+    },
+    {
+      "time": 2109.263466666667,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2109.4634333333333,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2109.6634,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:23"
+        }
+      ]
+    },
+    {
+      "time": 2109.8633666666665,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:23"
+        }
+      ]
+    },
+    {
+      "time": 2110.0633333333335,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": null
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2110.2633,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:16"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2110.4632666666666,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2110.6632222222224,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:16"
+        }
+      ]
+    },
+    {
+      "time": 2110.863188888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:28"
+        }
+      ]
+    },
+    {
+      "time": 2111.0631555555556,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:28"
+        }
+      ]
+    },
+    {
+      "time": 2111.263122222222,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:8"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2111.4630888888887,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:8"
+        }
+      ]
+    },
+    {
+      "time": 2111.6630555555557,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2111.8630222222223,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2112.062988888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        }
+      ]
+    },
+    {
+      "time": 2112.2629555555554,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2112.462922222222,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2112.662877777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2112.8628444444444,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2113.062811111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": null
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2113.262777777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2113.4627444444445,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:33"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2113.662711111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:33"
+        }
+      ]
+    },
+    {
+      "time": 2113.8626777777777,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2114.0626444444442,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2114.2626111111113,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2114.4625666666666,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2114.662533333333,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2114.8625,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2115.0624666666668,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2115.2624333333333,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2115.4624,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2115.6623666666665,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2115.8623333333335,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2116.0623,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:32"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2116.2622555555554,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": null
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2116.4622222222224,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        }
+      ]
+    },
+    {
+      "time": 2116.662188888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2116.8621555555555,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2117.062122222222,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2117.2620888888887,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2117.4620555555557,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2117.6620222222223,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:37"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2117.861988888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2118.0619555555554,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:37"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2118.261911111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2118.4618777777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2118.6618444444443,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2118.861811111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:30"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2119.061777777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2119.2617444444445,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2119.461711111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2119.6616777777776,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2119.8616444444447,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2120.0616111111112,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2120.2615666666666,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2120.461533333333,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2120.6615,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        }
+      ]
+    },
+    {
+      "time": 2120.8614666666667,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2121.0614333333333,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2121.2614,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:47"
+        }
+      ]
+    },
+    {
+      "time": 2121.461366666667,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:47"
+        }
+      ]
+    },
+    {
+      "time": 2121.6613333333335,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2121.8613,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2122.0612555555554,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2122.2612222222224,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:50"
+        }
+      ]
+    },
+    {
+      "time": 2122.461188888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:50"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2122.6611555555555,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:50"
+        }
+      ]
+    },
+    {
+      "time": 2122.861122222222,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:50"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2123.0610888888887,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:26"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2123.2610555555557,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": null
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2123.4610222222223,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2123.660988888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2123.8609555555554,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2124.060911111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2124.2608777777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2124.4608444444443,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2124.660811111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2124.860777777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        }
+      ]
+    },
+    {
+      "time": 2125.0607444444445,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2125.260711111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        }
+      ]
+    },
+    {
+      "time": 2125.4606777777776,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        }
+      ]
+    },
+    {
+      "time": 2125.660677777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2125.8606777777777,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": null
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        }
+      ]
+    },
+    {
+      "time": 2126.0606666666667,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": null
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2126.2606555555553,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": null
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        }
+      ]
+    },
+    {
+      "time": 2126.4606222222224,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2126.660588888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:58"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2126.8605555555555,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": null
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:60"
+        }
+      ]
+    },
+    {
+      "time": 2127.060522222222,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:47"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2127.260488888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": null
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2127.4604555555557,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:47"
+        }
+      ]
+    },
+    {
+      "time": 2127.660422222222,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        }
+      ]
+    },
+    {
+      "time": 2127.860388888889,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2128.0603444444446,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:66"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2128.260311111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:68"
+        }
+      ]
+    },
+    {
+      "time": 2128.4602777777777,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        },
+        {
+          "objectIndex": 5,
+          "trackId": "0:68"
+        }
+      ]
+    },
+    {
+      "time": 2128.6602444444443,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:68"
+        }
+      ]
+    },
+    {
+      "time": 2128.8602111111113,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:68"
+        }
+      ]
+    },
+    {
+      "time": 2129.060177777778,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:68"
+        }
+      ]
+    },
+    {
+      "time": 2129.2601444444444,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2129.460111111111,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:68"
+        },
+        {
+          "objectIndex": 5,
+          "trackId": null
+        }
+      ]
+    },
+    {
+      "time": 2129.6600777777776,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:63"
+        }
+      ]
+    },
+    {
+      "time": 2129.8600444444446,
+      "segment": 0,
+      "resetBeforeFrame": false,
+      "vehicles": [
+        {
+          "objectIndex": 0,
+          "trackId": "0:63"
+        },
+        {
+          "objectIndex": 1,
+          "trackId": "0:4"
+        },
+        {
+          "objectIndex": 2,
+          "trackId": "0:35"
+        },
+        {
+          "objectIndex": 3,
+          "trackId": "0:45"
+        },
+        {
+          "objectIndex": 4,
+          "trackId": "0:68"
+        }
+      ]
+    }
+  ],
+  "tracklets": {
+    "0:1": [
+      {
+        "frameIndex": 0,
+        "time": 2100.065055555556,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 1,
+        "time": 2100.2650222222223,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 2,
+        "time": 2100.464988888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 3,
+        "time": 2100.6649555555555,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 4,
+        "time": 2100.864922222222,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 5,
+        "time": 2101.064877777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 6,
+        "time": 2101.2648444444444,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 7,
+        "time": 2101.464811111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 8,
+        "time": 2101.664777777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 9,
+        "time": 2101.8647444444446,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 10,
+        "time": 2102.064711111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 11,
+        "time": 2102.2646777777777,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 12,
+        "time": 2102.4646444444443,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 13,
+        "time": 2102.6646111111113,
+        "objectIndex": 1
+      }
+    ],
+    "0:2": [
+      {
+        "frameIndex": 0,
+        "time": 2100.065055555556,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 1,
+        "time": 2100.2650222222223,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 2,
+        "time": 2100.464988888889,
+        "objectIndex": 1
+      }
+    ],
+    "0:3": [
+      {
+        "frameIndex": 0,
+        "time": 2100.065055555556,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 1,
+        "time": 2100.2650222222223,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 2,
+        "time": 2100.464988888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 3,
+        "time": 2100.6649555555555,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 4,
+        "time": 2100.864922222222,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 5,
+        "time": 2101.064877777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 6,
+        "time": 2101.2648444444444,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 7,
+        "time": 2101.464811111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 8,
+        "time": 2101.664777777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 9,
+        "time": 2101.8647444444446,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 10,
+        "time": 2102.064711111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 11,
+        "time": 2102.2646777777777,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 12,
+        "time": 2102.4646444444443,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 13,
+        "time": 2102.6646111111113,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 14,
+        "time": 2102.864577777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 15,
+        "time": 2103.064533333333,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 16,
+        "time": 2103.2645,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 17,
+        "time": 2103.464466666667,
+        "objectIndex": 0
+      }
+    ],
+    "0:4": [
+      {
+        "frameIndex": 0,
+        "time": 2100.065055555556,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 1,
+        "time": 2100.2650222222223,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 2,
+        "time": 2100.464988888889,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 3,
+        "time": 2100.6649555555555,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 4,
+        "time": 2100.864922222222,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 5,
+        "time": 2101.064877777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 6,
+        "time": 2101.2648444444444,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 7,
+        "time": 2101.464811111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 8,
+        "time": 2101.664777777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 9,
+        "time": 2101.8647444444446,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 10,
+        "time": 2102.064711111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 11,
+        "time": 2102.2646777777777,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 12,
+        "time": 2102.4646444444443,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 13,
+        "time": 2102.6646111111113,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 14,
+        "time": 2102.864577777778,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 15,
+        "time": 2103.064533333333,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 16,
+        "time": 2103.2645,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 17,
+        "time": 2103.464466666667,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 18,
+        "time": 2103.6644333333334,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 19,
+        "time": 2103.8644,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 20,
+        "time": 2104.0643666666665,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 21,
+        "time": 2104.2643333333335,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 22,
+        "time": 2104.4643,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 23,
+        "time": 2104.6642666666667,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 24,
+        "time": 2104.8642333333332,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 25,
+        "time": 2105.064188888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 26,
+        "time": 2105.2641555555556,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 27,
+        "time": 2105.464122222222,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 28,
+        "time": 2105.6640888888887,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 29,
+        "time": 2105.8640555555558,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 30,
+        "time": 2106.0640222222223,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 31,
+        "time": 2106.263988888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 32,
+        "time": 2106.4639555555555,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 33,
+        "time": 2106.663922222222,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 34,
+        "time": 2106.863877777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 35,
+        "time": 2107.0638444444444,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 36,
+        "time": 2107.263811111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 37,
+        "time": 2107.463777777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 38,
+        "time": 2107.6637444444445,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 39,
+        "time": 2107.863711111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 40,
+        "time": 2108.0636777777777,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 41,
+        "time": 2108.2636444444443,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 42,
+        "time": 2108.4636111111113,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 43,
+        "time": 2108.6635666666666,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 44,
+        "time": 2108.863533333333,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 45,
+        "time": 2109.0635,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 46,
+        "time": 2109.263466666667,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 47,
+        "time": 2109.4634333333333,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 48,
+        "time": 2109.6634,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 49,
+        "time": 2109.8633666666665,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 50,
+        "time": 2110.0633333333335,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 51,
+        "time": 2110.2633,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 52,
+        "time": 2110.4632666666666,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 53,
+        "time": 2110.6632222222224,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 54,
+        "time": 2110.863188888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 55,
+        "time": 2111.0631555555556,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 56,
+        "time": 2111.263122222222,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 57,
+        "time": 2111.4630888888887,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 58,
+        "time": 2111.6630555555557,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 59,
+        "time": 2111.8630222222223,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 60,
+        "time": 2112.062988888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 61,
+        "time": 2112.2629555555554,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 62,
+        "time": 2112.462922222222,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 63,
+        "time": 2112.662877777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 64,
+        "time": 2112.8628444444444,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 65,
+        "time": 2113.062811111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 66,
+        "time": 2113.262777777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 67,
+        "time": 2113.4627444444445,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 68,
+        "time": 2113.662711111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 69,
+        "time": 2113.8626777777777,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 70,
+        "time": 2114.0626444444442,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 71,
+        "time": 2114.2626111111113,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 72,
+        "time": 2114.4625666666666,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 73,
+        "time": 2114.662533333333,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 74,
+        "time": 2114.8625,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 75,
+        "time": 2115.0624666666668,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 76,
+        "time": 2115.2624333333333,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 77,
+        "time": 2115.4624,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 78,
+        "time": 2115.6623666666665,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 79,
+        "time": 2115.8623333333335,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 80,
+        "time": 2116.0623,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 81,
+        "time": 2116.2622555555554,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 82,
+        "time": 2116.4622222222224,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 83,
+        "time": 2116.662188888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 84,
+        "time": 2116.8621555555555,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 85,
+        "time": 2117.062122222222,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 86,
+        "time": 2117.2620888888887,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 87,
+        "time": 2117.4620555555557,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 88,
+        "time": 2117.6620222222223,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 89,
+        "time": 2117.861988888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 90,
+        "time": 2118.0619555555554,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 91,
+        "time": 2118.261911111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 92,
+        "time": 2118.4618777777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 93,
+        "time": 2118.6618444444443,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 94,
+        "time": 2118.861811111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 95,
+        "time": 2119.061777777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 96,
+        "time": 2119.2617444444445,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 97,
+        "time": 2119.461711111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 98,
+        "time": 2119.6616777777776,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 99,
+        "time": 2119.8616444444447,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 100,
+        "time": 2120.0616111111112,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 101,
+        "time": 2120.2615666666666,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 102,
+        "time": 2120.461533333333,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 103,
+        "time": 2120.6615,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 104,
+        "time": 2120.8614666666667,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 105,
+        "time": 2121.0614333333333,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 106,
+        "time": 2121.2614,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 107,
+        "time": 2121.461366666667,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 108,
+        "time": 2121.6613333333335,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 109,
+        "time": 2121.8613,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 110,
+        "time": 2122.0612555555554,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 111,
+        "time": 2122.2612222222224,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 112,
+        "time": 2122.461188888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 113,
+        "time": 2122.6611555555555,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 114,
+        "time": 2122.861122222222,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 115,
+        "time": 2123.0610888888887,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 116,
+        "time": 2123.2610555555557,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 117,
+        "time": 2123.4610222222223,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 118,
+        "time": 2123.660988888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 119,
+        "time": 2123.8609555555554,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 120,
+        "time": 2124.060911111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 121,
+        "time": 2124.2608777777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 122,
+        "time": 2124.4608444444443,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 123,
+        "time": 2124.660811111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 124,
+        "time": 2124.860777777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 125,
+        "time": 2125.0607444444445,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 126,
+        "time": 2125.260711111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 127,
+        "time": 2125.4606777777776,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 128,
+        "time": 2125.660677777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 129,
+        "time": 2125.8606777777777,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 130,
+        "time": 2126.0606666666667,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 131,
+        "time": 2126.2606555555553,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 132,
+        "time": 2126.4606222222224,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 133,
+        "time": 2126.660588888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 134,
+        "time": 2126.8605555555555,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 135,
+        "time": 2127.060522222222,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 136,
+        "time": 2127.260488888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 137,
+        "time": 2127.4604555555557,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 138,
+        "time": 2127.660422222222,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 139,
+        "time": 2127.860388888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 140,
+        "time": 2128.0603444444446,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 141,
+        "time": 2128.260311111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 142,
+        "time": 2128.4602777777777,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 143,
+        "time": 2128.6602444444443,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 144,
+        "time": 2128.8602111111113,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 145,
+        "time": 2129.060177777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 146,
+        "time": 2129.2601444444444,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 147,
+        "time": 2129.460111111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 148,
+        "time": 2129.6600777777776,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 149,
+        "time": 2129.8600444444446,
+        "objectIndex": 1
+      }
+    ],
+    "0:5": [
+      {
+        "frameIndex": 0,
+        "time": 2100.065055555556,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 1,
+        "time": 2100.2650222222223,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 2,
+        "time": 2100.464988888889,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 3,
+        "time": 2100.6649555555555,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 4,
+        "time": 2100.864922222222,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 5,
+        "time": 2101.064877777778,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 6,
+        "time": 2101.2648444444444,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 7,
+        "time": 2101.464811111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 8,
+        "time": 2101.664777777778,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 9,
+        "time": 2101.8647444444446,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 10,
+        "time": 2102.064711111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 11,
+        "time": 2102.2646777777777,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 12,
+        "time": 2102.4646444444443,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 13,
+        "time": 2102.6646111111113,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 14,
+        "time": 2102.864577777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 15,
+        "time": 2103.064533333333,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 16,
+        "time": 2103.2645,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 17,
+        "time": 2103.464466666667,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 18,
+        "time": 2103.6644333333334,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 19,
+        "time": 2103.8644,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 20,
+        "time": 2104.0643666666665,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 21,
+        "time": 2104.2643333333335,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 22,
+        "time": 2104.4643,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 23,
+        "time": 2104.6642666666667,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 24,
+        "time": 2104.8642333333332,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 25,
+        "time": 2105.064188888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 26,
+        "time": 2105.2641555555556,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 27,
+        "time": 2105.464122222222,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 28,
+        "time": 2105.6640888888887,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 29,
+        "time": 2105.8640555555558,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 30,
+        "time": 2106.0640222222223,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 31,
+        "time": 2106.263988888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 32,
+        "time": 2106.4639555555555,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 33,
+        "time": 2106.663922222222,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 34,
+        "time": 2106.863877777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 35,
+        "time": 2107.0638444444444,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 36,
+        "time": 2107.263811111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 37,
+        "time": 2107.463777777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 38,
+        "time": 2107.6637444444445,
+        "objectIndex": 0
+      }
+    ],
+    "0:6": [
+      {
+        "frameIndex": 0,
+        "time": 2100.065055555556,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 1,
+        "time": 2100.2650222222223,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 2,
+        "time": 2100.464988888889,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 3,
+        "time": 2100.6649555555555,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 4,
+        "time": 2100.864922222222,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 5,
+        "time": 2101.064877777778,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 6,
+        "time": 2101.2648444444444,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 7,
+        "time": 2101.464811111111,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 8,
+        "time": 2101.664777777778,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 9,
+        "time": 2101.8647444444446,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 10,
+        "time": 2102.064711111111,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 11,
+        "time": 2102.2646777777777,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 12,
+        "time": 2102.4646444444443,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 13,
+        "time": 2102.6646111111113,
+        "objectIndex": 6
+      },
+      {
+        "frameIndex": 14,
+        "time": 2102.864577777778,
+        "objectIndex": 5
+      }
+    ],
+    "0:8": [
+      {
+        "frameIndex": 12,
+        "time": 2102.4646444444443,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 13,
+        "time": 2102.6646111111113,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 14,
+        "time": 2102.864577777778,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 15,
+        "time": 2103.064533333333,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 16,
+        "time": 2103.2645,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 17,
+        "time": 2103.464466666667,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 18,
+        "time": 2103.6644333333334,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 19,
+        "time": 2103.8644,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 20,
+        "time": 2104.0643666666665,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 21,
+        "time": 2104.2643333333335,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 22,
+        "time": 2104.4643,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 23,
+        "time": 2104.6642666666667,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 24,
+        "time": 2104.8642333333332,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 25,
+        "time": 2105.064188888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 26,
+        "time": 2105.2641555555556,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 27,
+        "time": 2105.464122222222,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 28,
+        "time": 2105.6640888888887,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 29,
+        "time": 2105.8640555555558,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 30,
+        "time": 2106.0640222222223,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 31,
+        "time": 2106.263988888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 32,
+        "time": 2106.4639555555555,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 33,
+        "time": 2106.663922222222,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 34,
+        "time": 2106.863877777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 35,
+        "time": 2107.0638444444444,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 36,
+        "time": 2107.263811111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 37,
+        "time": 2107.463777777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 38,
+        "time": 2107.6637444444445,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 39,
+        "time": 2107.863711111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 40,
+        "time": 2108.0636777777777,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 41,
+        "time": 2108.2636444444443,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 42,
+        "time": 2108.4636111111113,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 43,
+        "time": 2108.6635666666666,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 44,
+        "time": 2108.863533333333,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 45,
+        "time": 2109.0635,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 46,
+        "time": 2109.263466666667,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 47,
+        "time": 2109.4634333333333,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 48,
+        "time": 2109.6634,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 49,
+        "time": 2109.8633666666665,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 50,
+        "time": 2110.0633333333335,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 51,
+        "time": 2110.2633,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 52,
+        "time": 2110.4632666666666,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 53,
+        "time": 2110.6632222222224,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 54,
+        "time": 2110.863188888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 55,
+        "time": 2111.0631555555556,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 56,
+        "time": 2111.263122222222,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 57,
+        "time": 2111.4630888888887,
+        "objectIndex": 2
+      }
+    ],
+    "0:10": [
+      {
+        "frameIndex": 13,
+        "time": 2102.6646111111113,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 14,
+        "time": 2102.864577777778,
+        "objectIndex": 6
+      },
+      {
+        "frameIndex": 15,
+        "time": 2103.064533333333,
+        "objectIndex": 6
+      },
+      {
+        "frameIndex": 16,
+        "time": 2103.2645,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 17,
+        "time": 2103.464466666667,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 18,
+        "time": 2103.6644333333334,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 19,
+        "time": 2103.8644,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 20,
+        "time": 2104.0643666666665,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 21,
+        "time": 2104.2643333333335,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 23,
+        "time": 2104.6642666666667,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 24,
+        "time": 2104.8642333333332,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 25,
+        "time": 2105.064188888889,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 26,
+        "time": 2105.2641555555556,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 27,
+        "time": 2105.464122222222,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 28,
+        "time": 2105.6640888888887,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 29,
+        "time": 2105.8640555555558,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 30,
+        "time": 2106.0640222222223,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 31,
+        "time": 2106.263988888889,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 32,
+        "time": 2106.4639555555555,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 33,
+        "time": 2106.663922222222,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 34,
+        "time": 2106.863877777778,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 35,
+        "time": 2107.0638444444444,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 36,
+        "time": 2107.263811111111,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 37,
+        "time": 2107.463777777778,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 38,
+        "time": 2107.6637444444445,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 39,
+        "time": 2107.863711111111,
+        "objectIndex": 2
+      }
+    ],
+    "0:11": [
+      {
+        "frameIndex": 15,
+        "time": 2103.064533333333,
+        "objectIndex": 2
+      }
+    ],
+    "0:14": [
+      {
+        "frameIndex": 19,
+        "time": 2103.8644,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 21,
+        "time": 2104.2643333333335,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 22,
+        "time": 2104.4643,
+        "objectIndex": 3
+      }
+    ],
+    "0:16": [
+      {
+        "frameIndex": 29,
+        "time": 2105.8640555555558,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 30,
+        "time": 2106.0640222222223,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 31,
+        "time": 2106.263988888889,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 32,
+        "time": 2106.4639555555555,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 33,
+        "time": 2106.663922222222,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 34,
+        "time": 2106.863877777778,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 35,
+        "time": 2107.0638444444444,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 36,
+        "time": 2107.263811111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 37,
+        "time": 2107.463777777778,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 38,
+        "time": 2107.6637444444445,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 39,
+        "time": 2107.863711111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 40,
+        "time": 2108.0636777777777,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 41,
+        "time": 2108.2636444444443,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 42,
+        "time": 2108.4636111111113,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 43,
+        "time": 2108.6635666666666,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 44,
+        "time": 2108.863533333333,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 45,
+        "time": 2109.0635,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 46,
+        "time": 2109.263466666667,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 47,
+        "time": 2109.4634333333333,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 48,
+        "time": 2109.6634,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 49,
+        "time": 2109.8633666666665,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 50,
+        "time": 2110.0633333333335,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 51,
+        "time": 2110.2633,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 52,
+        "time": 2110.4632666666666,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 53,
+        "time": 2110.6632222222224,
+        "objectIndex": 4
+      }
+    ],
+    "0:23": [
+      {
+        "frameIndex": 44,
+        "time": 2108.863533333333,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 45,
+        "time": 2109.0635,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 48,
+        "time": 2109.6634,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 49,
+        "time": 2109.8633666666665,
+        "objectIndex": 4
+      }
+    ],
+    "0:26": [
+      {
+        "frameIndex": 51,
+        "time": 2110.2633,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 52,
+        "time": 2110.4632666666666,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 53,
+        "time": 2110.6632222222224,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 54,
+        "time": 2110.863188888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 55,
+        "time": 2111.0631555555556,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 56,
+        "time": 2111.263122222222,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 57,
+        "time": 2111.4630888888887,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 58,
+        "time": 2111.6630555555557,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 59,
+        "time": 2111.8630222222223,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 60,
+        "time": 2112.062988888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 61,
+        "time": 2112.2629555555554,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 62,
+        "time": 2112.462922222222,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 63,
+        "time": 2112.662877777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 64,
+        "time": 2112.8628444444444,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 65,
+        "time": 2113.062811111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 66,
+        "time": 2113.262777777778,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 67,
+        "time": 2113.4627444444445,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 68,
+        "time": 2113.662711111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 69,
+        "time": 2113.8626777777777,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 70,
+        "time": 2114.0626444444442,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 71,
+        "time": 2114.2626111111113,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 72,
+        "time": 2114.4625666666666,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 73,
+        "time": 2114.662533333333,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 74,
+        "time": 2114.8625,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 75,
+        "time": 2115.0624666666668,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 76,
+        "time": 2115.2624333333333,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 77,
+        "time": 2115.4624,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 78,
+        "time": 2115.6623666666665,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 79,
+        "time": 2115.8623333333335,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 80,
+        "time": 2116.0623,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 81,
+        "time": 2116.2622555555554,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 82,
+        "time": 2116.4622222222224,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 83,
+        "time": 2116.662188888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 84,
+        "time": 2116.8621555555555,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 85,
+        "time": 2117.062122222222,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 86,
+        "time": 2117.2620888888887,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 87,
+        "time": 2117.4620555555557,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 88,
+        "time": 2117.6620222222223,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 89,
+        "time": 2117.861988888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 90,
+        "time": 2118.0619555555554,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 91,
+        "time": 2118.261911111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 92,
+        "time": 2118.4618777777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 93,
+        "time": 2118.6618444444443,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 94,
+        "time": 2118.861811111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 95,
+        "time": 2119.061777777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 96,
+        "time": 2119.2617444444445,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 97,
+        "time": 2119.461711111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 98,
+        "time": 2119.6616777777776,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 99,
+        "time": 2119.8616444444447,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 100,
+        "time": 2120.0616111111112,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 101,
+        "time": 2120.2615666666666,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 102,
+        "time": 2120.461533333333,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 103,
+        "time": 2120.6615,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 104,
+        "time": 2120.8614666666667,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 105,
+        "time": 2121.0614333333333,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 106,
+        "time": 2121.2614,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 107,
+        "time": 2121.461366666667,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 108,
+        "time": 2121.6613333333335,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 109,
+        "time": 2121.8613,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 110,
+        "time": 2122.0612555555554,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 111,
+        "time": 2122.2612222222224,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 112,
+        "time": 2122.461188888889,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 113,
+        "time": 2122.6611555555555,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 114,
+        "time": 2122.861122222222,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 115,
+        "time": 2123.0610888888887,
+        "objectIndex": 1
+      }
+    ],
+    "0:28": [
+      {
+        "frameIndex": 54,
+        "time": 2110.863188888889,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 55,
+        "time": 2111.0631555555556,
+        "objectIndex": 3
+      }
+    ],
+    "0:30": [
+      {
+        "frameIndex": 60,
+        "time": 2112.062988888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 61,
+        "time": 2112.2629555555554,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 62,
+        "time": 2112.462922222222,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 63,
+        "time": 2112.662877777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 64,
+        "time": 2112.8628444444444,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 65,
+        "time": 2113.062811111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 66,
+        "time": 2113.262777777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 67,
+        "time": 2113.4627444444445,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 68,
+        "time": 2113.662711111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 69,
+        "time": 2113.8626777777777,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 70,
+        "time": 2114.0626444444442,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 71,
+        "time": 2114.2626111111113,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 72,
+        "time": 2114.4625666666666,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 73,
+        "time": 2114.662533333333,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 74,
+        "time": 2114.8625,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 75,
+        "time": 2115.0624666666668,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 76,
+        "time": 2115.2624333333333,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 77,
+        "time": 2115.4624,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 78,
+        "time": 2115.6623666666665,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 79,
+        "time": 2115.8623333333335,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 80,
+        "time": 2116.0623,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 81,
+        "time": 2116.2622555555554,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 82,
+        "time": 2116.4622222222224,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 83,
+        "time": 2116.662188888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 84,
+        "time": 2116.8621555555555,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 85,
+        "time": 2117.062122222222,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 86,
+        "time": 2117.2620888888887,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 87,
+        "time": 2117.4620555555557,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 88,
+        "time": 2117.6620222222223,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 89,
+        "time": 2117.861988888889,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 90,
+        "time": 2118.0619555555554,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 91,
+        "time": 2118.261911111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 92,
+        "time": 2118.4618777777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 93,
+        "time": 2118.6618444444443,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 94,
+        "time": 2118.861811111111,
+        "objectIndex": 0
+      }
+    ],
+    "0:32": [
+      {
+        "frameIndex": 66,
+        "time": 2113.262777777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 67,
+        "time": 2113.4627444444445,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 68,
+        "time": 2113.662711111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 69,
+        "time": 2113.8626777777777,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 70,
+        "time": 2114.0626444444442,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 71,
+        "time": 2114.2626111111113,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 72,
+        "time": 2114.4625666666666,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 73,
+        "time": 2114.662533333333,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 74,
+        "time": 2114.8625,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 75,
+        "time": 2115.0624666666668,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 76,
+        "time": 2115.2624333333333,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 77,
+        "time": 2115.4624,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 78,
+        "time": 2115.6623666666665,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 79,
+        "time": 2115.8623333333335,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 80,
+        "time": 2116.0623,
+        "objectIndex": 2
+      }
+    ],
+    "0:33": [
+      {
+        "frameIndex": 67,
+        "time": 2113.4627444444445,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 68,
+        "time": 2113.662711111111,
+        "objectIndex": 4
+      }
+    ],
+    "0:35": [
+      {
+        "frameIndex": 84,
+        "time": 2116.8621555555555,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 85,
+        "time": 2117.062122222222,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 86,
+        "time": 2117.2620888888887,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 87,
+        "time": 2117.4620555555557,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 88,
+        "time": 2117.6620222222223,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 89,
+        "time": 2117.861988888889,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 90,
+        "time": 2118.0619555555554,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 91,
+        "time": 2118.261911111111,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 92,
+        "time": 2118.4618777777778,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 93,
+        "time": 2118.6618444444443,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 94,
+        "time": 2118.861811111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 95,
+        "time": 2119.061777777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 96,
+        "time": 2119.2617444444445,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 97,
+        "time": 2119.461711111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 98,
+        "time": 2119.6616777777776,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 99,
+        "time": 2119.8616444444447,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 100,
+        "time": 2120.0616111111112,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 101,
+        "time": 2120.2615666666666,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 102,
+        "time": 2120.461533333333,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 103,
+        "time": 2120.6615,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 104,
+        "time": 2120.8614666666667,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 105,
+        "time": 2121.0614333333333,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 106,
+        "time": 2121.2614,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 107,
+        "time": 2121.461366666667,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 108,
+        "time": 2121.6613333333335,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 109,
+        "time": 2121.8613,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 110,
+        "time": 2122.0612555555554,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 111,
+        "time": 2122.2612222222224,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 112,
+        "time": 2122.461188888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 113,
+        "time": 2122.6611555555555,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 114,
+        "time": 2122.861122222222,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 115,
+        "time": 2123.0610888888887,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 116,
+        "time": 2123.2610555555557,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 117,
+        "time": 2123.4610222222223,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 118,
+        "time": 2123.660988888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 119,
+        "time": 2123.8609555555554,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 120,
+        "time": 2124.060911111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 121,
+        "time": 2124.2608777777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 122,
+        "time": 2124.4608444444443,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 123,
+        "time": 2124.660811111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 124,
+        "time": 2124.860777777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 125,
+        "time": 2125.0607444444445,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 126,
+        "time": 2125.260711111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 127,
+        "time": 2125.4606777777776,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 128,
+        "time": 2125.660677777778,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 129,
+        "time": 2125.8606777777777,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 130,
+        "time": 2126.0606666666667,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 131,
+        "time": 2126.2606555555553,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 132,
+        "time": 2126.4606222222224,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 133,
+        "time": 2126.660588888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 134,
+        "time": 2126.8605555555555,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 135,
+        "time": 2127.060522222222,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 136,
+        "time": 2127.260488888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 137,
+        "time": 2127.4604555555557,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 138,
+        "time": 2127.660422222222,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 139,
+        "time": 2127.860388888889,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 140,
+        "time": 2128.0603444444446,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 141,
+        "time": 2128.260311111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 142,
+        "time": 2128.4602777777777,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 143,
+        "time": 2128.6602444444443,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 144,
+        "time": 2128.8602111111113,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 145,
+        "time": 2129.060177777778,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 146,
+        "time": 2129.2601444444444,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 147,
+        "time": 2129.460111111111,
+        "objectIndex": 0
+      },
+      {
+        "frameIndex": 148,
+        "time": 2129.6600777777776,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 149,
+        "time": 2129.8600444444446,
+        "objectIndex": 2
+      }
+    ],
+    "0:37": [
+      {
+        "frameIndex": 88,
+        "time": 2117.6620222222223,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 90,
+        "time": 2118.0619555555554,
+        "objectIndex": 3
+      }
+    ],
+    "0:45": [
+      {
+        "frameIndex": 105,
+        "time": 2121.0614333333333,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 106,
+        "time": 2121.2614,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 107,
+        "time": 2121.461366666667,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 108,
+        "time": 2121.6613333333335,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 109,
+        "time": 2121.8613,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 110,
+        "time": 2122.0612555555554,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 111,
+        "time": 2122.2612222222224,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 112,
+        "time": 2122.461188888889,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 113,
+        "time": 2122.6611555555555,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 114,
+        "time": 2122.861122222222,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 115,
+        "time": 2123.0610888888887,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 116,
+        "time": 2123.2610555555557,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 117,
+        "time": 2123.4610222222223,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 118,
+        "time": 2123.660988888889,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 119,
+        "time": 2123.8609555555554,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 120,
+        "time": 2124.060911111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 121,
+        "time": 2124.2608777777778,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 122,
+        "time": 2124.4608444444443,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 123,
+        "time": 2124.660811111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 125,
+        "time": 2125.0607444444445,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 127,
+        "time": 2125.4606777777776,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 132,
+        "time": 2126.4606222222224,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 134,
+        "time": 2126.8605555555555,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 135,
+        "time": 2127.060522222222,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 136,
+        "time": 2127.260488888889,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 137,
+        "time": 2127.4604555555557,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 138,
+        "time": 2127.660422222222,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 139,
+        "time": 2127.860388888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 140,
+        "time": 2128.0603444444446,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 141,
+        "time": 2128.260311111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 142,
+        "time": 2128.4602777777777,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 143,
+        "time": 2128.6602444444443,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 144,
+        "time": 2128.8602111111113,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 145,
+        "time": 2129.060177777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 146,
+        "time": 2129.2601444444444,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 147,
+        "time": 2129.460111111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 148,
+        "time": 2129.6600777777776,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 149,
+        "time": 2129.8600444444446,
+        "objectIndex": 3
+      }
+    ],
+    "0:47": [
+      {
+        "frameIndex": 106,
+        "time": 2121.2614,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 107,
+        "time": 2121.461366666667,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 108,
+        "time": 2121.6613333333335,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 109,
+        "time": 2121.8613,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 110,
+        "time": 2122.0612555555554,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 111,
+        "time": 2122.2612222222224,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 112,
+        "time": 2122.461188888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 113,
+        "time": 2122.6611555555555,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 114,
+        "time": 2122.861122222222,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 115,
+        "time": 2123.0610888888887,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 116,
+        "time": 2123.2610555555557,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 117,
+        "time": 2123.4610222222223,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 118,
+        "time": 2123.660988888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 119,
+        "time": 2123.8609555555554,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 120,
+        "time": 2124.060911111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 121,
+        "time": 2124.2608777777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 122,
+        "time": 2124.4608444444443,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 123,
+        "time": 2124.660811111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 124,
+        "time": 2124.860777777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 125,
+        "time": 2125.0607444444445,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 126,
+        "time": 2125.260711111111,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 127,
+        "time": 2125.4606777777776,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 128,
+        "time": 2125.660677777778,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 129,
+        "time": 2125.8606777777777,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 130,
+        "time": 2126.0606666666667,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 131,
+        "time": 2126.2606555555553,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 132,
+        "time": 2126.4606222222224,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 133,
+        "time": 2126.660588888889,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 135,
+        "time": 2127.060522222222,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 137,
+        "time": 2127.4604555555557,
+        "objectIndex": 5
+      }
+    ],
+    "0:50": [
+      {
+        "frameIndex": 111,
+        "time": 2122.2612222222224,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 112,
+        "time": 2122.461188888889,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 113,
+        "time": 2122.6611555555555,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 114,
+        "time": 2122.861122222222,
+        "objectIndex": 4
+      }
+    ],
+    "0:58": [
+      {
+        "frameIndex": 133,
+        "time": 2126.660588888889,
+        "objectIndex": 3
+      }
+    ],
+    "0:60": [
+      {
+        "frameIndex": 134,
+        "time": 2126.8605555555555,
+        "objectIndex": 4
+      }
+    ],
+    "0:63": [
+      {
+        "frameIndex": 137,
+        "time": 2127.4604555555557,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 138,
+        "time": 2127.660422222222,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 139,
+        "time": 2127.860388888889,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 140,
+        "time": 2128.0603444444446,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 141,
+        "time": 2128.260311111111,
+        "objectIndex": 1
+      },
+      {
+        "frameIndex": 142,
+        "time": 2128.4602777777777,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 143,
+        "time": 2128.6602444444443,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 144,
+        "time": 2128.8602111111113,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 145,
+        "time": 2129.060177777778,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 146,
+        "time": 2129.2601444444444,
+        "objectIndex": 2
+      },
+      {
+        "frameIndex": 147,
+        "time": 2129.460111111111,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 148,
+        "time": 2129.6600777777776,
+        "objectIndex": 3
+      },
+      {
+        "frameIndex": 149,
+        "time": 2129.8600444444446,
+        "objectIndex": 0
+      }
+    ],
+    "0:66": [
+      {
+        "frameIndex": 140,
+        "time": 2128.0603444444446,
+        "objectIndex": 4
+      }
+    ],
+    "0:68": [
+      {
+        "frameIndex": 141,
+        "time": 2128.260311111111,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 142,
+        "time": 2128.4602777777777,
+        "objectIndex": 5
+      },
+      {
+        "frameIndex": 143,
+        "time": 2128.6602444444443,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 144,
+        "time": 2128.8602111111113,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 145,
+        "time": 2129.060177777778,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 147,
+        "time": 2129.460111111111,
+        "objectIndex": 4
+      },
+      {
+        "frameIndex": 149,
+        "time": 2129.8600444444446,
+        "objectIndex": 4
+      }
+    ]
+  },
+  "adapter": {
+    "name": "internal-source-association-v1",
+    "librarySourceHashes": {
+      "core.py": "865aa9233c62230ba099c062c01e5fa549b1376539d6d0880c13a7736a8032be",
+      "single_object_track.py": "6f327af8753790d3ead115f69b2a5e1eb9e96589c5146437ef0b6ae98eb91d03"
+    },
+    "scope": "Internal assignment provenance, not verified vehicle identity"
+  },
+  "inputJsonSha256": "8085599aeb30d189ba7613904f23ff588edd6e8bec407233c3911e421c88121a"
+}

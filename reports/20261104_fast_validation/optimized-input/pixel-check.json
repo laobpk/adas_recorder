@@ -1,0 +1,6 @@
+{
+  "pixels": 230400,
+  "differentChannels": 0,
+  "maxError": 0,
+  "scope": "real camera sample RGB vs original BT601 formula; Java synthetic tests cover tensor parity"
+}

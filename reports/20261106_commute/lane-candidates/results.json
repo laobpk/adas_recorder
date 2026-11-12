@@ -1,0 +1,384 @@
+[
+  {
+    "requested": 208,
+    "sourceSeconds": 208.511006827,
+    "candidates": [],
+    "egoLane": "unknown",
+    "scope": "Straight sparse-row fits within observed span; may be road edges, arrows or markings; no metric scale",
+    "parameters": {
+      "tolerance": 0.012,
+      "minRows": 4,
+      "minSpan": 0.15
+    }
+  },
+  {
+    "requested": 210,
+    "sourceSeconds": 209.577489483,
+    "candidates": [
+      {
+        "slope": 1.1600160193982998,
+        "intercept": -0.025459932026945742,
+        "yMin": 0.5388888888888889,
+        "yMax": 0.7,
+        "support": 5,
+        "maxResidual": 0.0007479525358475847,
+        "points": [
+          {
+            "row": 1,
+            "x": 0.5992187261581421,
+            "y": 0.5388888888888889
+          },
+          {
+            "row": 2,
+            "x": 0.6484375,
+            "y": 0.5805555555555556
+          },
+          {
+            "row": 3,
+            "x": 0.6929687559604645,
+            "y": 0.6194444444444445
+          },
+          {
+            "row": 4,
+            "x": 0.7421875,
+            "y": 0.6611111111111111
+          },
+          {
+            "row": 5,
+            "x": 0.7859375178813934,
+            "y": 0.7
+          }
+        ]
+      }
+    ],
+    "egoLane": "unknown",
+    "scope": "Straight sparse-row fits within observed span; may be road edges, arrows or markings; no metric scale",
+    "parameters": {
+      "tolerance": 0.012,
+      "minRows": 4,
+      "minSpan": 0.15
+    }
+  },
+  {
+    "requested": 212,
+    "sourceSeconds": 211.643799588,
+    "candidates": [
+      {
+        "slope": 1.799886295180615,
+        "intercept": -0.4376293772619184,
+        "yMin": 0.5,
+        "yMax": 0.6611111111111111,
+        "support": 4,
+        "maxResidual": 0.0008248051201285023,
+        "points": [
+          {
+            "row": 0,
+            "x": 0.46171875298023224,
+            "y": 0.5
+          },
+          {
+            "row": 1,
+            "x": 0.5328125059604645,
+            "y": 0.5388888888888889
+          },
+          {
+            "row": 3,
+            "x": 0.6781249940395355,
+            "y": 0.6194444444444445
+          },
+          {
+            "row": 4,
+            "x": 0.7515625059604645,
+            "y": 0.6611111111111111
+          }
+        ]
+      }
+    ],
+    "egoLane": "unknown",
+    "scope": "Straight sparse-row fits within observed span; may be road edges, arrows or markings; no metric scale",
+    "parameters": {
+      "tolerance": 0.012,
+      "minRows": 4,
+      "minSpan": 0.15
+    }
+  },
+  {
+    "requested": 335,
+    "sourceSeconds": 334.616551577,
+    "candidates": [
+      {
+        "slope": 0.4772208943121193,
+        "intercept": 0.2544618723582741,
+        "yMin": 0.5,
+        "yMax": 0.6611111111111111,
+        "support": 5,
+        "maxResidual": 0.0006934277300873481,
+        "points": [
+          {
+            "row": 0,
+            "x": 0.4937499910593033,
+            "y": 0.5
+          },
+          {
+            "row": 1,
+            "x": 0.5109374821186066,
+            "y": 0.5388888888888889
+          },
+          {
+            "row": 2,
+            "x": 0.53125,
+            "y": 0.5805555555555556
+          },
+          {
+            "row": 3,
+            "x": 0.5499999821186066,
+            "y": 0.6194444444444445
+          },
+          {
+            "row": 4,
+            "x": 0.5703125,
+            "y": 0.6611111111111111
+          }
+        ]
+      },
+      {
+        "slope": -1.27613782848676,
+        "intercept": 1.083753686946042,
+        "yMin": 0.5,
+        "yMax": 0.6611111111111111,
+        "support": 5,
+        "maxResidual": 0.002632207685218102,
+        "points": [
+          {
+            "row": 0,
+            "x": 0.44453124701976776,
+            "y": 0.5
+          },
+          {
+            "row": 1,
+            "x": 0.3968750089406967,
+            "y": 0.5388888888888889
+          },
+          {
+            "row": 2,
+            "x": 0.3453124910593033,
+            "y": 0.5805555555555556
+          },
+          {
+            "row": 3,
+            "x": 0.2906249910593033,
+            "y": 0.6194444444444445
+          },
+          {
+            "row": 4,
+            "x": 0.24062499403953552,
+            "y": 0.6611111111111111
+          }
+        ]
+      },
+      {
+        "slope": -1.1632125598606091,
+        "intercept": 1.0125950829473722,
+        "yMin": 0.5,
+        "yMax": 0.6611111111111111,
+        "support": 4,
+        "maxResidual": 0.008026922031006967,
+        "points": [
+          {
+            "row": 0,
+            "x": 0.4273437559604645,
+            "y": 0.5
+          },
+          {
+            "row": 2,
+            "x": 0.3453124910593033,
+            "y": 0.5805555555555556
+          },
+          {
+            "row": 3,
+            "x": 0.2906249910593033,
+            "y": 0.6194444444444445
+          },
+          {
+            "row": 4,
+            "x": 0.24062499403953552,
+            "y": 0.6611111111111111
+          }
+        ]
+      }
+    ],
+    "egoLane": "unknown",
+    "scope": "Straight sparse-row fits within observed span; may be road edges, arrows or markings; no metric scale",
+    "parameters": {
+      "tolerance": 0.012,
+      "minRows": 4,
+      "minSpan": 0.15
+    }
+  },
+  {
+    "requested": 337,
+    "sourceSeconds": 336.684196253,
+    "candidates": [
+      {
+        "slope": 0.5044792942023899,
+        "intercept": 0.25412074982587074,
+        "yMin": 0.5,
+        "yMax": 0.6611111111111111,
+        "support": 5,
+        "maxResidual": 0.0025551399963311128,
+        "points": [
+          {
+            "row": 0,
+            "x": 0.5070312321186066,
+            "y": 0.5
+          },
+          {
+            "row": 1,
+            "x": 0.5265624821186066,
+            "y": 0.5388888888888889
+          },
+          {
+            "row": 2,
+            "x": 0.5460937321186066,
+            "y": 0.5805555555555556
+          },
+          {
+            "row": 3,
+            "x": 0.5640625059604645,
+            "y": 0.6194444444444445
+          },
+          {
+            "row": 4,
+            "x": 0.58984375,
+            "y": 0.6611111111111111
+          }
+        ]
+      }
+    ],
+    "egoLane": "unknown",
+    "scope": "Straight sparse-row fits within observed span; may be road edges, arrows or markings; no metric scale",
+    "parameters": {
+      "tolerance": 0.012,
+      "minRows": 4,
+      "minSpan": 0.15
+    }
+  },
+  {
+    "requested": 339,
+    "sourceSeconds": 338.750506357,
+    "candidates": [
+      {
+        "slope": 0.5425095375670054,
+        "intercept": 0.24532760781289792,
+        "yMin": 0.5,
+        "yMax": 0.7,
+        "support": 6,
+        "maxResidual": 0.0009573765964006054,
+        "points": [
+          {
+            "row": 0,
+            "x": 0.515625,
+            "y": 0.5
+          },
+          {
+            "row": 1,
+            "x": 0.538281261920929,
+            "y": 0.5388888888888889
+          },
+          {
+            "row": 2,
+            "x": 0.5609374940395355,
+            "y": 0.5805555555555556
+          },
+          {
+            "row": 3,
+            "x": 0.5812499821186066,
+            "y": 0.6194444444444445
+          },
+          {
+            "row": 4,
+            "x": 0.6046874821186066,
+            "y": 0.6611111111111111
+          },
+          {
+            "row": 5,
+            "x": 0.624218761920929,
+            "y": 0.7
+          }
+        ]
+      },
+      {
+        "slope": -1.3324733838419147,
+        "intercept": 1.1256470614362177,
+        "yMin": 0.5,
+        "yMax": 0.6611111111111111,
+        "support": 5,
+        "maxResidual": 0.0007458775045074972,
+        "points": [
+          {
+            "row": 0,
+            "x": 0.46015624701976776,
+            "y": 0.5
+          },
+          {
+            "row": 1,
+            "x": 0.40703125298023224,
+            "y": 0.5388888888888889
+          },
+          {
+            "row": 2,
+            "x": 0.3515625,
+            "y": 0.5805555555555556
+          },
+          {
+            "row": 3,
+            "x": 0.29999999701976776,
+            "y": 0.6194444444444445
+          },
+          {
+            "row": 4,
+            "x": 0.24531249701976776,
+            "y": 0.6611111111111111
+          }
+        ]
+      },
+      {
+        "slope": 2.2373907268862054,
+        "intercept": -0.9434837179962181,
+        "yMin": 0.5388888888888889,
+        "yMax": 0.7,
+        "support": 4,
+        "maxResidual": 0.003883398446051345,
+        "points": [
+          {
+            "row": 1,
+            "x": 0.265625,
+            "y": 0.5388888888888889
+          },
+          {
+            "row": 2,
+            "x": 0.3515625,
+            "y": 0.5805555555555556
+          },
+          {
+            "row": 3,
+            "x": 0.44140625,
+            "y": 0.6194444444444445
+          },
+          {
+            "row": 5,
+            "x": 0.624218761920929,
+            "y": 0.7
+          }
+        ]
+      }
+    ],
+    "egoLane": "unknown",
+    "scope": "Straight sparse-row fits within observed span; may be road edges, arrows or markings; no metric scale",
+    "parameters": {
+      "tolerance": 0.012,
+      "minRows": 4,
+      "minSpan": 0.15
+    }
+  }
+]

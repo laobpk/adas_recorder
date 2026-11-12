@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "20261104_073801",
+  "timeBasis": "seconds_since_session_startedElapsedNs",
+  "durationSeconds": 4030.225614191,
+  "cameraCallbacks": {
+    "count": 60429,
+    "first": 0.773539585,
+    "last": 4029.56377889,
+    "intervalSeconds": {
+      "count": 60428,
+      "min": 0.056643569999778265,
+      "median": 0.06665515600025174,
+      "p95": 0.06669804300000806,
+      "max": 0.5506690619999972
+    },
+    "nonIncreasing": 0,
+    "thresholdSeconds": 0.2,
+    "gaps": [
+      {
+        "start": 0.773539585,
+        "end": 1.207870737,
+        "seconds": 0.43433115199999994
+      },
+      {
+        "start": 4023.547386286,
+        "end": 4024.098055348,
+        "seconds": 0.5506690619999972
+      }
+    ]
+  },
+  "cameraSettings": {
+    "rows": 60429,
+    "fields": {
+      "af_mode": {
+        "values": [
+          0.0
+        ],
+        "missing": 0
+      },
+      "focus_distance": {
+        "values": [
+          0.05
+        ],
+        "missing": 0
+      },
+      "requested_af_mode": {
+        "values": [
+          0.0
+        ],
+        "missing": 0
+      },
+      "requested_focus_distance": {
+        "values": [
+          0.05
+        ],
+        "missing": 0
+      },
+      "ae_mode": {
+        "values": [
+          1.0
+        ],
+        "missing": 0
+      },
+      "actualEv": {
+        "values": [
+          -1.0
+        ],
+        "missing": 0
+      }
+    }
+  },
+  "phone": {
+    "present": true,
+    "errors": 0,
+    "invalid": 0,
+    "invalidBoxes": 0,
+    "gaps": [],
+    "thresholdSeconds": 2.5,
+    "pipelineMedianMs": 568.8529165,
+    "maxCompletionGapSeconds": 1.1641013539997402,
+    "configuredIntervalMs": 1000,
+    "invalidConfiguration": false,
+    "observedCompletionHz": 0.9620863663608602,
+    "records": 3876,
+    "pipelineMs": {
+      "count": 3876,
+      "min": 449.350312,
+      "median": 568.8529165,
+      "p95": 625.6542055,
+      "max": 649.460104
+    }
+  },
+  "cones": {
+    "present": false,
+    "configured": null,
+    "invalidConfiguration": false,
+    "status": "not_recorded",
+    "errors": 0,
+    "invalid": 0,
+    "scope": "orange cone candidates only; no clearance inference",
+    "totalMedianMs": null,
+    "records": 0
+  },
+  "stop": {
+    "present": true,
+    "invalid": 0,
+    "requestNs": 48182361833473,
+    "savedNs": 48182957762743,
+    "totalMs": 595.92927,
+    "stages": [
+      {
+        "name": "camera_stop_repeating",
+        "ms": 2.271667
+      },
+      {
+        "name": "camera_abort",
+        "ms": 18.143177
+      },
+      {
+        "name": "capture_session_close",
+        "ms": 0.33625
+      },
+      {
+        "name": "media_recorder_stop",
+        "ms": 421.123281
+      },
+      {
+        "name": "media_recorder_release",
+        "ms": 0.678802
+      },
+      {
+        "name": "camera_device_close",
+        "ms": 126.461875
+      },
+      {
+        "name": "perception_close",
+        "ms": 4.748646
+      },
+      {
+        "name": "camera_csv_close",
+        "ms": 0.277447
+      },
+      {
+        "name": "CameraRecorder",
+        "ms": 579.257812
+      },
+      {
+        "name": "HealthRecorder",
+        "ms": 0.967396
+      },
+      {
+        "name": "GpsRecorder",
+        "ms": 1.252084
+      },
+      {
+        "name": "ImuRecorder",
+        "ms": 5.206875
+      },
+      {
+        "name": "session_save",
+        "ms": 0.339323
+      }
+    ],
+    "incomplete": [
+      "coordinator_stop"
+    ]
+  },
+  "health": {
+    "present": true,
+    "rows": 4013,
+    "batteryTemperatureC": {
+      "count": 4013,
+      "min": 24.2,
+      "median": 30.5,
+      "p95": 35.2,
+      "max": 35.5
+    },
+    "initialBatteryTemperatureC": 24.2,
+    "batteryStart": 78.0,
+    "batteryEnd": 34.0,
+    "thermalStates": {
+      "0": 4013
+    },
+    "chargingStates": {
+      "false": 4013
+    }
+  },
+  "bins": [
+    {
+      "start": 0,
+      "end": 300,
+      "temperatureC": {
+        "count": 299,
+        "min": 24.2,
+        "median": 31.9,
+        "p95": 33.0,
+        "max": 33.0
+      },
+      "pipelineMs": {
+        "count": 288,
+        "min": 451.35526,
+        "median": 478.164739,
+        "p95": 487.56661965,
+        "max": 624.195677
+      }
+    },
+    {
+      "start": 300,
+      "end": 600,
+      "temperatureC": {
+        "count": 299,
+        "min": 30.6,
+        "median": 31.3,
+        "p95": 32.3,
+        "max": 32.4
+      },
+      "pipelineMs": {
+        "count": 288,
+        "min": 449.350312,
+        "median": 478.16763000000003,
+        "p95": 489.8297813,
+        "max": 502.259374
+      }
+    },
+    {
+      "start": 600,
+      "end": 900,
+      "temperatureC": {
+        "count": 299,
+        "min": 29.9,
+        "median": 30.4,
+        "p95": 32.6,
+        "max": 32.6
+      },
+      "pipelineMs": {
+        "count": 289,
+        "min": 471.773594,
+        "median": 571.07875,
+        "p95": 625.6894686,
+        "max": 637.840156
+      }
+    },
+    {
+      "start": 900,
+      "end": 1200,
+      "temperatureC": {
+        "count": 298,
+        "min": 29.7,
+        "median": 29.9,
+        "p95": 30.0,
+        "max": 30.0
+      },
+      "pipelineMs": {
+        "count": 289,
+        "min": 544.01849,
+        "median": 572.101666,
+        "p95": 623.7045314,
+        "max": 639.366041
+      }
+    },
+    {
+      "start": 1200,
+      "end": 1500,
+      "temperatureC": {
+        "count": 299,
+        "min": 30.0,
+        "median": 30.3,
+        "p95": 30.4,
+        "max": 30.4
+      },
+      "pipelineMs": {
+        "count": 289,
+        "min": 549.625521,
+        "median": 573.032812,
+        "p95": 627.2411872,
+        "max": 643.585052
+      }
+    },
+    {
+      "start": 1500,
+      "end": 1800,
+      "temperatureC": {
+        "count": 299,
+        "min": 29.6,
+        "median": 30.0,
+        "p95": 30.1,
+        "max": 30.1
+      },
+      "pipelineMs": {
+        "count": 288,
+        "min": 549.914792,
+        "median": 574.1028905000001,
+        "p95": 626.02610635,
+        "max": 643.61276
+      }
+    },
+    {
+      "start": 1800,
+      "end": 2100,
+      "temperatureC": {
+        "count": 298,
+        "min": 29.6,
+        "median": 29.7,
+        "p95": 29.8,
+        "max": 29.8
+      },
+      "pipelineMs": {
+        "count": 289,
+        "min": 551.139948,
+        "median": 572.054531,
+        "p95": 627.3340311999999,
+        "max": 640.054375
+      }
+    },
+    {
+      "start": 2100,
+      "end": 2400,
+      "temperatureC": {
+        "count": 299,
+        "min": 29.8,
+        "median": 29.9,
+        "p95": 30.0,
+        "max": 30.0
+      },
+      "pipelineMs": {
+        "count": 288,
+        "min": 545.694947,
+        "median": 572.948568,
+        "p95": 626.4512078,
+        "max": 643.250521
+      }
+    },
+    {
+      "start": 2400,
+      "end": 2700,
+      "temperatureC": {
+        "count": 299,
+        "min": 30.0,
+        "median": 30.3,
+        "p95": 30.5,
+        "max": 30.5
+      },
+      "pipelineMs": {
+        "count": 289,
+        "min": 548.268749,
+        "median": 573.33724,
+        "p95": 625.8049376,
+        "max": 644.705833
+      }
+    },
+    {
+      "start": 2700,
+      "end": 3000,
+      "temperatureC": {
+        "count": 298,
+        "min": 30.5,
+        "median": 30.6,
+        "p95": 31.0,
+        "max": 31.0
+      },
+      "pipelineMs": {
+        "count": 289,
+        "min": 548.027708,
+        "median": 572.601823,
+        "p95": 627.7543436,
+        "max": 640.110521
+      }
+    },
+    {
+      "start": 3000,
+      "end": 3300,
+      "temperatureC": {
+        "count": 299,
+        "min": 31.0,
+        "median": 31.3,
+        "p95": 31.5,
+        "max": 31.6
+      },
+      "pipelineMs": {
+        "count": 289,
+        "min": 550.735468,
+        "median": 570.513802,
+        "p95": 624.0826662,
+        "max": 640.125937
+      }
+    },
+    {
+      "start": 3300,
+      "end": 3600,
+      "temperatureC": {
+        "count": 299,
+        "min": 31.6,
+        "median": 32.0,
+        "p95": 34.3,
+        "max": 34.3
+      },
+      "pipelineMs": {
+        "count": 288,
+        "min": 548.108906,
+        "median": 571.602369,
+        "p95": 626.7801719,
+        "max": 643.463594
+      }
+    },
+    {
+      "start": 3600,
+      "end": 3900,
+      "temperatureC": {
+        "count": 299,
+        "min": 34.3,
+        "median": 35.2,
+        "p95": 35.5,
+        "max": 35.5
+      },
+      "pipelineMs": {
+        "count": 288,
+        "min": 548.555677,
+        "median": 578.392396,
+        "p95": 627.7177396999999,
+        "max": 644.549583
+      }
+    },
+    {
+      "start": 3900,
+      "end": 4030.225614191,
+      "temperatureC": {
+        "count": 129,
+        "min": 35.3,
+        "median": 35.4,
+        "p95": 35.5,
+        "max": 35.5
+      },
+      "pipelineMs": {
+        "count": 125,
+        "min": 492.728281,
+        "median": 568.078854,
+        "p95": 628.4282596,
+        "max": 649.460104
+      }
+    }
+  ],
+  "video": {
+    "status": "decoded",
+    "frames": 60429,
+    "containerMetadata": {
+      "width": 1280,
+      "height": 720,
+      "averageRate": 14.99904352522424,
+      "meaning": "Container-reported rate, not configured Camera2 target or proof of continuity"
+    },
+    "missingPts": 0,
+    "pts": {
+      "count": 60429,
+      "first": 0.0,
+      "last": 4028.7902444444444,
+      "intervalSeconds": {
+        "count": 60428,
+        "min": 0.05663333333313858,
+        "median": 0.06665555555557034,
+        "p95": 0.0666999999999689,
+        "max": 0.5506666666665296
+      },
+      "nonIncreasing": 0,
+      "thresholdSeconds": 0.2,
+      "gaps": [
+        {
+          "start": 0.0,
+          "end": 0.43433333333333335,
+          "seconds": 0.43433333333333335
+        },
+        {
+          "start": 4022.7738444444444,
+          "end": 4023.324511111111,
+          "seconds": 0.5506666666665296
+        }
+      ]
+    },
+    "timeBasis": "MP4 presentation timestamps",
+    "estimatedSessionOffsetSeconds": 0.773539585
+  },
+  "sources": [
+    {
+      "name": "session.json",
+      "bytes": 2262,
+      "mtimeNs": 1793753111000000000,
+      "sha256": "28dd0622990dc5568e40b7eb6f3a624513e96a8fe6f135f319cd4cf8088c2a82"
+    },
+    {
+      "name": "camera_timestamps.csv",
+      "bytes": 5536743,
+      "mtimeNs": 1793753111000000000,
+      "sha256": "19c1128f26af8d3d4f39dfc88bd8766045ba30a306062f8440bfd030120996da"
+    },
+    {
+      "name": "health.csv",
+      "bytes": 342859,
+      "mtimeNs": 1793753111000000000,
+      "sha256": "8429ce3c233f0b630e930ec5e5e78cba4a778f45555a36ca3b3fcc7cd8e6aca7"
+    },
+    {
+      "name": "perception.jsonl",
+      "bytes": 3395287,
+      "mtimeNs": 1793753110000000000,
+      "sha256": "0365d11d6fe662d77ce82cd285394ded1dfb91fa95193c72ca4770fce9a8e093"
+    },
+    {
+      "name": "perception-config.json",
+      "bytes": 146,
+      "mtimeNs": 1793749081000000000,
+      "sha256": "2212853a4718a621946eefc9324dae64993e0eff59e11fc4079e2219d4c77c0a"
+    },
+    {
+      "name": "stop_trace.jsonl",
+      "bytes": 2370,
+      "mtimeNs": 1793753111000000000,
+      "sha256": "048a44d485cec1c09be88bf8144dd551fda54a76c19d2a6a900e97f7b6d1a438"
+    },
+    {
+      "name": "camera.mp4",
+      "bytes": 1524779790,
+      "mtimeNs": 1793753111000000000,
+      "sha256": "7876db3dc26014d78dd6954981fc40881cc36a7f3c0936a1fa6ff7ac7fdbc547"
+    }
+  ],
+  "limitations": [
+    "Battery temperature is not chip temperature; correlation is not causation.",
+    "Camera callbacks are not decoded MP4 frames.",
+    "Session end is not the STOP request; absent STOP trace remains unknown.",
+    "MP4-to-session offset assumes first video frame matches first callback."
+  ]
+}

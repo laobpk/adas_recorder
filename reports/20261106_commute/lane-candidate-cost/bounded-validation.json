@@ -1,0 +1,42 @@
+{
+  "stress": [
+    {
+      "points": 32,
+      "milliseconds": 2.1086000197101384,
+      "count": 18,
+      "reason": null,
+      "stage": null
+    },
+    {
+      "points": 48,
+      "milliseconds": 6.097800011048093,
+      "count": 32,
+      "reason": null,
+      "stage": null
+    },
+    {
+      "points": 64,
+      "milliseconds": 11.578999983612448,
+      "count": 0,
+      "reason": "candidate_work_limit",
+      "stage": "candidates"
+    },
+    {
+      "points": 96,
+      "milliseconds": 0.03899997682310641,
+      "count": 0,
+      "reason": "candidate_work_limit",
+      "stage": "points"
+    },
+    {
+      "points": 256,
+      "milliseconds": 0.08330002310685813,
+      "count": 0,
+      "reason": "candidate_work_limit",
+      "stage": "points"
+    }
+  ],
+  "realRecords": 3385,
+  "countChanged": [],
+  "limited": []
+}

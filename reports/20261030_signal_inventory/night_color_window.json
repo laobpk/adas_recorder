@@ -1,0 +1,1864 @@
+{
+  "session": "20261022_180717",
+  "start": 300,
+  "end": 305,
+  "scope": "existing detected boxes only; missing samples not analyzed",
+  "observations": [
+    {
+      "session": "20261022_180717",
+      "time": 300.1925111111111,
+      "box": [
+        0.408446,
+        0.384176,
+        0.430767,
+        0.424779
+      ],
+      "score": 0.3778,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 594
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.66
+        },
+        "minimumPixels": 72,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.25916666666666,
+      "box": [
+        0.407988,
+        0.382343,
+        0.430507,
+        0.421929
+      ],
+      "score": 0.5112,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 534
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.6137931034482759
+        },
+        "minimumPixels": 70,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.3258222222222,
+      "box": [
+        0.40675,
+        0.380018,
+        0.429405,
+        0.41961
+      ],
+      "score": 0.5597,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 586
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.6511111111111111
+        },
+        "minimumPixels": 72,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.3924777777778,
+      "box": [
+        0.406132,
+        0.375352,
+        0.428349,
+        0.41499
+      ],
+      "score": 0.5246,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 525
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.603448275862069
+        },
+        "minimumPixels": 70,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.45913333333334,
+      "box": [
+        0.405312,
+        0.37268,
+        0.425857,
+        0.41186
+      ],
+      "score": 0.5295,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 451
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5554187192118226
+        },
+        "minimumPixels": 65,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.5257888888889,
+      "box": [
+        0.40526,
+        0.369342,
+        0.424876,
+        0.408042
+      ],
+      "score": 0.5405,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 401
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5318302387267905
+        },
+        "minimumPixels": 61,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.5924444444444,
+      "box": [
+        0.403315,
+        0.363303,
+        0.425375,
+        0.404994
+      ],
+      "score": 0.5112,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 544
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.6051167964404894
+        },
+        "minimumPixels": 72,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.6591,
+      "box": [
+        0.401908,
+        0.359294,
+        0.425404,
+        0.402643
+      ],
+      "score": 0.5691,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 622
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.6270161290322581
+        },
+        "minimumPixels": 80,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.72575555555557,
+      "box": [
+        0.401262,
+        0.354356,
+        0.423223,
+        0.397803
+      ],
+      "score": 0.5341,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 533
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5743534482758621
+        },
+        "minimumPixels": 75,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.7924111111111,
+      "box": [
+        0.399284,
+        0.350655,
+        0.422444,
+        0.394365
+      ],
+      "score": 0.5184,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 557
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5802083333333333
+        },
+        "minimumPixels": 77,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.85906666666665,
+      "box": [
+        0.398565,
+        0.348582,
+        0.419645,
+        0.387998
+      ],
+      "score": 0.4426,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 436
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5190476190476191
+        },
+        "minimumPixels": 68,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.92572222222225,
+      "box": [
+        0.396719,
+        0.341816,
+        0.418761,
+        0.386635
+      ],
+      "score": 0.4127,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 600
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.6060606060606061
+        },
+        "minimumPixels": 80,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 300.99236666666667,
+      "box": [
+        0.393219,
+        0.334747,
+        0.41945,
+        0.381395
+      ],
+      "score": 0.472,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 721
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.6237024221453287
+        },
+        "minimumPixels": 93,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.0590222222222,
+      "box": [
+        0.393343,
+        0.330981,
+        0.417368,
+        0.378008
+      ],
+      "score": 0.4884,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 668
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5964285714285714
+        },
+        "minimumPixels": 90,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.12567777777775,
+      "box": [
+        0.391875,
+        0.323432,
+        0.415658,
+        0.369377
+      ],
+      "score": 0.5257,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 630
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5790441176470589
+        },
+        "minimumPixels": 88,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.19233333333335,
+      "box": [
+        0.391559,
+        0.31807,
+        0.415305,
+        0.365474
+      ],
+      "score": 0.5622,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 595
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5483870967741935
+        },
+        "minimumPixels": 87,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.19233333333335,
+      "box": [
+        0.552043,
+        0.440948,
+        0.570022,
+        0.499497
+      ],
+      "score": 0.3818,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "unknown",
+        "reason": "insufficient_color",
+        "pixelCounts": {
+          "red": 62,
+          "yellow": 0,
+          "green": 0
+        },
+        "pixelFractions": {
+          "red": 0.060077519379844964,
+          "yellow": 0.0,
+          "green": 0.0
+        },
+        "minimumPixels": 83,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.2589888888889,
+      "box": [
+        0.388868,
+        0.31213,
+        0.414408,
+        0.360559
+      ],
+      "score": 0.5888,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 702
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5735294117647058
+        },
+        "minimumPixels": 98,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.32564444444444,
+      "box": [
+        0.387041,
+        0.307991,
+        0.412202,
+        0.354203
+      ],
+      "score": 0.4206,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 637
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5515151515151515
+        },
+        "minimumPixels": 93,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.3923,
+      "box": [
+        0.384811,
+        0.301309,
+        0.410295,
+        0.349677
+      ],
+      "score": 0.4828,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 636
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5196078431372549
+        },
+        "minimumPixels": 98,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.4589555555556,
+      "box": [
+        0.381283,
+        0.294057,
+        0.407967,
+        0.342445
+      ],
+      "score": 0.5163,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 673
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5341269841269841
+        },
+        "minimumPixels": 101,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.5256111111111,
+      "box": [
+        0.380691,
+        0.285893,
+        0.406083,
+        0.335479
+      ],
+      "score": 0.5482,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 580
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.475020475020475
+        },
+        "minimumPixels": 98,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.5256111111111,
+      "box": [
+        0.559906,
+        0.436145,
+        0.581257,
+        0.495105
+      ],
+      "score": 0.3804,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "unknown",
+        "reason": "insufficient_color",
+        "pixelCounts": {
+          "red": 54,
+          "yellow": 0,
+          "green": 0
+        },
+        "pixelFractions": {
+          "red": 0.04330392943063352,
+          "yellow": 0.0,
+          "green": 0.0
+        },
+        "minimumPixels": 100,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.59226666666666,
+      "box": [
+        0.377904,
+        0.278743,
+        0.404867,
+        0.331761
+      ],
+      "score": 0.5401,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 847
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.6032763532763533
+        },
+        "minimumPixels": 113,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.59226666666666,
+      "box": [
+        0.565481,
+        0.42281,
+        0.586137,
+        0.491846
+      ],
+      "score": 0.4287,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "unknown",
+        "reason": "insufficient_color",
+        "pixelCounts": {
+          "red": 71,
+          "yellow": 0,
+          "green": 0
+        },
+        "pixelFractions": {
+          "red": 0.04971988795518207,
+          "yellow": 0.0,
+          "green": 0.0
+        },
+        "minimumPixels": 115,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.6589222222222,
+      "box": [
+        0.434639,
+        0.257489,
+        0.453515,
+        0.326371
+      ],
+      "score": 0.6017,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 671
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.5368
+        },
+        "minimumPixels": 100,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.6589222222222,
+      "box": [
+        0.373147,
+        0.269692,
+        0.403646,
+        0.321746
+      ],
+      "score": 0.5904,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 1217
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.8006578947368421
+        },
+        "minimumPixels": 122,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.7255777777778,
+      "box": [
+        0.433744,
+        0.24279,
+        0.454025,
+        0.318702
+      ],
+      "score": 0.5998,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 686
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.4537037037037037
+        },
+        "minimumPixels": 121,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.7255777777778,
+      "box": [
+        0.366487,
+        0.260913,
+        0.403519,
+        0.313756
+      ],
+      "score": 0.3554,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 1474
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.7873931623931624
+        },
+        "minimumPixels": 150,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.79223333333334,
+      "box": [
+        0.430547,
+        0.232102,
+        0.450906,
+        0.310696
+      ],
+      "score": 0.6738,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 704
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.45743989603638724
+        },
+        "minimumPixels": 124,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.79223333333334,
+      "box": [
+        0.363779,
+        0.249797,
+        0.396117,
+        0.302689
+      ],
+      "score": 0.3555,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 1279
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.7626714370900417
+        },
+        "minimumPixels": 135,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.8588888888889,
+      "box": [
+        0.429618,
+        0.221929,
+        0.449405,
+        0.298524
+      ],
+      "score": 0.6355,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 697
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.460978835978836
+        },
+        "minimumPixels": 121,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.8588888888889,
+      "box": [
+        0.360977,
+        0.237846,
+        0.393538,
+        0.291769
+      ],
+      "score": 0.5146,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 1267
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.7541666666666667
+        },
+        "minimumPixels": 135,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.9255444444444,
+      "box": [
+        0.427854,
+        0.208907,
+        0.448193,
+        0.286788
+      ],
+      "score": 0.5237,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 684
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.4444444444444444
+        },
+        "minimumPixels": 124,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.9255444444444,
+      "box": [
+        0.354844,
+        0.226748,
+        0.391335,
+        0.279353
+      ],
+      "score": 0.461,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 1410
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.7692307692307693
+        },
+        "minimumPixels": 147,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 301.9922,
+      "box": [
+        0.426802,
+        0.19443,
+        0.445433,
+        0.27529
+      ],
+      "score": 0.6895,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 639
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.426
+        },
+        "minimumPixels": 120,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.05885555555557,
+      "box": [
+        0.425115,
+        0.180056,
+        0.443325,
+        0.263784
+      ],
+      "score": 0.6578,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 609
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.41598360655737704
+        },
+        "minimumPixels": 118,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.05885555555557,
+      "box": [
+        0.347504,
+        0.201737,
+        0.383246,
+        0.256165
+      ],
+      "score": 0.4361,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 1419
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.7547872340425532
+        },
+        "minimumPixels": 151,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.1255111111111,
+      "box": [
+        0.421863,
+        0.163588,
+        0.441608,
+        0.254185
+      ],
+      "score": 0.7336,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 709
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.3919292426755113
+        },
+        "minimumPixels": 145,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.1255111111111,
+      "box": [
+        0.358528,
+        0.191204,
+        0.379635,
+        0.241656
+      ],
+      "score": 0.4192,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 805
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.777027027027027
+        },
+        "minimumPixels": 83,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.19216666666665,
+      "box": [
+        0.420331,
+        0.145085,
+        0.440327,
+        0.239101
+      ],
+      "score": 0.7413,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 661
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.36845039018952064
+        },
+        "minimumPixels": 144,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.19216666666665,
+      "box": [
+        0.825716,
+        0.212223,
+        0.841409,
+        0.26567
+      ],
+      "score": 0.4606,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 202
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.22954545454545455
+        },
+        "minimumPixels": 71,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.25882222222225,
+      "box": [
+        0.417543,
+        0.123854,
+        0.438942,
+        0.226985
+      ],
+      "score": 0.7432,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 720
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.34285714285714286
+        },
+        "minimumPixels": 168,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.25882222222225,
+      "box": [
+        0.842684,
+        0.192208,
+        0.860839,
+        0.248108
+      ],
+      "score": 0.5348,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 300
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.3048780487804878
+        },
+        "minimumPixels": 79,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.25882222222225,
+      "box": [
+        0.865829,
+        0.19255,
+        0.883008,
+        0.248459
+      ],
+      "score": 0.4701,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 241
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.25556733828207845
+        },
+        "minimumPixels": 76,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.3254777777778,
+      "box": [
+        0.415194,
+        0.102642,
+        0.437306,
+        0.210152
+      ],
+      "score": 0.7799,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 715
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.312090790048014
+        },
+        "minimumPixels": 184,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.3254777777778,
+      "box": [
+        0.862107,
+        0.177382,
+        0.878121,
+        0.228374
+      ],
+      "score": 0.4303,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 234
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.2932330827067669
+        },
+        "minimumPixels": 64,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.3254777777778,
+      "box": [
+        0.888261,
+        0.177556,
+        0.903451,
+        0.227379
+      ],
+      "score": 0.386,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 196
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.25225225225225223
+        },
+        "minimumPixels": 63,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.3254777777778,
+      "box": [
+        0.325412,
+        0.132991,
+        0.361654,
+        0.201879
+      ],
+      "score": 0.3838,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 1863
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.7772215269086358
+        },
+        "minimumPixels": 192,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.39213333333333,
+      "box": [
+        0.411939,
+        0.079011,
+        0.435594,
+        0.191018
+      ],
+      "score": 0.7683,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 718
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.2824547600314713
+        },
+        "minimumPixels": 204,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.39213333333333,
+      "box": [
+        0.911379,
+        0.158183,
+        0.928363,
+        0.221774
+      ],
+      "score": 0.5794,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 343
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.3172987974098057
+        },
+        "minimumPixels": 87,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.4587888888889,
+      "box": [
+        0.40639,
+        0.050445,
+        0.432417,
+        0.171982
+      ],
+      "score": 0.7264,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 738
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.24665775401069517
+        },
+        "minimumPixels": 240,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.5254444444444,
+      "box": [
+        0.401763,
+        0.022642,
+        0.429457,
+        0.152137
+      ],
+      "score": 0.7613,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "green",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 741
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.21897163120567376
+        },
+        "minimumPixels": 271,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.7254111111111,
+      "box": [
+        0.043584,
+        0.237843,
+        0.081891,
+        0.344765
+      ],
+      "score": 0.4415,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "unknown",
+        "reason": "insufficient_color",
+        "pixelCounts": {
+          "red": 0,
+          "yellow": 0,
+          "green": 0
+        },
+        "pixelFractions": {
+          "red": 0.0,
+          "yellow": 0.0,
+          "green": 0.0
+        },
+        "minimumPixels": 312,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 302.92536666666666,
+      "box": [
+        0.259571,
+        0.40929,
+        0.274501,
+        0.461016
+      ],
+      "score": 0.383,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "red",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 89,
+          "yellow": 0,
+          "green": 0
+        },
+        "pixelFractions": {
+          "red": 0.11710526315789474,
+          "yellow": 0.0,
+          "green": 0.0
+        },
+        "minimumPixels": 61,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 303.0586777777778,
+      "box": [
+        0.233546,
+        0.386665,
+        0.254329,
+        0.446309
+      ],
+      "score": 0.5965,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "red",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 116,
+          "yellow": 0,
+          "green": 0
+        },
+        "pixelFractions": {
+          "red": 0.09415584415584416,
+          "yellow": 0.0,
+          "green": 0.0
+        },
+        "minimumPixels": 99,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 303.12533333333334,
+      "box": [
+        0.219723,
+        0.382401,
+        0.23945,
+        0.447136
+      ],
+      "score": 0.5486,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "red",
+        "reason": "color_evidence",
+        "pixelCounts": {
+          "red": 103,
+          "yellow": 0,
+          "green": 0
+        },
+        "pixelFractions": {
+          "red": 0.08428805237315876,
+          "yellow": 0.0,
+          "green": 0.0
+        },
+        "minimumPixels": 98,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    },
+    {
+      "session": "20261022_180717",
+      "time": 303.4586111111111,
+      "box": [
+        0.113995,
+        0.307515,
+        0.148161,
+        0.410547
+      ],
+      "score": 0.3951,
+      "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+      "colorEvidence": {
+        "colorCue": "unknown",
+        "reason": "insufficient_color",
+        "pixelCounts": {
+          "red": 189,
+          "yellow": 0,
+          "green": 0
+        },
+        "pixelFractions": {
+          "red": 0.056,
+          "yellow": 0.0,
+          "green": 0.0
+        },
+        "minimumPixels": 270,
+        "trafficLightType": "unverified",
+        "signalState": "unknown",
+        "direction": "unknown",
+        "applicability": "unknown",
+        "speedLimitKmh": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADAS 实时回放</title>
+<style>
+body{max-width:1280px;margin:18px auto;padding:0 14px;background:#0b1016;color:#e8f0f7;font:15px/1.5 system-ui}
+h1{font-size:20px;margin:6px 0}
+a{color:#83ceff}
+#wrap{position:relative;background:#000;border-radius:10px;overflow:hidden}
+video{display:block;width:100%;height:auto}
+canvas{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+#bar{display:flex;gap:12px;align-items:center;margin:10px 0;flex-wrap:wrap}
+select,button{padding:7px 11px;background:#1d2a35;color:#edf3f8;border:1px solid #456;border-radius:6px}
+button{cursor:pointer}
+#toggle{background:#234860;border-color:#8abbd5}
+#toggle.on{background:#1f7a4d;border-color:#46d18b}
+.small{color:#8fa6b8;font-size:13px}
+</style>
+<h1>ADAS 实时回放 <span id="status" class="small"></span></h1>
+<div id="bar">
+  <button id="toggle">ADAS：关</button>
+  <label class="small">会话 <select id="session"></select></label>
+  <label class="small">叠加刷新 <select id="rate">
+    <option value="0.1">10 Hz</option>
+    <option value="0.2" selected>5 Hz</option>
+    <option value="0.5">2 Hz</option>
+    <option value="1">1 Hz</option>
+  </select></label>
+  <button id="jump">跳到 180s</button>
+  <span class="small">单帧推理约 120–160 ms；刷新率越高越吃 CPU。</span>
+</div>
+<div id="wrap"><video id="video" controls preload="auto" src="/video/20261106_073531"></video><canvas id="hud"></canvas></div>
+<p class="small">绿=机动车，橙=行人，品红=非机动车，黄=施工锥桶，青=车道行段，左上=LDW，右上=限速。检测在服务端按需计算，状态栏显示推理耗时与刷新率。</p>
+<script>
+const video=document.getElementById('video');
+const canvas=document.getElementById('hud');
+const ctx=canvas.getContext('2d');
+const toggle=document.getElementById('toggle');
+const status=document.getElementById('status');
+const sessionSelect=document.getElementById('session');
+const rateSelect=document.getElementById('rate');
+let enabled=true,lastFetch=-99,inFlight=false,pendingTime=null,current=null;
+
+function draw(){
+  requestAnimationFrame(draw);
+  canvas.width=video.videoWidth||canvas.width;
+  canvas.height=video.videoHeight||canvas.height;
+  if(!enabled){ctx.clearRect(0,0,canvas.width,canvas.height);return;}
+  const rate=Number(rateSelect.value);
+  if(video.readyState>=2&&Math.abs(video.currentTime-lastFetch)>=rate) request(video.currentTime);
+  if(current) drawText();
+}
+
+function request(time){
+  if(inFlight){pendingTime=time;return;}
+  inFlight=true;lastFetch=time;
+  fetch(`/api/adas/frame?session=${encodeURIComponent(sessionSelect.value)}&time=${time.toFixed(3)}`)
+    .then(r=>r.json())
+    .then(data=>{current=data;status.textContent=`${data.time.toFixed(1)}s · ${data.computeMs}ms · ${(1/Number(rateSelect.value)).toFixed(0)}Hz`;})
+    .catch(()=>{status.textContent='请求失败';})
+    .finally(()=>{inFlight=false;if(pendingTime!==null){const next=pendingTime;pendingTime=null;if(Math.abs(next-lastFetch)>=0.05)request(next);}});
+}
+
+function drawText(){
+  const d=current;if(!d)return;
+  const w=canvas.width,h=canvas.height;
+  ctx.clearRect(0,0,w,h);
+  ctx.lineWidth=Math.max(2,w/700);
+  for(const row of d.lanes||[]){ctx.strokeStyle='#35e0ff';for(const [x1,x2] of row.runs){ctx.beginPath();ctx.moveTo(x1*w,row.y*h);ctx.lineTo(x2*w,row.y*h);ctx.stroke();}}
+  const box=(x1,y1,x2,y2,color,label)=>{ctx.strokeStyle=color;ctx.strokeRect(x1*w,y1*h,(x2-x1)*w,(y2-y1)*h);ctx.fillStyle=color;ctx.font=`${Math.max(12,w/70)}px system-ui`;ctx.fillText(label,x1*w+2,y1*h-4);};
+  for(const v of d.vehicles||[]) box(v.box[0],v.box[1],v.box[2],v.box[3],'#5dff8a',`${v.label} ${(v.score*100)|0}%`);
+  for(const p of d.people||[]) box(p.box[0],p.box[1],p.box[2],p.box[3],p.label==='行人'?'#ffa53d':'#ff5df0',`${p.label} ${(p.score*100)|0}%`);
+  for(const l of d.lights||[]) box(l.box[0],l.box[1],l.box[2],l.box[3],{red:'#ff3b3b',green:'#2bff88',yellow:'#ffd53d'}[l.colour]||'#fff',`红绿灯 ${{red:'红',green:'绿',yellow:'黄'}[l.colour]||'?'}`);
+  for(const c of d.cones||[]) box(c.box[0],c.box[1],c.box[2],c.box[3],'#ffd23f',`锥桶 ${(c.score*100)|0}%`);
+  ctx.fillStyle='rgba(8,14,20,0.72)';ctx.fillRect(10,10,Math.min(430,w*0.4),92);
+  ctx.font=`${Math.max(14,w/60)}px system-ui`;ctx.fillStyle='#e8f0f7';ctx.fillText('LDW',20,34);
+  let i=0;
+  for(const side of ['left','right']){
+    const s=(d.ldw||{})[side];if(!s)continue;
+    const label={clear:'正常',near:'紧贴',crossed:'越界',unknown:'未知'}[s.status]||s.status;
+    ctx.fillStyle=s.status==='crossed'?'#ff4d4d':s.status==='near'?'#ffb347':s.status==='clear'?'#57e389':'#8fa6b8';
+    ctx.fillText(`${side==='left'?'左':'右'}：${label}${s.distancePx!==null?' '+s.distancePx.toFixed(0)+'px':''}`,20,62+i*26);i++;
+  }
+  if(!d.ldw||!Object.keys(d.ldw).length){ctx.fillStyle='#8fa6b8';ctx.fillText('无车道数据',20,62);}
+  const preview=new URLSearchParams(location.search).get('warn');
+  const near=preview==='near'||preview==='both'||['left','right'].some(side=>d.ldw&&d.ldw[side]&&d.ldw[side].status==='near');
+  const crossed=preview==='crossed'||preview==='both'||['left','right'].some(side=>d.ldw&&d.ldw[side]&&d.ldw[side].crossedSustained);
+  ctx.font=`${Math.max(16,w/55)}px system-ui`;
+  let bannerY=12;
+  if(near){ctx.fillStyle='rgba(255,150,40,0.9)';ctx.fillRect(w/2-170,bannerY,340,38);ctx.fillStyle='#1a1205';ctx.fillText('车道紧贴：偏离预警',w/2-150,bannerY+26);bannerY+=46;}
+  if(crossed){ctx.fillStyle='rgba(230,30,30,0.92)';ctx.fillRect(w/2-150,bannerY,300,38);ctx.fillStyle='#fff';ctx.fillText('车道偏离提示',w/2-78,bannerY+26);}
+  const x=w-230,y=12;ctx.fillStyle='rgba(8,14,20,0.72)';ctx.fillRect(x,y,220,60);
+  ctx.font=`${Math.max(13,w/75)}px system-ui`;
+  const limit=d.limit;let text='限速：—',color='#e8f0f7';
+  if(limit){if(limit.stale){text=`限速：—（上次 ${limit.value}）`;color='#ffb347';}else{text='限速：'+limit.value;}}
+  ctx.fillStyle=color;ctx.fillText(text,x+12,y+28);
+}
+
+function start(){enabled=!enabled;toggle.classList.toggle('on',enabled);toggle.textContent='ADAS：'+(enabled?'开':'关');status.textContent=enabled?'启动中…':'已关闭';if(enabled){lastFetch=-99;request(video.currentTime);}}
+toggle.onclick=start;
+toggle.classList.add('on');toggle.textContent='ADAS：开';status.textContent='准备中…';
+video.addEventListener('loadedmetadata',()=>{lastFetch=-99;if(enabled)request(video.currentTime);});
+video.addEventListener('seeked',()=>{if(enabled)request(video.currentTime);});
+fetch('/api/sessions').then(r=>r.json()).then(list=>{
+  sessionSelect.innerHTML=list.map(s=>`<option value="${s.id}">${s.id}</option>`).join('');
+  const saved=localStorage.getItem('adasSession');if(saved&&list.some(s=>s.id===saved))sessionSelect.value=saved;
+  if(sessionSelect.value){video.src='/video/'+sessionSelect.value;}
+});
+sessionSelect.onchange=()=>{localStorage.setItem('adasSession',sessionSelect.value);video.src='/video/'+sessionSelect.value;lastFetch=-99;if(enabled)request(video.currentTime);};
+document.getElementById('jump').onclick=()=>{video.currentTime=180;};
+requestAnimationFrame(draw);
+</script>
+</html>

@@ -1,0 +1,384 @@
+{
+  "scope": "offline shadow LDW with UNKNOWN reasons and per-side uncertainty; image-space; no control",
+  "closePx": 20.0,
+  "crossedPx": -50.0,
+  "clearPx": 30.0,
+  "minFrames": 2,
+  "frames": 3385,
+  "statusCounts": {
+    "unknown": 1661,
+    "partial": 878,
+    "near": 232,
+    "clear": 606,
+    "crossed": 8
+  },
+  "reasonCounts": {
+    "left:no_line": 11,
+    "right:no_line": 11,
+    "left:low_speed": 902,
+    "right:low_speed": 902,
+    "left:ok": 956,
+    "right:line_not_near_boundary": 833,
+    "left:line_not_near_boundary": 809,
+    "right:ok": 1462,
+    "left:too_few_rows": 40,
+    "right:too_few_rows": 33,
+    "left:mixed_lines": 667,
+    "right:mixed_lines": 144
+  },
+  "eventCount": 43,
+  "eventsBySide": {
+    "left": 20,
+    "right": 23
+  },
+  "eventsBySeverity": {
+    "crossed": 1,
+    "near": 42
+  },
+  "events": [
+    {
+      "side": "left",
+      "start": 205.378,
+      "end": 207.445,
+      "frames": 3,
+      "minDistancePx": -7.1,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 223.173,
+      "end": 225.24,
+      "frames": 3,
+      "minDistancePx": -23.4,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 228.306,
+      "end": 229.372,
+      "frames": 2,
+      "minDistancePx": -5.2,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 235.572,
+      "end": 236.637,
+      "frames": 2,
+      "minDistancePx": 14.2,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 238.703,
+      "end": 239.704,
+      "frames": 2,
+      "minDistancePx": 18.0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 263.636,
+      "end": 264.702,
+      "frames": 2,
+      "minDistancePx": -7.7,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 272.034,
+      "end": 273.034,
+      "frames": 2,
+      "minDistancePx": 6.1,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 321.089,
+      "end": 322.089,
+      "frames": 2,
+      "minDistancePx": 0.6,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 334.617,
+      "end": 342.816,
+      "frames": 9,
+      "minDistancePx": -36.9,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 344.884,
+      "end": 348.017,
+      "frames": 4,
+      "minDistancePx": -22.8,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 415.735,
+      "end": 416.736,
+      "frames": 2,
+      "minDistancePx": 1.4,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 467.335,
+      "end": 473.534,
+      "frames": 7,
+      "minDistancePx": -7.7,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 516.193,
+      "end": 517.193,
+      "frames": 2,
+      "minDistancePx": -3.0,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 533.99,
+      "end": 535.056,
+      "frames": 2,
+      "minDistancePx": 15.8,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 545.521,
+      "end": 546.521,
+      "frames": 2,
+      "minDistancePx": 23.1,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 772.414,
+      "end": 773.481,
+      "frames": 2,
+      "minDistancePx": -8.4,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 779.805,
+      "end": 780.805,
+      "frames": 2,
+      "minDistancePx": 17.5,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 791.279,
+      "end": 792.279,
+      "frames": 2,
+      "minDistancePx": 3.6,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 904.46,
+      "end": 907.591,
+      "frames": 4,
+      "minDistancePx": 9.2,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 911.658,
+      "end": 912.658,
+      "frames": 2,
+      "minDistancePx": -2.1,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 969.915,
+      "end": 970.915,
+      "frames": 2,
+      "minDistancePx": -19.7,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 1008.175,
+      "end": 1012.374,
+      "frames": 5,
+      "minDistancePx": -44.9,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 1050.034,
+      "end": 1051.101,
+      "frames": 2,
+      "minDistancePx": 25.7,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 1090.627,
+      "end": 1094.76,
+      "frames": 5,
+      "minDistancePx": -2.9,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 1318.455,
+      "end": 1326.72,
+      "frames": 9,
+      "minDistancePx": -2.5,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 1989.472,
+      "end": 1993.605,
+      "frames": 5,
+      "minDistancePx": 2.0,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 2012.402,
+      "end": 2013.402,
+      "frames": 2,
+      "minDistancePx": -5.5,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 2022.8,
+      "end": 2023.866,
+      "frames": 2,
+      "minDistancePx": 28.4,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 2057.127,
+      "end": 2060.26,
+      "frames": 4,
+      "minDistancePx": 0.0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 2091.721,
+      "end": 2092.788,
+      "frames": 2,
+      "minDistancePx": 20.1,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 2094.854,
+      "end": 2099.053,
+      "frames": 5,
+      "minDistancePx": 11.2,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 2151.978,
+      "end": 2154.044,
+      "frames": 3,
+      "minDistancePx": -13.1,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 2205.168,
+      "end": 2207.234,
+      "frames": 3,
+      "minDistancePx": 17.0,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 2228.164,
+      "end": 2231.363,
+      "frames": 4,
+      "minDistancePx": -7.1,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 2235.496,
+      "end": 2240.628,
+      "frames": 6,
+      "minDistancePx": -5.8,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 2255.093,
+      "end": 2256.159,
+      "frames": 2,
+      "minDistancePx": -14.4,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 2266.757,
+      "end": 2268.89,
+      "frames": 3,
+      "minDistancePx": 14.5,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 2634.294,
+      "end": 2635.361,
+      "frames": 2,
+      "minDistancePx": -10.8,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 2837.787,
+      "end": 2838.787,
+      "frames": 2,
+      "minDistancePx": 13.5,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 2854.321,
+      "end": 2857.388,
+      "frames": 4,
+      "minDistancePx": 18.2,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 2863.653,
+      "end": 2867.852,
+      "frames": 5,
+      "minDistancePx": 9.8,
+      "severity": "near"
+    },
+    {
+      "side": "left",
+      "start": 3066.753,
+      "end": 3068.886,
+      "frames": 3,
+      "minDistancePx": 14.5,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 3174.667,
+      "end": 3179.799,
+      "frames": 6,
+      "minDistancePx": -53.2,
+      "severity": "crossed"
+    }
+  ]
+}

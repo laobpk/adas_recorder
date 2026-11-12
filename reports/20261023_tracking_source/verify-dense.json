@@ -1,0 +1,133 @@
+{
+  "framesVerified": 450,
+  "internalStatesExactlyEqual": true,
+  "counts": {
+    "added": 17,
+    "removed": 0,
+    "differentId": 0,
+    "same": 2947
+  },
+  "changes": [
+    {
+      "time": 304.5251,
+      "objectIndex": 1,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 304.59175555555555,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 304.6584111111111,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 304.72505555555557,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 304.7917111111111,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 304.85836666666665,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 304.9250222222222,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 304.9916777777778,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 305.05833333333334,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 305.1249888888889,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 305.1916444444444,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 305.2583,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:91",
+      "kind": "added"
+    },
+    {
+      "time": 310.39075555555553,
+      "objectIndex": 2,
+      "before": null,
+      "after": "0:123",
+      "kind": "added"
+    },
+    {
+      "time": 313.05695555555553,
+      "objectIndex": 3,
+      "before": null,
+      "after": "0:215",
+      "kind": "added"
+    },
+    {
+      "time": 313.12361111111113,
+      "objectIndex": 1,
+      "before": null,
+      "after": "0:1",
+      "kind": "added"
+    },
+    {
+      "time": 313.1902666666667,
+      "objectIndex": 1,
+      "before": null,
+      "after": "0:1",
+      "kind": "added"
+    },
+    {
+      "time": 314.9233,
+      "objectIndex": 0,
+      "before": null,
+      "after": "0:240",
+      "kind": "added"
+    }
+  ],
+  "scope": "Implementation equivalence, not accuracy or identity verification",
+  "inputSha256": "cf66df3b600534f555d9fc4ef22ba39a43437038168c32ffcde7a0195e694bf3"
+}

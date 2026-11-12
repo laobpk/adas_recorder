@@ -1,0 +1,86 @@
+[
+  {
+    "case": "day",
+    "output": "det_out",
+    "elements": 151200,
+    "maxAbsError": 0.00040435791015625,
+    "meanAbsError": 2.938174020528095e-06,
+    "pcBoxes": 13,
+    "phoneBoxes": 13,
+    "maxBoxDiff": 0.0
+  },
+  {
+    "case": "day",
+    "output": "drive_area_seg",
+    "elements": 819200,
+    "maxAbsError": 9.5367431640625e-06,
+    "meanAbsError": 2.007949717608426e-08,
+    "maskDisagreePixels": 0,
+    "maskPixels": 230400
+  },
+  {
+    "case": "day",
+    "output": "lane_line_seg",
+    "elements": 819200,
+    "maxAbsError": 1.0132789611816406e-05,
+    "meanAbsError": 1.6157246207626486e-08,
+    "maskDisagreePixels": 0,
+    "maskPixels": 230400
+  },
+  {
+    "case": "night",
+    "output": "det_out",
+    "elements": 151200,
+    "maxAbsError": 0.0006866455078125,
+    "meanAbsError": 3.774456672545057e-06,
+    "pcBoxes": 4,
+    "phoneBoxes": 4,
+    "maxBoxDiff": 0.0
+  },
+  {
+    "case": "night",
+    "output": "drive_area_seg",
+    "elements": 819200,
+    "maxAbsError": 1.2040138244628906e-05,
+    "meanAbsError": 1.448119313351981e-08,
+    "maskDisagreePixels": 0,
+    "maskPixels": 230400
+  },
+  {
+    "case": "night",
+    "output": "lane_line_seg",
+    "elements": 819200,
+    "maxAbsError": 1.2516975402832031e-05,
+    "meanAbsError": 1.7127568696650997e-08,
+    "maskDisagreePixels": 0,
+    "maskPixels": 230400
+  },
+  {
+    "case": "occlusion",
+    "output": "det_out",
+    "elements": 151200,
+    "maxAbsError": 0.00072479248046875,
+    "meanAbsError": 3.137281510134926e-06,
+    "pcBoxes": 4,
+    "phoneBoxes": 4,
+    "maxBoxDiff": 0.0
+  },
+  {
+    "case": "occlusion",
+    "output": "drive_area_seg",
+    "elements": 819200,
+    "maxAbsError": 9.655952453613281e-06,
+    "meanAbsError": 1.3874123183654774e-08,
+    "maskDisagreePixels": 0,
+    "maskPixels": 230400
+  },
+  {
+    "case": "occlusion",
+    "output": "lane_line_seg",
+    "elements": 819200,
+    "maxAbsError": 9.59634780883789e-06,
+    "meanAbsError": 1.6913400457951866e-08,
+    "maskDisagreePixels": 0,
+    "maskPixels": 230400
+  }
+]

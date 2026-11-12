@@ -1,0 +1,39 @@
+{
+  "legacy": {
+    "options": 12,
+    "progress": "12 / 12 已确认",
+    "canvas": [
+      1280,
+      720
+    ],
+    "first": "day-01 · 752.060 s · 已确认"
+  },
+  "phone": {
+    "title": "ADAS · 框级标注 · phone-v1",
+    "options": 30,
+    "progress": "0 / 30 已确认",
+    "canvas": [
+      1280,
+      720
+    ],
+    "first": "1103am-01 · 223.313 s · 待标注",
+    "exportHref": "/api/annotations?set=phone-v1",
+    "reviewer": "",
+    "message": "待复核"
+  },
+  "imageResponses": [
+    [
+      200,
+      "http://127.0.0.1:8765/annotation-image/day-01"
+    ],
+    [
+      200,
+      "http://127.0.0.1:8765/annotation-image/1103am-01?set=phone-v1"
+    ],
+    [
+      200,
+      "http://127.0.0.1:8765/annotation-image/1103am-06?set=phone-v1"
+    ]
+  ],
+  "pageErrors": []
+}

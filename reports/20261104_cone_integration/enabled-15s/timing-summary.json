@@ -1,0 +1,40 @@
+{
+  "folder": "reports\\20261104_cone_integration\\enabled-15s",
+  "records": 15,
+  "errors": 0,
+  "inputAllocationMs": {
+    "median": 0.298333,
+    "max": 1.216302
+  },
+  "colorConversionMs": {
+    "median": 30.801875,
+    "max": 57.959323
+  },
+  "previewPreparationMs": {
+    "median": 0.06125,
+    "max": 0.122605
+  },
+  "prepareThreadCpuMs": {
+    "median": 30.941719,
+    "max": 54.565154
+  },
+  "preprocessMs": {
+    "median": 31.24948,
+    "max": 58.599479
+  },
+  "inferenceAndDecodeMs": {
+    "median": 285.384948,
+    "max": 328.430208
+  },
+  "pipelineMs": {
+    "median": 317.153125,
+    "max": 374.134635
+  },
+  "completionHz": 0.9660337853072708,
+  "video": {
+    "frames": 221,
+    "spanSeconds": 14.730788888888888,
+    "maxGapSeconds": 0.1333111111111111,
+    "gapsOver200ms": 0
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "runId": "182ae50c-fc26-4860-b0b2-817c2837bace",
+    "scope": "selected_visible_motor_vehicles",
+    "iouThreshold": 0.5,
+    "selectedTargets": 1,
+    "matched": 1,
+    "unmatched": 0,
+    "selectedTargetMatchRate": 1.0,
+    "precision": null,
+    "falsePositives": null,
+    "limitation": "Selected development samples only; not full-scene recall, miss duration or safety accuracy",
+    "rows": [
+      {
+        "time": 2108.6635666666666,
+        "selectedTargets": 1,
+        "matched": 1,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.8198068064970224
+        ]
+      }
+    ],
+    "inputSha256": "8085599aeb30d189ba7613904f23ff588edd6e8bec407233c3911e421c88121a"
+  }
+]

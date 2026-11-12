@@ -1,0 +1,13 @@
+{
+  "videoFrames": 1790,
+  "durationSeconds": 119.77933333333333,
+  "frameGapP95": 0.06665555555555613,
+  "frameGapMax": 0.39992222222221585,
+  "analysisFrames": 116,
+  "errors": [],
+  "pipelineP50Ms": 575.3988019999999,
+  "pipelineP95Ms": 674.3146350000001,
+  "completionGapMaxSeconds": 1.63331328,
+  "completionGapP95Seconds": 1.1159396248,
+  "metadata": "STOPPED"
+}

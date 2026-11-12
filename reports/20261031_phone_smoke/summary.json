@@ -1,0 +1,41 @@
+[
+  {
+    "case": "phone-smoke-false-1793365086206",
+    "frames": 1185,
+    "durationSeconds": 78.98636666666667,
+    "maxFrameGapSeconds": 0.1333111111111111,
+    "p95FrameGapSeconds": 0.06665555555555613,
+    "analysisFrames": 0,
+    "errors": []
+  },
+  {
+    "case": "phone-smoke-false-1793379118599",
+    "frames": 842,
+    "durationSeconds": 56.123644444444444,
+    "maxFrameGapSeconds": 0.1333111111111111,
+    "p95FrameGapSeconds": 0.06665555555555613,
+    "analysisFrames": 0,
+    "errors": []
+  },
+  {
+    "case": "phone-smoke-true-1793365166745",
+    "frames": 220,
+    "durationSeconds": 14.664133333333334,
+    "maxFrameGapSeconds": 0.1333111111111111,
+    "p95FrameGapSeconds": 0.06665555555555613,
+    "analysisFrames": 0,
+    "errors": []
+  },
+  {
+    "case": "phone-smoke-true-1793379176044",
+    "frames": 221,
+    "durationSeconds": 14.730788888888888,
+    "maxFrameGapSeconds": 0.1333111111111111,
+    "p95FrameGapSeconds": 0.06665555555555613,
+    "analysisFrames": 15,
+    "errors": [],
+    "pipelineP50Ms": 333.892136,
+    "pipelineP95Ms": 385.59005209999987,
+    "analysisCompletionSpanSeconds": 14.40911864
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "id": "fixture_maintenance_1942",
+  "startedElapsedNs": 46088731749333,
+  "startedWallMs": 1793751017326,
+  "status": "STOPPED",
+  "testFixture": true,
+  "sourceSession": "20261104_073801",
+  "note": "Derived cone replay fixture from 20261104_073801 1936.000-1952.000s; real decoded frames and real model boxes, synthesized replay timestamps",
+  "events": [
+    {
+      "elapsedNs": 46088731749333,
+      "wallMs": 1793751017326,
+      "type": "session_created",
+      "message": "fixture"
+    },
+    {
+      "elapsedNs": 46088831749333,
+      "wallMs": 1793751017426,
+      "type": "session_stopped",
+      "message": "fixture"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "road1280",
+    "width": 1280,
+    "height": 720,
+    "maxChannelDifference": 1,
+    "differentChannels": 15517,
+    "channels": 519168,
+    "paddingExact": true
+  },
+  {
+    "name": "road640",
+    "width": 640,
+    "height": 360,
+    "maxChannelDifference": 1,
+    "differentChannels": 18937,
+    "channels": 519168,
+    "paddingExact": true
+  },
+  {
+    "name": "tall",
+    "width": 720,
+    "height": 1280,
+    "maxChannelDifference": 1,
+    "differentChannels": 16599,
+    "channels": 519168,
+    "paddingExact": true
+  },
+  {
+    "name": "odd",
+    "width": 641,
+    "height": 359,
+    "maxChannelDifference": 1,
+    "differentChannels": 37391,
+    "channels": 519168,
+    "paddingExact": true
+  },
+  {
+    "name": "small",
+    "width": 7,
+    "height": 3,
+    "maxChannelDifference": 1,
+    "differentChannels": 26684,
+    "channels": 519168,
+    "paddingExact": true
+  }
+]

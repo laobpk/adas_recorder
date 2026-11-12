@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每会话左线标定</title>
+<style>
+body{max-width:1200px;margin:24px auto;padding:0 18px;background:#101820;color:#edf3f8;font:16px/1.6 system-ui}
+a{color:#83ceff}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0}
+select,input,button{padding:8px 10px;font-size:15px;border-radius:6px;border:1px solid #456;background:#1d2a35;color:#edf3f8}
+button{cursor:pointer}
+#stage{position:relative;display:inline-block;max-width:100%}
+#frame{display:block;max-width:100%;height:auto}
+.mark{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#ffd23f;border:2px solid #000;pointer-events:none}
+#note{color:#9fb4c4;font-size:14px}
+pre{background:#0b1219;padding:12px;border-radius:8px;overflow:auto}
+</style>
+<h1>每会话左线标定（人工两点）</h1>
+<p>选择会话与贴线帧时间，加载画面，在<b>左侧黄线</b>上依次点两个点（上下分开），保存后写入 <code>calibration/sessions/&lt;会话&gt;.json</code>。</p>
+<div class="row">
+  <label>会话 <select id="session"></select></label>
+  <label>源时间(秒) <input id="time" type="number" step="0.001" value="209.577" style="width:130px"></label>
+  <label>标定侧 <select id="side"><option value="left">左侧（黄线）</option><option value="right">右侧（白线）</option></select></label>
+  <button id="load">加载画面</button>
+  <button id="save" disabled>保存标定</button>
+</div>
+<p id="note">尚未加载画面。</p>
+<div id="stage"><img id="frame" alt=""><div id="marks"></div></div>
+<pre id="out"></pre>
+<script>
+const sessionSelect=document.getElementById('session'),timeInput=document.getElementById('time'),sideSelect=document.getElementById('side');
+const frame=document.getElementById('frame'),marks=document.getElementById('marks'),note=document.getElementById('note'),out=document.getElementById('out');
+const saveButton=document.getElementById('save');
+let points=[];
+async function token(){const r=await fetch('/api/request-token',{cache:'no-store'});return (await r.json()).token;}
+async function loadSessions(){
+  const r=await fetch('/api/calibration/sessions',{cache:'no-store'});
+  const list=await r.json();
+  sessionSelect.innerHTML=list.map(s=>`<option value="${s.id}">${s.id}${s.calibration?'（已标定）':''}</option>`).join('');
+  if(list.length) sessionSelect.value=list[0].id;
+}
+function clearMarks(){points=[];marks.innerHTML='';saveButton.disabled=true;out.textContent='';}
+document.getElementById('load').onclick=async()=>{
+  clearMarks();
+  const src=`/api/calibration/frame?session=${encodeURIComponent(sessionSelect.value)}&time=${encodeURIComponent(timeInput.value)}`;
+  frame.src=src;
+  frame.onload=()=>{note.textContent=`已加载 ${sessionSelect.value} @ ${timeInput.value}s；在${sideSelect.value==='left'?'左侧黄线':'右侧白线'}上点两个点。`;};
+  frame.onerror=()=>{note.textContent='加载失败：检查会话与时间。';};
+};
+frame.addEventListener('click',event=>{
+  if(points.length>=2) return;
+  const rect=frame.getBoundingClientRect();
+  const x=(event.clientX-rect.left)/rect.width, y=(event.clientY-rect.top)/rect.height;
+  points.push([Number(x.toFixed(5)),Number(y.toFixed(5))]);
+  const dot=document.createElement('div');dot.className='mark';
+  dot.style.left=(x*100)+'%';dot.style.top=(y*100)+'%';marks.appendChild(dot);
+  note.textContent=`已点 ${points.length}/2：${points.map(p=>`(${p[0].toFixed(3)}, ${p[1].toFixed(3)})`).join(' ')}`;
+  saveButton.disabled=points.length<2;
+});
+saveButton.onclick=async()=>{
+  const body={time:Number(timeInput.value),side:sideSelect.value,points};
+  const t=await token();
+  const r=await fetch(`/api/calibration/${encodeURIComponent(sessionSelect.value)}`,{
+    method:'POST',headers:{'Content-Type':'application/json','X-Replay-Token':t},body:JSON.stringify(body)});
+  const data=await r.json();
+  out.textContent=JSON.stringify(data,null,2);
+  note.textContent=r.ok?'已保存。':'保存失败。';
+  if(r.ok) loadSessions();
+};
+loadSessions();
+</script>
+</html>

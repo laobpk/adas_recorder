@@ -1,0 +1,1064 @@
+{
+  "session": "20261103_211511",
+  "threshold": 0.54,
+  "step": 15.0,
+  "samples": [
+    {
+      "target": 7.5,
+      "time": 7.468,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 22.5,
+      "time": 22.532,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 37.5,
+      "time": 37.473,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 52.5,
+      "time": 52.471,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 67.5,
+      "time": 67.468,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 82.5,
+      "time": 82.532,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 97.5,
+      "time": 97.529,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 112.5,
+      "time": 112.527,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 127.5,
+      "time": 127.524,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 142.5,
+      "time": 142.522,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 157.5,
+      "time": 157.519,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 172.5,
+      "time": 172.507,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 187.5,
+      "time": 187.504,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 202.5,
+      "time": 202.501,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 217.5,
+      "time": 217.499,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 232.5,
+      "time": 232.496,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 247.5,
+      "time": 247.494,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 262.5,
+      "time": 262.491,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 277.5,
+      "time": 277.488,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 292.5,
+      "time": 292.486,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 307.5,
+      "time": 307.483,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 322.5,
+      "time": 322.481,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 337.5,
+      "time": 337.478,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 352.5,
+      "time": 352.475,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 367.5,
+      "time": 367.473,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 382.5,
+      "time": 382.47,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 397.5,
+      "time": 397.468,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 412.5,
+      "time": 412.532,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 427.5,
+      "time": 427.529,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 442.5,
+      "time": 442.527,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 457.5,
+      "time": 457.524,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 472.5,
+      "time": 472.521,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 487.5,
+      "time": 487.519,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 502.5,
+      "time": 502.516,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 517.5,
+      "time": 517.514,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 532.5,
+      "time": 532.511,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 547.5,
+      "time": 547.508,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 562.5,
+      "time": 562.506,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 577.5,
+      "time": 577.503,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 592.5,
+      "time": 592.501,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 607.5,
+      "time": 607.498,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 622.5,
+      "time": 622.496,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 637.5,
+      "time": 637.493,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 652.5,
+      "time": 652.49,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 667.5,
+      "time": 667.488,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 682.5,
+      "time": 682.495,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 697.5,
+      "time": 697.493,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 712.5,
+      "time": 712.49,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 727.5,
+      "time": 727.477,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 742.5,
+      "time": 742.475,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 757.5,
+      "time": 757.472,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 772.5,
+      "time": 772.47,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 787.5,
+      "time": 787.467,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 802.5,
+      "time": 802.531,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 817.5,
+      "time": 817.529,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 832.5,
+      "time": 832.526,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 847.5,
+      "time": 847.523,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 862.5,
+      "time": 862.521,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 877.5,
+      "time": 877.518,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 892.5,
+      "time": 892.516,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 907.5,
+      "time": 907.513,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 922.5,
+      "time": 922.51,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 937.5,
+      "time": 937.508,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 952.5,
+      "time": 952.505,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 967.5,
+      "time": 967.503,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 982.5,
+      "time": 982.5,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 997.5,
+      "time": 997.497,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1012.5,
+      "time": 1012.495,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1027.5,
+      "time": 1027.492,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1042.5,
+      "time": 1042.49,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1057.5,
+      "time": 1057.487,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1072.5,
+      "time": 1072.485,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1087.5,
+      "time": 1087.482,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1102.5,
+      "time": 1102.479,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1117.5,
+      "time": 1117.477,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1132.5,
+      "time": 1132.474,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1147.5,
+      "time": 1147.472,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1162.5,
+      "time": 1162.469,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1177.5,
+      "time": 1177.533,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1192.5,
+      "time": 1192.531,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1207.5,
+      "time": 1207.528,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1222.5,
+      "time": 1222.525,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1237.5,
+      "time": 1237.523,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1252.5,
+      "time": 1252.52,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1267.5,
+      "time": 1267.518,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1282.5,
+      "time": 1282.515,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1297.5,
+      "time": 1297.512,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1312.5,
+      "time": 1312.51,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1327.5,
+      "time": 1327.507,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1342.5,
+      "time": 1342.505,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1357.5,
+      "time": 1357.502,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1372.5,
+      "time": 1372.499,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1387.5,
+      "time": 1387.497,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1402.5,
+      "time": 1402.494,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1417.5,
+      "time": 1417.492,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1432.5,
+      "time": 1432.489,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1447.5,
+      "time": 1447.487,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1462.5,
+      "time": 1462.484,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1477.5,
+      "time": 1477.481,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1492.5,
+      "time": 1492.479,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1507.5,
+      "time": 1507.476,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1522.5,
+      "time": 1522.474,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1537.5,
+      "time": 1537.471,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1552.5,
+      "time": 1552.468,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1567.5,
+      "time": 1567.532,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1582.5,
+      "time": 1582.53,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1597.5,
+      "time": 1597.527,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1612.5,
+      "time": 1612.525,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1627.5,
+      "time": 1627.522,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1642.5,
+      "time": 1642.52,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1657.5,
+      "time": 1657.517,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1672.5,
+      "time": 1672.514,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1687.5,
+      "time": 1687.512,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1702.5,
+      "time": 1702.509,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1717.5,
+      "time": 1717.507,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1732.5,
+      "time": 1732.504,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1747.5,
+      "time": 1747.501,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1762.5,
+      "time": 1762.499,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1777.5,
+      "time": 1777.496,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1792.5,
+      "time": 1792.494,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1807.5,
+      "time": 1807.491,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1822.5,
+      "time": 1822.488,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1837.5,
+      "time": 1837.486,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1852.5,
+      "time": 1852.483,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1867.5,
+      "time": 1867.481,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1882.5,
+      "time": 1882.478,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1897.5,
+      "time": 1897.476,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1912.5,
+      "time": 1912.473,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1927.5,
+      "time": 1927.47,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1942.5,
+      "time": 1942.468,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1957.5,
+      "time": 1957.532,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1972.5,
+      "time": 1972.529,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 1987.5,
+      "time": 1987.527,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2002.5,
+      "time": 2002.524,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2017.5,
+      "time": 2017.521,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2032.5,
+      "time": 2032.519,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2047.5,
+      "time": 2047.516,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2062.5,
+      "time": 2062.514,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2077.5,
+      "time": 2077.511,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2092.5,
+      "time": 2092.509,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2107.5,
+      "time": 2107.516,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2122.5,
+      "time": 2122.503,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2137.5,
+      "time": 2137.511,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2152.5,
+      "time": 2152.508,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2167.5,
+      "time": 2167.496,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2182.5,
+      "time": 2182.493,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2197.5,
+      "time": 2197.49,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2212.5,
+      "time": 2212.488,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2227.5,
+      "time": 2227.485,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2242.5,
+      "time": 2242.493,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2257.5,
+      "time": 2257.49,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2272.5,
+      "time": 2272.488,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2287.5,
+      "time": 2287.475,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2302.5,
+      "time": 2302.472,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2317.5,
+      "time": 2317.47,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2332.5,
+      "time": 2332.467,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2347.5,
+      "time": 2347.531,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2362.5,
+      "time": 2362.529,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2377.5,
+      "time": 2377.526,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2392.5,
+      "time": 2392.523,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2407.5,
+      "time": 2407.521,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2422.5,
+      "time": 2422.518,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2437.5,
+      "time": 2437.516,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2452.5,
+      "time": 2452.513,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2467.5,
+      "time": 2467.511,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2482.5,
+      "time": 2482.508,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2497.5,
+      "time": 2497.505,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2512.5,
+      "time": 2512.503,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2527.5,
+      "time": 2527.5,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2542.5,
+      "time": 2542.498,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2557.5,
+      "time": 2557.495,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2572.5,
+      "time": 2572.492,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2587.5,
+      "time": 2587.49,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2602.5,
+      "time": 2602.487,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2617.5,
+      "time": 2617.475,
+      "count": 0,
+      "scores": []
+    },
+    {
+      "target": 2632.5,
+      "time": 2632.472,
+      "count": 0,
+      "scores": []
+    }
+  ],
+  "clusters": []
+}

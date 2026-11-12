@@ -1,0 +1,1034 @@
+{
+  "band": [
+    0.45,
+    0.78
+  ],
+  "seedRows": [
+    0.55,
+    0.6,
+    0.65,
+    0.7
+  ],
+  "widthRow": 0.65,
+  "minSupport": 8,
+  "maxResidual": 0.02,
+  "widthRange": [
+    0.12,
+    0.8
+  ],
+  "summary": {
+    "frames": 30,
+    "valid": 24,
+    "nearTruth": 67,
+    "classified": 56,
+    "inside": 18,
+    "noCorridor": 11
+  },
+  "frames": [
+    {
+      "sample": "1103am-01",
+      "valid": false,
+      "corridor": null,
+      "lines": null,
+      "vehicles": []
+    },
+    {
+      "sample": "1103am-02",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2991,
+        "rightAtWidthRow": 0.4851,
+        "widthAtWidthRow": 0.186,
+        "seedRow": 0.55,
+        "rowCoverage": 0.731
+      },
+      "lines": {
+        "left": {
+          "slope": -0.16766587972166977,
+          "intercept": 0.40810307426275666,
+          "support": 15,
+          "residual": 0.0129,
+          "yMin": 0.5,
+          "yMax": 0.58
+        },
+        "right": {
+          "slope": -0.22690961655508354,
+          "intercept": 0.6326009015520397,
+          "support": 10,
+          "residual": 0.0112,
+          "yMin": 0.455,
+          "yMax": 0.545
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "inside",
+          "bottom": 0.494
+        },
+        {
+          "relation": "inside",
+          "bottom": 0.486
+        },
+        {
+          "relation": "right",
+          "bottom": 0.687
+        },
+        {
+          "relation": "left",
+          "bottom": 0.452
+        }
+      ]
+    },
+    {
+      "sample": "1103am-03",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2351,
+        "rightAtWidthRow": 0.5286,
+        "widthAtWidthRow": 0.2935,
+        "seedRow": 0.55,
+        "rowCoverage": 0.731
+      },
+      "lines": {
+        "left": {
+          "slope": -0.9238007703081235,
+          "intercept": 0.8355512517507006,
+          "support": 35,
+          "residual": 0.003,
+          "yMin": 0.52,
+          "yMax": 0.69
+        },
+        "right": {
+          "slope": 0.22828474440894578,
+          "intercept": 0.38022563897763567,
+          "support": 11,
+          "residual": 0.0093,
+          "yMin": 0.465,
+          "yMax": 0.54
+        }
+      },
+      "vehicles": []
+    },
+    {
+      "sample": "1103am-04",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2925,
+        "rightAtWidthRow": 0.5417,
+        "widthAtWidthRow": 0.2492,
+        "seedRow": 0.55,
+        "rowCoverage": 0.687
+      },
+      "lines": {
+        "left": {
+          "slope": -0.651562879831456,
+          "intercept": 0.7160629034654136,
+          "support": 42,
+          "residual": 0.0008,
+          "yMin": 0.47,
+          "yMax": 0.675
+        },
+        "right": {
+          "slope": -0.12643815915628223,
+          "intercept": 0.6239288710450632,
+          "support": 10,
+          "residual": 0.0148,
+          "yMin": 0.475,
+          "yMax": 0.55
+        }
+      },
+      "vehicles": []
+    },
+    {
+      "sample": "1103am-05",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2987,
+        "rightAtWidthRow": 0.6838,
+        "widthAtWidthRow": 0.3851,
+        "seedRow": 0.55,
+        "rowCoverage": 0.522
+      },
+      "lines": {
+        "left": {
+          "slope": -0.6668803418803434,
+          "intercept": 0.7321458333333345,
+          "support": 26,
+          "residual": 0.0015,
+          "yMin": 0.53,
+          "yMax": 0.655
+        },
+        "right": {
+          "slope": 1.18277148739063,
+          "intercept": -0.08503542363612768,
+          "support": 20,
+          "residual": 0.0036,
+          "yMin": 0.535,
+          "yMax": 0.64
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "left",
+          "bottom": 0.629
+        },
+        {
+          "relation": "inside",
+          "bottom": 0.598
+        },
+        {
+          "relation": "left",
+          "bottom": 0.509
+        },
+        {
+          "relation": "left",
+          "bottom": 0.485
+        },
+        {
+          "relation": "right",
+          "bottom": 0.523
+        }
+      ]
+    },
+    {
+      "sample": "1103am-06",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.293,
+        "rightAtWidthRow": 0.6608,
+        "widthAtWidthRow": 0.3678,
+        "seedRow": 0.55,
+        "rowCoverage": 0.567
+      },
+      "lines": {
+        "left": {
+          "slope": -0.6485001671123002,
+          "intercept": 0.7145279773841359,
+          "support": 33,
+          "residual": 0.0015,
+          "yMin": 0.51,
+          "yMax": 0.67
+        },
+        "right": {
+          "slope": 1.0808722527472567,
+          "intercept": -0.04176253434066188,
+          "support": 13,
+          "residual": 0.0029,
+          "yMin": 0.535,
+          "yMax": 0.595
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "right",
+          "bottom": 0.52
+        },
+        {
+          "relation": "left",
+          "bottom": 0.505
+        },
+        {
+          "relation": "inside",
+          "bottom": 0.528
+        },
+        {
+          "relation": "left",
+          "bottom": 0.479
+        }
+      ]
+    },
+    {
+      "sample": "1103am-07",
+      "valid": false,
+      "corridor": null,
+      "lines": null,
+      "vehicles": []
+    },
+    {
+      "sample": "1103am-08",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2904,
+        "rightAtWidthRow": 0.4919,
+        "widthAtWidthRow": 0.2015,
+        "seedRow": 0.55,
+        "rowCoverage": 0.701
+      },
+      "lines": {
+        "left": {
+          "slope": -0.011921604527296627,
+          "intercept": 0.2981525674101197,
+          "support": 11,
+          "residual": 0.013,
+          "yMin": 0.46,
+          "yMax": 0.56
+        },
+        "right": {
+          "slope": -0.11988584990958309,
+          "intercept": 0.5698721462477389,
+          "support": 11,
+          "residual": 0.0109,
+          "yMin": 0.47,
+          "yMax": 0.565
+        }
+      },
+      "vehicles": []
+    },
+    {
+      "sample": "1103am-09",
+      "valid": false,
+      "corridor": null,
+      "lines": null,
+      "vehicles": []
+    },
+    {
+      "sample": "1103am-10",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2161,
+        "rightAtWidthRow": 0.5019,
+        "widthAtWidthRow": 0.2857,
+        "seedRow": 0.55,
+        "rowCoverage": 0.642
+      },
+      "lines": {
+        "left": {
+          "slope": -1.0045362903225785,
+          "intercept": 0.8690851814516113,
+          "support": 31,
+          "residual": 0.0029,
+          "yMin": 0.53,
+          "yMax": 0.68
+        },
+        "right": {
+          "slope": 0.09715610636901176,
+          "intercept": 0.4387275320091903,
+          "support": 11,
+          "residual": 0.0108,
+          "yMin": 0.47,
+          "yMax": 0.55
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "inside",
+          "bottom": 0.498
+        },
+        {
+          "relation": "inside",
+          "bottom": 0.471
+        }
+      ]
+    },
+    {
+      "sample": "1104am-01",
+      "valid": false,
+      "corridor": null,
+      "lines": null,
+      "vehicles": []
+    },
+    {
+      "sample": "1104am-02",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2928,
+        "rightAtWidthRow": 0.5909,
+        "widthAtWidthRow": 0.2982,
+        "seedRow": 0.55,
+        "rowCoverage": 0.642
+      },
+      "lines": {
+        "left": {
+          "slope": -1.0415612348178147,
+          "intercept": 0.9697658358636987,
+          "support": 39,
+          "residual": 0.0024,
+          "yMin": 0.53,
+          "yMax": 0.72
+        },
+        "right": {
+          "slope": 0.06339381480157309,
+          "intercept": 0.549709566052914,
+          "support": 14,
+          "residual": 0.0137,
+          "yMin": 0.535,
+          "yMax": 0.65
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "left",
+          "bottom": 0.705
+        },
+        {
+          "relation": "inside",
+          "bottom": 0.614
+        },
+        {
+          "relation": "left",
+          "bottom": 0.524
+        }
+      ]
+    },
+    {
+      "sample": "1104am-03",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2713,
+        "rightAtWidthRow": 0.5847,
+        "widthAtWidthRow": 0.3134,
+        "seedRow": 0.55,
+        "rowCoverage": 0.657
+      },
+      "lines": {
+        "left": {
+          "slope": -1.183030829412408,
+          "intercept": 1.0402812636776448,
+          "support": 38,
+          "residual": 0.0015,
+          "yMin": 0.53,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 0.7823768333198279,
+          "intercept": 0.07614569828214944,
+          "support": 42,
+          "residual": 0.0013,
+          "yMin": 0.515,
+          "yMax": 0.72
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "right",
+          "bottom": 0.526
+        },
+        {
+          "relation": "left",
+          "bottom": 0.539
+        },
+        {
+          "relation": "inside",
+          "bottom": 0.528
+        },
+        {
+          "relation": "left",
+          "bottom": 0.493
+        }
+      ]
+    },
+    {
+      "sample": "1104am-04",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2746,
+        "rightAtWidthRow": 0.6049,
+        "widthAtWidthRow": 0.3303,
+        "seedRow": 0.55,
+        "rowCoverage": 0.612
+      },
+      "lines": {
+        "left": {
+          "slope": -1.0234475546975546,
+          "intercept": 0.9398304777992278,
+          "support": 36,
+          "residual": 0.0063,
+          "yMin": 0.535,
+          "yMax": 0.71
+        },
+        "right": {
+          "slope": 0.8974656704361867,
+          "intercept": 0.021558208804524047,
+          "support": 22,
+          "residual": 0.0018,
+          "yMin": 0.525,
+          "yMax": 0.65
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "inside",
+          "bottom": 0.588
+        },
+        {
+          "relation": "right",
+          "bottom": 0.724
+        }
+      ]
+    },
+    {
+      "sample": "1104am-05",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2067,
+        "rightAtWidthRow": 0.6191,
+        "widthAtWidthRow": 0.4124,
+        "seedRow": 0.6,
+        "rowCoverage": 0.657
+      },
+      "lines": {
+        "left": {
+          "slope": -1.285411521656537,
+          "intercept": 1.042241967847646,
+          "support": 15,
+          "residual": 0.0035,
+          "yMin": 0.58,
+          "yMax": 0.67
+        },
+        "right": {
+          "slope": 0.9281493325917681,
+          "intercept": 0.015820182146830633,
+          "support": 30,
+          "residual": 0.0014,
+          "yMin": 0.575,
+          "yMax": 0.72
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "inside",
+          "bottom": 0.695
+        },
+        {
+          "relation": "right",
+          "bottom": 0.513
+        },
+        {
+          "relation": "right",
+          "bottom": 0.548
+        },
+        {
+          "relation": "right",
+          "bottom": 0.561
+        },
+        {
+          "relation": "right",
+          "bottom": 0.75
+        },
+        {
+          "relation": "inside",
+          "bottom": 0.552
+        }
+      ]
+    },
+    {
+      "sample": "1104am-06",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.3049,
+        "rightAtWidthRow": 0.6128,
+        "widthAtWidthRow": 0.308,
+        "seedRow": 0.6,
+        "rowCoverage": 0.597
+      },
+      "lines": {
+        "left": {
+          "slope": -1.1221950872975952,
+          "intercept": 1.0343069734427124,
+          "support": 28,
+          "residual": 0.0043,
+          "yMin": 0.565,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 0.8568548387096764,
+          "intercept": 0.055892452116935984,
+          "support": 32,
+          "residual": 0.0008,
+          "yMin": 0.575,
+          "yMax": 0.73
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "inside",
+          "bottom": 0.584
+        },
+        {
+          "relation": "left",
+          "bottom": 0.507
+        }
+      ]
+    },
+    {
+      "sample": "1104am-07",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.3198,
+        "rightAtWidthRow": 0.6216,
+        "widthAtWidthRow": 0.3018,
+        "seedRow": 0.55,
+        "rowCoverage": 0.642
+      },
+      "lines": {
+        "left": {
+          "slope": -0.7759157183499291,
+          "intercept": 0.8241531827880516,
+          "support": 37,
+          "residual": 0.0017,
+          "yMin": 0.52,
+          "yMax": 0.7
+        },
+        "right": {
+          "slope": 1.0666481003752346,
+          "intercept": -0.07170570473733563,
+          "support": 40,
+          "residual": 0.0016,
+          "yMin": 0.535,
+          "yMax": 0.73
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "inside",
+          "bottom": 0.575
+        },
+        {
+          "relation": "left",
+          "bottom": 0.572
+        },
+        {
+          "relation": "left",
+          "bottom": 0.74
+        }
+      ]
+    },
+    {
+      "sample": "1104am-08",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.4866,
+        "rightAtWidthRow": 0.6233,
+        "widthAtWidthRow": 0.1368,
+        "seedRow": 0.55,
+        "rowCoverage": 0.746
+      },
+      "lines": {
+        "left": {
+          "slope": 0.61753957033755,
+          "intercept": 0.08516244425173468,
+          "support": 14,
+          "residual": 0.0082,
+          "yMin": 0.53,
+          "yMax": 0.705
+        },
+        "right": {
+          "slope": -0.011689032121725026,
+          "intercept": 0.6309313583051567,
+          "support": 10,
+          "residual": 0.0062,
+          "yMin": 0.53,
+          "yMax": 0.67
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "left",
+          "bottom": 0.519
+        },
+        {
+          "relation": "right",
+          "bottom": 0.552
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-01",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.3438,
+        "rightAtWidthRow": 0.7738,
+        "widthAtWidthRow": 0.4299,
+        "seedRow": 0.65,
+        "rowCoverage": 0.418
+      },
+      "lines": {
+        "left": {
+          "slope": 0.1307291666666658,
+          "intercept": 0.2588750000000006,
+          "support": 9,
+          "residual": 0.0112,
+          "yMin": 0.59,
+          "yMax": 0.655
+        },
+        "right": {
+          "slope": 0.6696428571428589,
+          "intercept": 0.33850446428571307,
+          "support": 8,
+          "residual": 0.0041,
+          "yMin": 0.625,
+          "yMax": 0.66
+        }
+      },
+      "vehicles": []
+    },
+    {
+      "sample": "1103pm-02",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.4099,
+        "rightAtWidthRow": 0.6449,
+        "widthAtWidthRow": 0.235,
+        "seedRow": 0.6,
+        "rowCoverage": 0.716
+      },
+      "lines": {
+        "left": {
+          "slope": -0.2150974025974025,
+          "intercept": 0.5497618649732622,
+          "support": 34,
+          "residual": 0.0012,
+          "yMin": 0.53,
+          "yMax": 0.695
+        },
+        "right": {
+          "slope": -0.18297515482158647,
+          "intercept": 0.7638777278089058,
+          "support": 8,
+          "residual": 0.0102,
+          "yMin": 0.505,
+          "yMax": 0.6
+        }
+      },
+      "vehicles": []
+    },
+    {
+      "sample": "1103pm-03",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.2231,
+        "rightAtWidthRow": 0.7405,
+        "widthAtWidthRow": 0.5175,
+        "seedRow": 0.55,
+        "rowCoverage": 0.582
+      },
+      "lines": {
+        "left": {
+          "slope": -1.2320878290180257,
+          "intercept": 1.023915859267857,
+          "support": 22,
+          "residual": 0.0084,
+          "yMin": 0.535,
+          "yMax": 0.73
+        },
+        "right": {
+          "slope": 0.11036261688813882,
+          "intercept": 0.6687891091893414,
+          "support": 8,
+          "residual": 0.012,
+          "yMin": 0.505,
+          "yMax": 0.705
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "left",
+          "bottom": 0.557
+        },
+        {
+          "relation": "left",
+          "bottom": 0.545
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-04",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.4309,
+        "rightAtWidthRow": 0.6699,
+        "widthAtWidthRow": 0.2391,
+        "seedRow": 0.6,
+        "rowCoverage": 0.507
+      },
+      "lines": {
+        "left": {
+          "slope": 0.3162878787878796,
+          "intercept": 0.22529356060606007,
+          "support": 10,
+          "residual": 0.0095,
+          "yMin": 0.56,
+          "yMax": 0.605
+        },
+        "right": {
+          "slope": 1.246296882190517,
+          "intercept": -0.14015473999079373,
+          "support": 13,
+          "residual": 0.0062,
+          "yMin": 0.58,
+          "yMax": 0.665
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "inside",
+          "bottom": 0.535
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-05",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.3031,
+        "rightAtWidthRow": 0.604,
+        "widthAtWidthRow": 0.3009,
+        "seedRow": 0.55,
+        "rowCoverage": 0.642
+      },
+      "lines": {
+        "left": {
+          "slope": -1.0898279352226734,
+          "intercept": 1.011491017206479,
+          "support": 39,
+          "residual": 0.0023,
+          "yMin": 0.53,
+          "yMax": 0.72
+        },
+        "right": {
+          "slope": 0.6914282363977495,
+          "intercept": 0.15452765888836711,
+          "support": 40,
+          "residual": 0.0011,
+          "yMin": 0.51,
+          "yMax": 0.705
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "inside",
+          "bottom": 0.528
+        },
+        {
+          "relation": "right",
+          "bottom": 0.549
+        },
+        {
+          "relation": "right",
+          "bottom": 0.58
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-06",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.3248,
+        "rightAtWidthRow": 0.6447,
+        "widthAtWidthRow": 0.3199,
+        "seedRow": 0.55,
+        "rowCoverage": 0.597
+      },
+      "lines": {
+        "left": {
+          "slope": -0.9372184684684698,
+          "intercept": 0.9339421452702709,
+          "support": 36,
+          "residual": 0.0025,
+          "yMin": 0.525,
+          "yMax": 0.7
+        },
+        "right": {
+          "slope": 0.896134974259974,
+          "intercept": 0.06220673798798859,
+          "support": 36,
+          "residual": 0.0012,
+          "yMin": 0.525,
+          "yMax": 0.7
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "right",
+          "bottom": 0.527
+        },
+        {
+          "relation": "inside",
+          "bottom": 0.527
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-07",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.3373,
+        "rightAtWidthRow": 0.6596,
+        "widthAtWidthRow": 0.3223,
+        "seedRow": 0.55,
+        "rowCoverage": 0.627
+      },
+      "lines": {
+        "left": {
+          "slope": -0.8579673423423431,
+          "intercept": 0.8950098536036043,
+          "support": 37,
+          "residual": 0.0036,
+          "yMin": 0.53,
+          "yMax": 0.71
+        },
+        "right": {
+          "slope": 1.0189674745595796,
+          "intercept": -0.0027115931721194055,
+          "support": 38,
+          "residual": 0.0013,
+          "yMin": 0.525,
+          "yMax": 0.71
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "inside",
+          "bottom": 0.538
+        },
+        {
+          "relation": "right",
+          "bottom": 0.539
+        },
+        {
+          "relation": "right",
+          "bottom": 0.612
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-08",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.3011,
+        "rightAtWidthRow": 0.6215,
+        "widthAtWidthRow": 0.3204,
+        "seedRow": 0.55,
+        "rowCoverage": 0.687
+      },
+      "lines": {
+        "left": {
+          "slope": -0.9830636557610243,
+          "intercept": 0.9401026849217639,
+          "support": 38,
+          "residual": 0.0068,
+          "yMin": 0.53,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 0.776952281837804,
+          "intercept": 0.11651600562750546,
+          "support": 46,
+          "residual": 0.0081,
+          "yMin": 0.49,
+          "yMax": 0.715
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "right",
+          "bottom": 0.509
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-09",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.3242,
+        "rightAtWidthRow": 0.6667,
+        "widthAtWidthRow": 0.3425,
+        "seedRow": 0.55,
+        "rowCoverage": 0.716
+      },
+      "lines": {
+        "left": {
+          "slope": -0.9108456888062153,
+          "intercept": 0.9162818689134479,
+          "support": 38,
+          "residual": 0.0057,
+          "yMin": 0.53,
+          "yMax": 0.715
+        },
+        "right": {
+          "slope": 1.028644408578619,
+          "intercept": -0.0019059798665058496,
+          "support": 38,
+          "residual": 0.0014,
+          "yMin": 0.53,
+          "yMax": 0.715
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "right",
+          "bottom": 0.688
+        },
+        {
+          "relation": "right",
+          "bottom": 0.528
+        },
+        {
+          "relation": "inside",
+          "bottom": 0.552
+        },
+        {
+          "relation": "right",
+          "bottom": 0.498
+        },
+        {
+          "relation": "right",
+          "bottom": 0.497
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-10",
+      "valid": false,
+      "corridor": null,
+      "lines": null,
+      "vehicles": []
+    },
+    {
+      "sample": "1103pm-11",
+      "valid": true,
+      "corridor": {
+        "leftAtWidthRow": 0.3083,
+        "rightAtWidthRow": 0.6864,
+        "widthAtWidthRow": 0.3781,
+        "seedRow": 0.55,
+        "rowCoverage": 0.701
+      },
+      "lines": {
+        "left": {
+          "slope": -1.0553418803418815,
+          "intercept": 0.9942804487179496,
+          "support": 26,
+          "residual": 0.0039,
+          "yMin": 0.53,
+          "yMax": 0.655
+        },
+        "right": {
+          "slope": 1.0511169266557194,
+          "intercept": 0.0031998323754792797,
+          "support": 28,
+          "residual": 0.0077,
+          "yMin": 0.52,
+          "yMax": 0.655
+        }
+      },
+      "vehicles": [
+        {
+          "relation": "left",
+          "bottom": 0.517
+        },
+        {
+          "relation": "left",
+          "bottom": 0.584
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-12",
+      "valid": false,
+      "corridor": null,
+      "lines": null,
+      "vehicles": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+test_adjacent_and_invalid (test_signal_merge.MergeTest.test_adjacent_and_invalid) ... ok
+test_no_cross_time_source_or_session (test_signal_merge.MergeTest.test_no_cross_time_source_or_session) ... ok
+test_one_to_one (test_signal_merge.MergeTest.test_one_to_one) ... ok
+test_pair_and_preserve (test_signal_merge.MergeTest.test_pair_and_preserve) ... ok
+test_absent_or_low_ocr_not_lamp_confirmation (test_lamp_evidence.EvidenceTest.test_absent_or_low_ocr_not_lamp_confirmation) ... ok
+test_bad_inputs (test_lamp_evidence.EvidenceTest.test_bad_inputs) ... ok
+test_manual_label_not_used (test_lamp_evidence.EvidenceTest.test_manual_label_not_used) ... ok
+test_number_never_becomes_light_or_speed (test_lamp_evidence.EvidenceTest.test_number_never_becomes_light_or_speed) ... ok
+test_conflict_not_resolved_by_center (test_sign_spatial_context.SpatialTests.test_conflict_not_resolved_by_center) ... ok
+test_geometry (test_sign_spatial_context.SpatialTests.test_geometry) ... ok
+test_missing_no_pair (test_sign_spatial_context.SpatialTests.test_missing_no_pair) ... ok
+test_mixed_frame_rejected (test_sign_spatial_context.SpatialTests.test_mixed_frame_rejected) ... ok
+test_note_is_user_context (test_sign_spatial_context.SpatialTests.test_note_is_user_context) ... ok
+test_order_and_input (test_sign_spatial_context.SpatialTests.test_order_and_input) ... ok
+test_agreement_not_confirmation (test_sign_conditions.ConditionTests.test_agreement_not_confirmation) ... ok
+test_conflict_not_upgraded (test_sign_conditions.ConditionTests.test_conflict_not_upgraded) ... ok
+test_conflict_retains_all (test_sign_conditions.ConditionTests.test_conflict_retains_all) ... ok
+test_different_kinds_do_not_conflict (test_sign_conditions.ConditionTests.test_different_kinds_do_not_conflict) ... ok
+test_empty (test_sign_conditions.ConditionTests.test_empty) ... ok
+test_future_kinds_still_unknown (test_sign_conditions.ConditionTests.test_future_kinds_still_unknown) ... ok
+test_no_mutation (test_sign_conditions.ConditionTests.test_no_mutation) ... ok
+test_out_of_scope_conflict_ignored (test_sign_conditions.ConditionTests.test_out_of_scope_conflict_ignored) ... ok
+test_same_number_different_sign_not_inherited (test_sign_conditions.ConditionTests.test_same_number_different_sign_not_inherited) ... ok
+test_scoped_but_unknown (test_sign_conditions.ConditionTests.test_scoped_but_unknown) ... ok
+test_source_changed (test_sign_conditions.ConditionTests.test_source_changed) ... ok
+test_empty_frame_has_expiring_summary (test_temporal_sign_replay.ReplayTests.test_empty_frame_has_expiring_summary) ... ok
+test_rejection_expires_and_prefix_unchanged (test_temporal_sign_replay.ReplayTests.test_rejection_expires_and_prefix_unchanged) ... ok
+test_reset_distinct_from_no_evidence (test_temporal_sign_replay.ReplayTests.test_reset_distinct_from_no_evidence) ... ok
+test_unregistered (test_temporal_sign_replay.ReplayTests.test_unregistered) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.001s
+
+OK

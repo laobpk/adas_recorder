@@ -1,0 +1,34 @@
+{
+  "sourceSignature": {
+    "videoBytes": 1335779855,
+    "videoMtimeNs": 1792629321000000000,
+    "metadataSha256": "4a8e071b8d5579703e7b5c16cc1f199eacf0e56a305f0f0c06fb38ac903133b2"
+  },
+  "cases": [
+    {
+      "id": "model-candidate-00",
+      "sessionId": "20261022_073907",
+      "time": 2131.0406444444443,
+      "frame": {
+        "index": 10,
+        "requestedTime": 2131.0,
+        "actualTime": 2131.0406444444443,
+        "image": "..\\window\\frame-10.png",
+        "imageSha256": "b3aca870f8581f63b2982e21f9da8de0b1df19a8eac1589a1ee3b5b7ef36d05c"
+      },
+      "box": [
+        0.7493813633918762,
+        0.3394005596637726,
+        0.8025091886520386,
+        0.4277201294898987
+      ],
+      "proposalSource": "full_model_not_red_mask",
+      "proposalModelScore": 0.3999304175376892,
+      "signType": "unknown",
+      "groundTruth": false
+    }
+  ],
+  "parentCandidatesSha256": "aa0acff9d745aad5aec9e16fc62c6f400028df9d70350b9897584d8db4628a62",
+  "modelEvidenceSha256": "380836c740e10e84502ff0d8d7928600979b9fb6cf619abf095f8a2e507c4cf3",
+  "scope": "Additional proposals only, not confirmed signs; only frames represented by original candidates"
+}

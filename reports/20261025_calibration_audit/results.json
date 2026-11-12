@@ -1,0 +1,466 @@
+{
+  "sourceValidationSha256": "4134a8d7105052ba04a28b80b7658406ce006e1e177d7e66c0b793a5842f96c2",
+  "scope": "post-hoc development audit; no untouched acceptance set; no parameter deployment",
+  "gate": {
+    "minimumTracked": 49,
+    "maximumForwardBackwardPx": 1,
+    "maximumEstimatedMotionBlurPx": 0.5
+  },
+  "all": {
+    "count": 27,
+    "median": 0.3565213978290558,
+    "max": 3.162322759628296,
+    "over1_5": 2
+  },
+  "lowMotion": {
+    "count": 11,
+    "median": 0.3255607783794403,
+    "max": 1.0008656978607178,
+    "over1_5": 0
+  },
+  "frames": [
+    {
+      "time": 14.064244444444444,
+      "rmsPx": 0.36294296383857727,
+      "accepted": false,
+      "exposureMatchDeltaUs": 5.444444444030523,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 6.592184543609619,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 16.0639,
+      "rmsPx": 0.2559300661087036,
+      "accepted": true,
+      "exposureMatchDeltaUs": 6.0,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.23946240544319153,
+      "reason": "low_motion"
+    },
+    {
+      "time": 18.063555555555556,
+      "rmsPx": 0.2569604516029358,
+      "accepted": false,
+      "exposureMatchDeltaUs": 6.555555555969477,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 1.1724597215652466,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 20.0632,
+      "rmsPx": 0.41707050800323486,
+      "accepted": true,
+      "exposureMatchDeltaUs": 4.0,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.2985314130783081,
+      "reason": "low_motion"
+    },
+    {
+      "time": 24.06251111111111,
+      "rmsPx": 0.23252856731414795,
+      "accepted": false,
+      "exposureMatchDeltaUs": 2.8888888880610466,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 2.6422572135925293,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 26.062166666666666,
+      "rmsPx": 0.2215527445077896,
+      "accepted": true,
+      "exposureMatchDeltaUs": 2.33333333209157,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.05344809591770172,
+      "reason": "low_motion"
+    },
+    {
+      "time": 28.061822222222222,
+      "rmsPx": 0.3255607783794403,
+      "accepted": true,
+      "exposureMatchDeltaUs": 1.7777777761220932,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.03937472775578499,
+      "reason": "low_motion"
+    },
+    {
+      "time": 30.061477777777778,
+      "rmsPx": 0.3369310796260834,
+      "accepted": false,
+      "exposureMatchDeltaUs": 1.2222222201526165,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.5362390279769897,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 38.0601,
+      "rmsPx": 0.2516452670097351,
+      "accepted": false,
+      "exposureMatchDeltaUs": 1.0,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 3.0969042778015137,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 40.059755555555554,
+      "rmsPx": 0.36278098821640015,
+      "accepted": false,
+      "exposureMatchDeltaUs": 1.5555555522441864,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.5942103862762451,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 42.05941111111111,
+      "rmsPx": 0.6195695996284485,
+      "accepted": true,
+      "exposureMatchDeltaUs": 2.1111111119389534,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.3081776797771454,
+      "reason": "low_motion"
+    },
+    {
+      "time": 44.059066666666666,
+      "rmsPx": 0.3565213978290558,
+      "accepted": false,
+      "exposureMatchDeltaUs": 2.66666666418314,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 7.132556915283203,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 46.05872222222222,
+      "rmsPx": 0.1887635439634323,
+      "accepted": true,
+      "exposureMatchDeltaUs": 3.222222223877907,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.05215519666671753,
+      "reason": "low_motion"
+    },
+    {
+      "time": 48.05837777777778,
+      "rmsPx": 0.6135384440422058,
+      "accepted": true,
+      "exposureMatchDeltaUs": 3.777777776122093,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.12825556099414825,
+      "reason": "low_motion"
+    },
+    {
+      "time": 54.057344444444446,
+      "rmsPx": 0.6413292288780212,
+      "accepted": false,
+      "exposureMatchDeltaUs": 5.444444447755814,
+      "trackedFraction": 0.9259259259259259,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 5.275641918182373,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 62.055955555555556,
+      "rmsPx": 0.30293598771095276,
+      "accepted": false,
+      "exposureMatchDeltaUs": 2.444444440305233,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 2.914944648742676,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 64.0556111111111,
+      "rmsPx": 0.26830625534057617,
+      "accepted": true,
+      "exposureMatchDeltaUs": 1.8888888955116272,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.42364025115966797,
+      "reason": "low_motion"
+    },
+    {
+      "time": 66.05526666666667,
+      "rmsPx": 1.0084936618804932,
+      "accepted": false,
+      "exposureMatchDeltaUs": 1.3333333283662796,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.5000925064086914,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 68.05492222222222,
+      "rmsPx": 0.5172155499458313,
+      "accepted": true,
+      "exposureMatchDeltaUs": 0.7777777761220932,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.113093301653862,
+      "reason": "low_motion"
+    },
+    {
+      "time": 70.05457777777778,
+      "rmsPx": 0.22850662469863892,
+      "accepted": false,
+      "exposureMatchDeltaUs": 0.2222222238779068,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.6795583963394165,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 74.05388888888889,
+      "rmsPx": 0.309569388628006,
+      "accepted": true,
+      "exposureMatchDeltaUs": 0.8888888955116272,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.1986531913280487,
+      "reason": "low_motion"
+    },
+    {
+      "time": 82.05251111111112,
+      "rmsPx": 1.0960450172424316,
+      "accepted": false,
+      "exposureMatchDeltaUs": 3.111111119389534,
+      "trackedFraction": 0.9814814814814815,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 7.517419815063477,
+      "reason": "motion_above_gate"
+    },
+    {
+      "time": 90.05113333333334,
+      "rmsPx": 3.162322759628296,
+      "accepted": false,
+      "exposureMatchDeltaUs": 5.333333343267441,
+      "trackedFraction": 0.7962962962962963,
+      "exposureSeconds": 0.019982648,
+      "reason": "insufficient_flow_or_exposure"
+    },
+    {
+      "time": 96.0500888888889,
+      "rmsPx": 1.0008656978607178,
+      "accepted": true,
+      "exposureMatchDeltaUs": 4.111111104488373,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.12733422219753265,
+      "reason": "low_motion"
+    },
+    {
+      "time": 104.04871111111112,
+      "rmsPx": 1.4100537300109863,
+      "accepted": false,
+      "exposureMatchDeltaUs": 0.888888880610466,
+      "trackedFraction": 0.6111111111111112,
+      "exposureSeconds": 0.019982648,
+      "reason": "insufficient_flow_or_exposure"
+    },
+    {
+      "time": 110.04767777777778,
+      "rmsPx": 2.785470962524414,
+      "accepted": false,
+      "exposureMatchDeltaUs": 0.7777777761220932,
+      "trackedFraction": 0.8148148148148148,
+      "exposureSeconds": 0.019982648,
+      "reason": "insufficient_flow_or_exposure"
+    },
+    {
+      "time": 114.04698888888889,
+      "rmsPx": 0.29716676473617554,
+      "accepted": false,
+      "exposureMatchDeltaUs": 1.8888888955116272,
+      "trackedFraction": 1.0,
+      "exposureSeconds": 0.019982648,
+      "estimatedMotionBlurPx": 0.8022040128707886,
+      "reason": "motion_above_gate"
+    }
+  ],
+  "trainingBlockSensitivity": [
+    {
+      "omittedTrainingIndices": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "rms": 0.6743580745291236,
+      "cameraMatrix": [
+        [
+          864.1691553446905,
+          0.0,
+          670.2319114196349
+        ],
+        [
+          0.0,
+          867.2006610738997,
+          339.5319983156245
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion": [
+        0.07426707073559273,
+        -0.08367725212871097,
+        -0.005011293072014748,
+        0.013389586037740464,
+        0.032489467799225416
+      ]
+    },
+    {
+      "omittedTrainingIndices": [
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "rms": 0.6676850663122453,
+      "cameraMatrix": [
+        [
+          861.1119275389098,
+          0.0,
+          654.4313667611182
+        ],
+        [
+          0.0,
+          864.0991500298821,
+          330.34390721604404
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion": [
+        0.07883828441468975,
+        -0.13322252274293214,
+        -0.007022244287253086,
+        0.007296709991481366,
+        0.08152109762889256
+      ]
+    },
+    {
+      "omittedTrainingIndices": [
+        16,
+        17,
+        18,
+        19,
+        21,
+        22
+      ],
+      "rms": 0.6744630930658856,
+      "cameraMatrix": [
+        [
+          862.7630212568232,
+          0.0,
+          654.1067452047935
+        ],
+        [
+          0.0,
+          865.6906975021889,
+          333.36990454395465
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion": [
+        0.0953793425203355,
+        -0.15302701266237853,
+        -0.006426322144609181,
+        0.009058641156124881,
+        0.09189594129181909
+      ]
+    },
+    {
+      "omittedTrainingIndices": [
+        23,
+        24,
+        26,
+        27,
+        28
+      ],
+      "rms": 0.66151982131508,
+      "cameraMatrix": [
+        [
+          863.5862129115806,
+          0.0,
+          661.2702300722212
+        ],
+        [
+          0.0,
+          865.955299286858,
+          334.8203266991108
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion": [
+        0.08524197579271633,
+        -0.12057625050716668,
+        -0.005901905131414735,
+        0.011110676296443663,
+        0.06232294950099281
+      ]
+    },
+    {
+      "omittedTrainingIndices": [
+        29,
+        31,
+        32,
+        33,
+        34
+      ],
+      "rms": 0.21669562449369112,
+      "cameraMatrix": [
+        [
+          913.4548013771414,
+          0.0,
+          626.5092681048737
+        ],
+        [
+          0.0,
+          917.0955239849247,
+          343.8123321428855
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion": [
+        0.1233850164249645,
+        -0.2552618682981246,
+        -0.004451686374631738,
+        -0.005202230730881651,
+        0.19380652971436538
+      ]
+    }
+  ],
+  "originalIntrinsicsUnchanged": true
+}

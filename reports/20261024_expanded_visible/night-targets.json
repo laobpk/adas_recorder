@@ -1,0 +1,10 @@
+{
+  "review": "night-source/review.json",
+  "reviewer": "assistant_visual_review",
+  "note": "Manually drawn on raw frames before this comparison. Order: left dark car, center white car, right truck, right van. Not exhaustive or held-out; bright lights limit precise boundaries.",
+  "samples": [
+    {"frameIndex":9,"visibility":"visible","pixelBoxes":[[534,374,590,428],[609,386,636,412],[655,374,699,419],[738,380,816,441]]},
+    {"frameIndex":12,"visibility":"visible","pixelBoxes":[[520,375,578,427],[606,387,634,412],[657,370,705,422],[762,374,873,450]]},
+    {"frameIndex":14,"visibility":"visible","pixelBoxes":[[510,375,570,426],[606,388,634,412],[655,366,709,423],[790,366,946,464]]}
+  ]
+}

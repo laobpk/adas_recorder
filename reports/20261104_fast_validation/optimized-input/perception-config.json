@@ -1,0 +1,6 @@
+{
+  "analysisIntervalMs": 1000,
+  "renderPreview": true,
+  "samplingPolicy": "minimum_start_to_start_no_backlog",
+  "observationExpiryMs": 2500
+}

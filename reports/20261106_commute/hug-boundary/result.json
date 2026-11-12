@@ -1,0 +1,77 @@
+{
+  "scope": "image-space tire-edge corridor from two confirmed hug frames; not metric",
+  "leftBoundary": {
+    "slope": -0.33526011560693636,
+    "intercept": 0.6129248554913295,
+    "points": [
+      [
+        0.826,
+        0.336
+      ],
+      [
+        0.653,
+        0.394
+      ]
+    ]
+  },
+  "rightBoundary": {
+    "slope": 0.5499999999999996,
+    "intercept": 0.22645000000000032,
+    "points": [
+      [
+        0.581,
+        0.546
+      ],
+      [
+        0.661,
+        0.59
+      ]
+    ]
+  },
+  "boundaryPoints": {
+    "left": [
+      [
+        0.826,
+        0.336
+      ],
+      [
+        0.653,
+        0.394
+      ]
+    ],
+    "right": [
+      [
+        0.581,
+        0.546
+      ],
+      [
+        0.661,
+        0.59
+      ]
+    ]
+  },
+  "rows": [
+    0.62,
+    0.8
+  ],
+  "marginPx": 0,
+  "normalFrames": 388,
+  "inside": 359,
+  "outside": 29,
+  "unknown": 173,
+  "insideRatio": 0.925,
+  "margins": {
+    "leftMedian": 120.9,
+    "rightMedian": 117.9,
+    "leftP10": 34.5,
+    "rightP10": 45.3
+  },
+  "caveats": [
+    "hug events are on different roads; lane width changes clearance, not the inside/outside sign",
+    "day-to-day mount pose may shift the boundary by a few pixels",
+    "a yawed car or a curve breaks the straight-line assumption",
+    "dashed line gaps can hide the right boundary",
+    "zero margin assumes outer edge exactly on the line",
+    "line identity can switch between frames when multiple lines are present"
+  ]
+}

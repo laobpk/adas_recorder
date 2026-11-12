@@ -1,0 +1,49 @@
+{
+  "camera": {
+    "rows": 29712,
+    "fields": {
+      "af_mode": {
+        "values": [
+          0.0
+        ],
+        "missing": 0
+      },
+      "focus_distance": {
+        "values": [
+          0.05
+        ],
+        "missing": 0
+      },
+      "requested_af_mode": {
+        "values": [
+          0.0
+        ],
+        "missing": 0
+      },
+      "requested_focus_distance": {
+        "values": [
+          0.05
+        ],
+        "missing": 0
+      },
+      "ae_mode": {
+        "values": [
+          1.0
+        ],
+        "missing": 0
+      },
+      "actualEv": {
+        "values": [
+          -1.2
+        ],
+        "missing": 0
+      }
+    }
+  },
+  "initialBatteryTemperatureC": 25.3,
+  "containerMetadata": {
+    "width": 1280,
+    "height": 720,
+    "averageRate": 12.27603626925744
+  }
+}

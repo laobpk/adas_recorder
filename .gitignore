@@ -1,0 +1,30 @@
+.gradle/
+**/build/
+local.properties
+tools/replay/.venv/
+tools/replay/.venv*/
+tools/replay/node_modules/
+tools/replay/__pycache__/
+tools/replay/*.log
+tools/replay/verification/
+
+# large binaries and media (kept on disk, not in git)
+*.onnx
+*.partial
+*.mp4
+*.zip
+*.apk
+*.jar
+*.bin
+*.f32
+
+# report media and per-frame logs
+reports/**/*.png
+reports/**/*.jpg
+reports/**/*.jpeg
+*.jsonl
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

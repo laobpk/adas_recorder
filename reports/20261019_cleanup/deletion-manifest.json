@@ -1,0 +1,548 @@
+[
+  {
+    "side": "computer",
+    "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\20261004_164955",
+    "bytes": 41131615.0,
+    "files": [
+      {
+        "Name": "camera_capabilities.txt",
+        "Length": 1454
+      },
+      {
+        "Name": "camera_timestamps.csv",
+        "Length": 30895
+      },
+      {
+        "Name": "camera.mp4",
+        "Length": 40956867
+      },
+      {
+        "Name": "gps.csv",
+        "Length": 86
+      },
+      {
+        "Name": "health.csv",
+        "Length": 1362
+      },
+      {
+        "Name": "imu.csv",
+        "Length": 137173
+      },
+      {
+        "Name": "session.json",
+        "Length": 1408
+      },
+      {
+        "Name": "validation_report.md",
+        "Length": 2370
+      }
+    ]
+  },
+  {
+    "side": "computer",
+    "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\20261004_180636",
+    "bytes": 3128248.0,
+    "files": [
+      {
+        "Name": "camera_capabilities.txt",
+        "Length": 1454
+      },
+      {
+        "Name": "camera_timestamps.csv",
+        "Length": 2554
+      },
+      {
+        "Name": "camera.mp4",
+        "Length": 3104865
+      },
+      {
+        "Name": "gps.csv",
+        "Length": 86
+      },
+      {
+        "Name": "health.csv",
+        "Length": 312
+      },
+      {
+        "Name": "imu.csv",
+        "Length": 17569
+      },
+      {
+        "Name": "session.json",
+        "Length": 1408
+      }
+    ]
+  },
+  {
+    "side": "computer",
+    "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\20261004_185618",
+    "bytes": 85715043.0,
+    "files": [
+      {
+        "Name": "camera_capabilities.txt",
+        "Length": 1454
+      },
+      {
+        "Name": "camera_timestamps.csv",
+        "Length": 60598
+      },
+      {
+        "Name": "camera.mp4",
+        "Length": 85379655
+      },
+      {
+        "Name": "gps.csv",
+        "Length": 86
+      },
+      {
+        "Name": "health.csv",
+        "Length": 2512
+      },
+      {
+        "Name": "imu.csv",
+        "Length": 266719
+      },
+      {
+        "Name": "session.json",
+        "Length": 1414
+      },
+      {
+        "Name": "validation_report.md",
+        "Length": 2605
+      }
+    ]
+  },
+  {
+    "side": "computer",
+    "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\20261005_102835",
+    "bytes": 937904779.0,
+    "files": [
+      {
+        "Name": "camera_capabilities.txt",
+        "Length": 1454
+      },
+      {
+        "Name": "camera_timestamps.csv",
+        "Length": 869862
+      },
+      {
+        "Name": "camera.mp4",
+        "Length": 933209095
+      },
+      {
+        "Name": "dropout_diagnosis.md",
+        "Length": 3737
+      },
+      {
+        "Name": "gps.csv",
+        "Length": 59574
+      },
+      {
+        "Name": "health.csv",
+        "Length": 30862
+      },
+      {
+        "Name": "imu.csv",
+        "Length": 3725258
+      },
+      {
+        "Name": "session.json",
+        "Length": 1559
+      },
+      {
+        "Name": "validation_report.md",
+        "Length": 3378
+      }
+    ]
+  },
+  {
+    "side": "computer",
+    "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\20261005_111322",
+    "bytes": 45993761.0,
+    "files": [
+      {
+        "Name": "camera_capabilities.txt",
+        "Length": 1454
+      },
+      {
+        "Name": "camera_timestamps.csv",
+        "Length": 81839
+      },
+      {
+        "Name": "camera.mp4",
+        "Length": 45219852
+      },
+      {
+        "Name": "gps.csv",
+        "Length": 86
+      },
+      {
+        "Name": "health.csv",
+        "Length": 10756
+      },
+      {
+        "Name": "imu.csv",
+        "Length": 678216
+      },
+      {
+        "Name": "session.json",
+        "Length": 1558
+      }
+    ]
+  },
+  {
+    "side": "computer",
+    "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\20261012_074045",
+    "bytes": 964799954.0,
+    "files": [
+      {
+        "Name": "camera_capabilities.txt",
+        "Length": 1454
+      },
+      {
+        "Name": "camera_timestamps.csv",
+        "Length": 1559780
+      },
+      {
+        "Name": "camera.mp4",
+        "Length": 950311310
+      },
+      {
+        "Name": "gps.csv",
+        "Length": 219163
+      },
+      {
+        "Name": "health.csv",
+        "Length": 192160
+      },
+      {
+        "Name": "imu.csv",
+        "Length": 12367522
+      },
+      {
+        "Name": "preview_10min.jpg",
+        "Length": 143574
+      },
+      {
+        "Name": "session.json",
+        "Length": 1550
+      },
+      {
+        "Name": "validation_report.md",
+        "Length": 3441
+      }
+    ]
+  },
+  {
+    "side": "computer",
+    "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\20261019_073505",
+    "bytes": 1770263253.0,
+    "files": [
+      {
+        "Name": "camera_capabilities.txt",
+        "Length": 2430
+      },
+      {
+        "Name": "camera_timestamps.csv",
+        "Length": 6219744
+      },
+      {
+        "Name": "camera.mp4",
+        "Length": 1734107822
+      },
+      {
+        "Name": "gps.csv",
+        "Length": 446968
+      },
+      {
+        "Name": "health.csv",
+        "Length": 403968
+      },
+      {
+        "Name": "imu.csv",
+        "Length": 26034719
+      },
+      {
+        "Name": "session.json",
+        "Length": 2148
+      },
+      {
+        "Name": "contact_1.jpg",
+        "Length": 183265
+      },
+      {
+        "Name": "contact_2.jpg",
+        "Length": 189654
+      },
+      {
+        "Name": "contact_3.jpg",
+        "Length": 35906
+      },
+      {
+        "Name": "frame_1110.014s.jpg",
+        "Length": 99474
+      },
+      {
+        "Name": "frame_1290.048s.jpg",
+        "Length": 125351
+      },
+      {
+        "Name": "frame_1470.019s.jpg",
+        "Length": 88665
+      },
+      {
+        "Name": "frame_1650.054s.jpg",
+        "Length": 63783
+      },
+      {
+        "Name": "frame_1830.023s.jpg",
+        "Length": 79972
+      },
+      {
+        "Name": "frame_2010.058s.jpg",
+        "Length": 81180
+      },
+      {
+        "Name": "frame_210.034s.jpg",
+        "Length": 103710
+      },
+      {
+        "Name": "frame_2190.027s.jpg",
+        "Length": 91463
+      },
+      {
+        "Name": "frame_2370.063s.jpg",
+        "Length": 74847
+      },
+      {
+        "Name": "frame_2550.033s.jpg",
+        "Length": 73915
+      },
+      {
+        "Name": "frame_2730.001s.jpg",
+        "Length": 90901
+      },
+      {
+        "Name": "frame_2910.038s.jpg",
+        "Length": 81145
+      },
+      {
+        "Name": "frame_30.030s.jpg",
+        "Length": 80308
+      },
+      {
+        "Name": "frame_3090.007s.jpg",
+        "Length": 111789
+      },
+      {
+        "Name": "frame_3270.043s.jpg",
+        "Length": 112223
+      },
+      {
+        "Name": "frame_3450.011s.jpg",
+        "Length": 130329
+      },
+      {
+        "Name": "frame_3630.047s.jpg",
+        "Length": 116463
+      },
+      {
+        "Name": "frame_3810.016s.jpg",
+        "Length": 104798
+      },
+      {
+        "Name": "frame_390.002s.jpg",
+        "Length": 139519
+      },
+      {
+        "Name": "frame_3990.051s.jpg",
+        "Length": 100727
+      },
+      {
+        "Name": "frame_4170.020s.jpg",
+        "Length": 147170
+      },
+      {
+        "Name": "frame_4350.057s.jpg",
+        "Length": 109093
+      },
+      {
+        "Name": "frame_4530.017s.jpg",
+        "Length": 109044
+      },
+      {
+        "Name": "frame_570.040s.jpg",
+        "Length": 123620
+      },
+      {
+        "Name": "frame_750.009s.jpg",
+        "Length": 106431
+      },
+      {
+        "Name": "frame_930.046s.jpg",
+        "Length": 77907
+      },
+      {
+        "Name": "metrics.json",
+        "Length": 12802
+      }
+    ]
+  },
+  {
+    "side": "computer",
+    "path": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\20261019_201556",
+    "bytes": 1085380464.0,
+    "files": [
+      {
+        "Name": "camera_capabilities.txt",
+        "Length": 2454
+      },
+      {
+        "Name": "camera_timestamps.csv",
+        "Length": 3643375
+      },
+      {
+        "Name": "camera.mp4",
+        "Length": 1064662569
+      },
+      {
+        "Name": "gps.csv",
+        "Length": 251626
+      },
+      {
+        "Name": "health.csv",
+        "Length": 232279
+      },
+      {
+        "Name": "imu.csv",
+        "Length": 14991934
+      },
+      {
+        "Name": "session.json",
+        "Length": 2148
+      },
+      {
+        "Name": "contact_1.jpg",
+        "Length": 177931
+      },
+      {
+        "Name": "contact_2.jpg",
+        "Length": 45585
+      },
+      {
+        "Name": "frame_1110.032s.jpg",
+        "Length": 96151
+      },
+      {
+        "Name": "frame_1290.001s.jpg",
+        "Length": 70301
+      },
+      {
+        "Name": "frame_1470.037s.jpg",
+        "Length": 88989
+      },
+      {
+        "Name": "frame_1650.006s.jpg",
+        "Length": 81736
+      },
+      {
+        "Name": "frame_1830.041s.jpg",
+        "Length": 92323
+      },
+      {
+        "Name": "frame_2010.010s.jpg",
+        "Length": 62823
+      },
+      {
+        "Name": "frame_210.054s.jpg",
+        "Length": 96946
+      },
+      {
+        "Name": "frame_2190.046s.jpg",
+        "Length": 95050
+      },
+      {
+        "Name": "frame_2370.015s.jpg",
+        "Length": 97128
+      },
+      {
+        "Name": "frame_2550.050s.jpg",
+        "Length": 85905
+      },
+      {
+        "Name": "frame_30.028s.jpg",
+        "Length": 124240
+      },
+      {
+        "Name": "frame_390.023s.jpg",
+        "Length": 98365
+      },
+      {
+        "Name": "frame_570.059s.jpg",
+        "Length": 102838
+      },
+      {
+        "Name": "frame_750.028s.jpg",
+        "Length": 71456
+      },
+      {
+        "Name": "frame_930.063s.jpg",
+        "Length": 95751
+      },
+      {
+        "Name": "metrics.json",
+        "Length": 10561
+      }
+    ]
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261005_111322",
+    "sizeKiB": "44980"
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261005_162749",
+    "sizeKiB": "46504"
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261005_162955",
+    "sizeKiB": "7188"
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261012_073704",
+    "sizeKiB": "3620"
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261012_073748",
+    "sizeKiB": "69020"
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261012_074045",
+    "sizeKiB": "942992"
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261016_190839",
+    "sizeKiB": "364"
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261017_161353",
+    "sizeKiB": "703512"
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261019_073505",
+    "sizeKiB": "1727520"
+  },
+  {
+    "side": "phone",
+    "path": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261019_201556",
+    "sizeKiB": "1059448"
+  }
+]

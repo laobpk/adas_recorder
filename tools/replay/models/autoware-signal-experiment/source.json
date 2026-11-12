@@ -1,0 +1,24 @@
+{
+  "revision": "527c4905afd8f1bfcc03253529a105f7fa5a6d36",
+  "license": "Apache-2.0 per upstream model card",
+  "files": [
+    {
+      "file": "README.md",
+      "url": "https://huggingface.co/AutowareFoundation/traffic_light_classifier/resolve/527c4905afd8f1bfcc03253529a105f7fa5a6d36/README.md",
+      "bytes": 9236,
+      "sha256": "e41763226dfce2d03c33f1efa28657e10ad8278d778fc6b71edf1d7a3c3dece1"
+    },
+    {
+      "file": "lamp_labels.txt",
+      "url": "https://huggingface.co/AutowareFoundation/traffic_light_classifier/resolve/527c4905afd8f1bfcc03253529a105f7fa5a6d36/lamp_labels.txt",
+      "bytes": 118,
+      "sha256": "1a5a49eeec5593963eab8d70f48b8a01bfb07e753e9688eb1510ad26e803579d"
+    },
+    {
+      "file": "traffic_light_classifier_mobilenetv2_batch_1.onnx",
+      "url": "https://huggingface.co/AutowareFoundation/traffic_light_classifier/resolve/527c4905afd8f1bfcc03253529a105f7fa5a6d36/traffic_light_classifier_mobilenetv2_batch_1.onnx",
+      "bytes": 8926508,
+      "sha256": "455b71b3b20d3a96aa0e49f32714ba50421f668a2f9b9907c30b1346ac8a3703"
+    }
+  ]
+}

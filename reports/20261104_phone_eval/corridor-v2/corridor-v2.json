@@ -1,0 +1,428 @@
+{
+  "widthRow": 0.65,
+  "maxSpread": 0.03,
+  "minAgree": 3,
+  "summary": {
+    "samples": 30,
+    "accepted": 20,
+    "nearTruth": 48,
+    "classified": 48,
+    "inside": 15,
+    "leadFrames": 13,
+    "leadAgree": 13
+  },
+  "samples": [
+    {
+      "sample": "1103am-01",
+      "accepted": true,
+      "support": 3,
+      "lines": {
+        "left": {
+          "slope": -0.4339643393137978,
+          "intercept": 0.5054768058186033
+        },
+        "right": {
+          "slope": 0.047301150974539054,
+          "intercept": 0.5105679915408888
+        }
+      }
+    },
+    {
+      "sample": "1103am-02",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    },
+    {
+      "sample": "1103am-03",
+      "accepted": true,
+      "support": 3,
+      "lines": {
+        "left": {
+          "slope": -0.9216339537726711,
+          "intercept": 0.8329774205933597
+        },
+        "right": {
+          "slope": 0.14921750649520316,
+          "intercept": 0.4320029851943688
+        }
+      }
+    },
+    {
+      "sample": "1103am-04",
+      "accepted": true,
+      "support": 4,
+      "lines": {
+        "left": {
+          "slope": -0.6458822318374573,
+          "intercept": 0.7135122805168871
+        },
+        "right": {
+          "slope": -0.01657035462545303,
+          "intercept": 0.572760844060377
+        }
+      }
+    },
+    {
+      "sample": "1103am-05",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -0.669941486209869,
+          "intercept": 0.7340768968912356
+        },
+        "right": {
+          "slope": 1.1486138152227188,
+          "intercept": -0.06473410236078128
+        }
+      },
+      "lead": {
+        "bottom": 0.598
+      },
+      "phoneLeadIoU": 0.868
+    },
+    {
+      "sample": "1103am-06",
+      "accepted": true,
+      "support": 4,
+      "lines": {
+        "left": {
+          "slope": -0.6260745466496441,
+          "intercept": 0.702680993121993
+        },
+        "right": {
+          "slope": 1.086857450501046,
+          "intercept": -0.046181136125415176
+        }
+      },
+      "lead": {
+        "bottom": 0.528
+      },
+      "phoneLeadIoU": 0.843
+    },
+    {
+      "sample": "1103am-07",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    },
+    {
+      "sample": "1103am-08",
+      "accepted": true,
+      "support": 3,
+      "lines": {
+        "left": {
+          "slope": 0.02236721856150144,
+          "intercept": 0.2883395282693338
+        },
+        "right": {
+          "slope": 0.01954798211184082,
+          "intercept": 0.4977147721737621
+        }
+      }
+    },
+    {
+      "sample": "1103am-09",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    },
+    {
+      "sample": "1103am-10",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -0.9450096607033668,
+          "intercept": 0.833943804478746
+        },
+        "right": {
+          "slope": 0.04167981118419485,
+          "intercept": 0.4670860301263035
+        }
+      },
+      "lead": {
+        "bottom": 0.498
+      },
+      "phoneLeadIoU": 0.912
+    },
+    {
+      "sample": "1104am-01",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    },
+    {
+      "sample": "1104am-02",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -1.0195282200617906,
+          "intercept": 0.9583299224076196
+        },
+        "right": {
+          "slope": -0.027673944559386033,
+          "intercept": 0.6021379816289463
+        }
+      },
+      "lead": {
+        "bottom": 0.614
+      },
+      "phoneLeadIoU": 0.877
+    },
+    {
+      "sample": "1104am-03",
+      "accepted": true,
+      "support": 3,
+      "lines": {
+        "left": {
+          "slope": -1.1908074255936103,
+          "intercept": 1.045585295410543
+        },
+        "right": {
+          "slope": 0.7860773125059849,
+          "intercept": 0.07419645696287112
+        }
+      },
+      "lead": {
+        "bottom": 0.528
+      },
+      "phoneLeadIoU": 0.569
+    },
+    {
+      "sample": "1104am-04",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -1.0172919630156474,
+          "intercept": 0.935731697980876
+        },
+        "right": {
+          "slope": 0.8767080954149209,
+          "intercept": 0.033476183036156806
+        }
+      },
+      "lead": {
+        "bottom": 0.588
+      },
+      "phoneLeadIoU": 0.904
+    },
+    {
+      "sample": "1104am-05",
+      "accepted": true,
+      "support": 4,
+      "lines": {
+        "left": {
+          "slope": -1.4374364447358219,
+          "intercept": 1.1342938156096634
+        },
+        "right": {
+          "slope": 0.9207702568826472,
+          "intercept": 0.020196351704440486
+        }
+      },
+      "lead": {
+        "bottom": 0.695
+      },
+      "phoneLeadIoU": 0.932
+    },
+    {
+      "sample": "1104am-06",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -1.008980416405134,
+          "intercept": 0.964145243044434
+        },
+        "right": {
+          "slope": 0.843583523948541,
+          "intercept": 0.06336640439757038
+        }
+      },
+      "lead": {
+        "bottom": 0.584
+      },
+      "phoneLeadIoU": 0.904
+    },
+    {
+      "sample": "1104am-07",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -0.7767121002028124,
+          "intercept": 0.8242794533531764
+        },
+        "right": {
+          "slope": 1.0639686913696063,
+          "intercept": -0.07008129104127564
+        }
+      },
+      "lead": {
+        "bottom": 0.575
+      },
+      "phoneLeadIoU": 0.821
+    },
+    {
+      "sample": "1104am-08",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    },
+    {
+      "sample": "1103pm-01",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    },
+    {
+      "sample": "1103pm-02",
+      "accepted": true,
+      "support": 4,
+      "lines": {
+        "left": {
+          "slope": -0.2249289702402532,
+          "intercept": 0.5538080979602733
+        },
+        "right": {
+          "slope": -0.0006539767126594927,
+          "intercept": 0.6604463177537152
+        }
+      }
+    },
+    {
+      "sample": "1103pm-03",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    },
+    {
+      "sample": "1103pm-04",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    },
+    {
+      "sample": "1103pm-05",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -1.0836941326571465,
+          "intercept": 1.008337183236022
+        },
+        "right": {
+          "slope": 0.6994896069912124,
+          "intercept": 0.1495138002575619
+        }
+      },
+      "lead": {
+        "bottom": 0.528
+      },
+      "phoneLeadIoU": 0.855
+    },
+    {
+      "sample": "1103pm-06",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -0.9308636976831541,
+          "intercept": 0.9300933004017915
+        },
+        "right": {
+          "slope": 0.8844061836467019,
+          "intercept": 0.06890379754826877
+        }
+      },
+      "lead": {
+        "bottom": 0.527
+      },
+      "phoneLeadIoU": 0.866
+    },
+    {
+      "sample": "1103pm-07",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -0.870251496073865,
+          "intercept": 0.9022071479102733
+        },
+        "right": {
+          "slope": 0.986447218649692,
+          "intercept": 0.016377899518428114
+        }
+      },
+      "lead": {
+        "bottom": 0.538
+      },
+      "phoneLeadIoU": 0.872
+    },
+    {
+      "sample": "1103pm-08",
+      "accepted": true,
+      "support": 3,
+      "lines": {
+        "left": {
+          "slope": -0.9825339726655523,
+          "intercept": 0.9420478772041276
+        },
+        "right": {
+          "slope": 0.045142992569192186,
+          "intercept": 0.51575525420202
+        }
+      }
+    },
+    {
+      "sample": "1103pm-09",
+      "accepted": true,
+      "support": 5,
+      "lines": {
+        "left": {
+          "slope": -0.9178041908305067,
+          "intercept": 0.9201653456340957
+        },
+        "right": {
+          "slope": 1.0293864208337893,
+          "intercept": -0.002339099600612539
+        }
+      },
+      "lead": {
+        "bottom": 0.552
+      },
+      "phoneLeadIoU": 0.812
+    },
+    {
+      "sample": "1103pm-10",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    },
+    {
+      "sample": "1103pm-11",
+      "accepted": true,
+      "support": 3,
+      "lines": {
+        "left": {
+          "slope": -1.0616470455862617,
+          "intercept": 0.9989860309663688
+        },
+        "right": {
+          "slope": 1.0384015585033255,
+          "intercept": 0.0110993399905531
+        }
+      }
+    },
+    {
+      "sample": "1103pm-12",
+      "accepted": false,
+      "support": null,
+      "lines": null
+    }
+  ]
+}

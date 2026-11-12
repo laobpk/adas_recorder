@@ -1,0 +1,150 @@
+{
+  "cones": [
+    {
+      "requested": 1000,
+      "sourceSeconds": 1001.042621722,
+      "actualVideoSeconds": 1001.0426222222222,
+      "boxes": [
+        [
+          0.2198222,
+          0.49743626,
+          0.24876508,
+          0.61604816,
+          0.8614609
+        ],
+        [
+          0.337416,
+          0.48906207,
+          0.3556817,
+          0.5589937,
+          0.83779716
+        ],
+        [
+          0.38862127,
+          0.48469648,
+          0.40137988,
+          0.5312692,
+          0.7820844
+        ],
+        [
+          0.42055017,
+          0.48565218,
+          0.42975587,
+          0.51702946,
+          0.5862544
+        ]
+      ]
+    },
+    {
+      "requested": 1045,
+      "sourceSeconds": 1044.901975852,
+      "actualVideoSeconds": 1044.9019777777778,
+      "boxes": [
+        [
+          0.12610558,
+          0.5164636,
+          0.171724,
+          0.6877161,
+          0.86207366
+        ],
+        [
+          0.40606073,
+          0.4839584,
+          0.41696936,
+          0.52742153,
+          0.71517736
+        ]
+      ]
+    },
+    {
+      "requested": 1095,
+      "sourceSeconds": 1094.760039497,
+      "actualVideoSeconds": 1094.7600444444445,
+      "boxes": [
+        [
+          0.17929752,
+          0.4949421,
+          0.19568136,
+          0.5554302,
+          0.8404032
+        ],
+        [
+          0.2729472,
+          0.48879007,
+          0.28443515,
+          0.5284399,
+          0.7869939
+        ]
+      ]
+    },
+    {
+      "requested": 1737,
+      "sourceSeconds": 1737.249343319,
+      "actualVideoSeconds": 1737.2493444444444,
+      "boxes": []
+    },
+    {
+      "requested": 1743,
+      "sourceSeconds": 1743.448273683,
+      "actualVideoSeconds": 1743.4482777777778,
+      "boxes": [
+        [
+          0.76408523,
+          0.49450085,
+          0.77486855,
+          0.53370506,
+          0.80190015
+        ],
+        [
+          0.664961,
+          0.48644564,
+          0.67215246,
+          0.51261854,
+          0.570923
+        ]
+      ]
+    },
+    {
+      "requested": 1749,
+      "sourceSeconds": 1749.713859256,
+      "actualVideoSeconds": 1749.780511111111,
+      "boxes": []
+    },
+    {
+      "requested": 381,
+      "sourceSeconds": 381.411107717,
+      "actualVideoSeconds": 381.4111111111111,
+      "boxes": [
+        [
+          0.50000644,
+          0.21833579,
+          0.51095027,
+          0.25938603,
+          0.68655854
+        ],
+        [
+          0.48644984,
+          0.21783943,
+          0.49670616,
+          0.26083407,
+          0.64655656
+        ]
+      ]
+    }
+  ],
+  "userProvidedLanePositions": [
+    {
+      "seconds": 210,
+      "side": "left",
+      "claim": "wheel close to lane marking; nearly straight",
+      "source": "user report, wheels not visible"
+    },
+    {
+      "seconds": 337,
+      "side": "right",
+      "claim": "wheel close to lane marking; nearly straight",
+      "source": "user report, wheels not visible"
+    }
+  ],
+  "geometryStatus": "validation samples only; no metric calibration accepted"
+}

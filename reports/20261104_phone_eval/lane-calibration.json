@@ -1,0 +1,35 @@
+{
+  "laneWidthM": 3.5,
+  "frames": [
+    "1103am-01",
+    "1103am-08"
+  ],
+  "perFrame": [
+    {
+      "sample": "1103am-01",
+      "k": 1.7724,
+      "horizon": 0.4774,
+      "cameraHeightM": 1.111,
+      "cameraOffsetM": 0.193,
+      "principalX": 0.4125,
+      "slopeMid": -0.0975
+    },
+    {
+      "sample": "1103am-08",
+      "k": 1.8201,
+      "horizon": 0.4327,
+      "cameraHeightM": 1.082,
+      "cameraOffsetM": 0.283,
+      "principalX": 0.4063,
+      "slopeMid": -0.14733
+    }
+  ],
+  "median": {
+    "k": 1.796,
+    "horizon": 0.455,
+    "cameraHeightM": 1.097,
+    "cameraOffsetM": 0.238,
+    "principalX": 0.409
+  },
+  "note": "two frames only; lens distortion and camera pitch ignored; hug-the-line recording should validate cameraOffsetM and the assumed lane width"
+}

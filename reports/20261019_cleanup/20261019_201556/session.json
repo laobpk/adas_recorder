@@ -1,0 +1,78 @@
+{
+  "id": "20261019_201556",
+  "vehicleProfile": {
+    "schemaVersion": 1,
+    "vehicleId": "lynkco_03",
+    "vehicleName": "领克03",
+    "mountId": "41100eb8-693c-4ee2-9155-ec11342a68cb",
+    "mountLabel": "中控支架-01",
+    "calibrationStatus": "uncalibrated",
+    "calibrationId": null
+  },
+  "status": "STOPPED",
+  "startedElapsedNs": 694247854577550,
+  "startedWallMs": 1792412156225,
+  "dir": "\/storage\/emulated\/0\/Android\/data\/com.example.adasrecorder\/files\/ADAS\/20261019_201556",
+  "cameraMp4": "camera.mp4",
+  "cameraTimestampCsv": "camera_timestamps.csv",
+  "imuCsv": "imu.csv",
+  "gpsCsv": "gps.csv",
+  "healthCsv": "health.csv",
+  "cameraCapabilitiesTxt": "camera_capabilities.txt",
+  "events": [
+    {
+      "elapsedNs": 694247857336456,
+      "wallMs": 1792412156228,
+      "type": "session_created",
+      "message": "\/storage\/emulated\/0\/Android\/data\/com.example.adasrecorder\/files\/ADAS\/20261019_201556"
+    },
+    {
+      "elapsedNs": 694247857350206,
+      "wallMs": 1792412156228,
+      "type": "recording_mode",
+      "message": "video_720p15"
+    },
+    {
+      "elapsedNs": 694247857354842,
+      "wallMs": 1792412156228,
+      "type": "focus_policy",
+      "message": "fixed_infinity_experimental"
+    },
+    {
+      "elapsedNs": 694247857379008,
+      "wallMs": 1792412156228,
+      "type": "exposure_policy",
+      "message": "target_ev=-0.6666666666666666"
+    },
+    {
+      "elapsedNs": 694247885134321,
+      "wallMs": 1792412156256,
+      "type": "recorder_started",
+      "message": "ImuRecorder"
+    },
+    {
+      "elapsedNs": 694247895987029,
+      "wallMs": 1792412156267,
+      "type": "recorder_started",
+      "message": "GpsRecorder"
+    },
+    {
+      "elapsedNs": 694247897118904,
+      "wallMs": 1792412156268,
+      "type": "recorder_started",
+      "message": "HealthRecorder"
+    },
+    {
+      "elapsedNs": 694248275285935,
+      "wallMs": 1792412156646,
+      "type": "recorder_started",
+      "message": "CameraRecorder"
+    },
+    {
+      "elapsedNs": 696904836916224,
+      "wallMs": 1792414813208,
+      "type": "session_stopped",
+      "message": "user_request"
+    }
+  ]
+}

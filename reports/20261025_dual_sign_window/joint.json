@@ -1,0 +1,2170 @@
+{
+  "modelEvidenceSha256": "db2462630c6a3e14ff0d267335e1117d5ed453ca1bbd8034c27ca90d49ee09b7",
+  "scope": "Development evidence conjunction only; datasets evaluated separately; no independent accuracy",
+  "datasets": [
+    {
+      "sourceIndex": 0,
+      "ocrSha256": "2dfe33f329c2615758b31220e4331fb6f70bddd7e2cabda7a5554ddc41c7d7ff",
+      "rows": [
+        {
+          "value": 80,
+          "rawIntegerReading": 80,
+          "reason": "joint_candidate",
+          "modelLabels": [
+            "P-127"
+          ],
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "sessionId": "20261022_073907",
+          "caseId": "case-000",
+          "time": 540.0485333333334,
+          "box": [
+            0.48021966218948364,
+            0.348251074552536,
+            0.4965348243713379,
+            0.38135451078414917
+          ],
+          "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+          "branches": [
+            {
+              "sourceIndex": 0,
+              "caseId": "case-000",
+              "sessionId": "20261022_073907",
+              "time": 540.0485333333334,
+              "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+              "candidateBox": [
+                0.48021966218948364,
+                0.348251074552536,
+                0.4965348243713379,
+                0.38135451078414917
+              ],
+              "mode": "full",
+              "cropPixels": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.48021966218948364,
+                    0.348251074552536,
+                    0.4965348243713379,
+                    0.38135451078414917
+                  ],
+                  "score": 0.5693808197975159,
+                  "modelClass": "P-127"
+                },
+                {
+                  "box": [
+                    0.5577191114425659,
+                    0.48108723759651184,
+                    0.5689326524734497,
+                    0.504694938659668
+                  ],
+                  "score": 0.290729284286499,
+                  "modelClass": "P-130"
+                },
+                {
+                  "box": [
+                    0.6295608282089233,
+                    0.35052362084388733,
+                    0.6444779634475708,
+                    0.38133418560028076
+                  ],
+                  "score": 0.2835261821746826,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.48021966218948364,
+                    0.348251074552536,
+                    0.4965348243713379,
+                    0.38135451078414917
+                  ],
+                  "score": 0.5693808197975159,
+                  "modelClass": "P-127",
+                  "overlap": 1.0
+                }
+              ],
+              "inferenceSeconds": 0.1954388000012841,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            },
+            {
+              "sourceIndex": 0,
+              "caseId": "case-000",
+              "sessionId": "20261022_073907",
+              "time": 540.0485333333334,
+              "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+              "candidateBox": [
+                0.48021966218948364,
+                0.348251074552536,
+                0.4965348243713379,
+                0.38135451078414917
+              ],
+              "mode": "context",
+              "cropPixels": [
+                561,
+                198,
+                690,
+                327
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.4791333741741255,
+                    0.34992406417926153,
+                    0.49647110919468107,
+                    0.38167069231470424
+                  ],
+                  "score": 0.34742945432662964,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.4791333741741255,
+                    0.34992406417926153,
+                    0.49647110919468107,
+                    0.38167069231470424
+                  ],
+                  "score": 0.34742945432662964,
+                  "modelClass": "P-127",
+                  "overlap": 0.8811098535715266
+                }
+              ],
+              "inferenceSeconds": 0.2063328999793157,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            }
+          ],
+          "ocrEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.6366344999987632,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.95512,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    21.3125,
+                    0.0
+                  ],
+                  [
+                    21.3125,
+                    24.21875
+                  ],
+                  [
+                    0.0,
+                    24.21875
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.1748057999939192,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.97034,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    21.75,
+                    0.0
+                  ],
+                  [
+                    21.75,
+                    24.75
+                  ],
+                  [
+                    0.0,
+                    24.75
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "value": 40,
+          "rawIntegerReading": 40,
+          "reason": "joint_candidate",
+          "modelLabels": [
+            "P-127"
+          ],
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "sessionId": "20261022_073907",
+          "caseId": "case-001",
+          "time": 540.0485333333334,
+          "box": [
+            0.6295608282089233,
+            0.35052362084388733,
+            0.6444779634475708,
+            0.38133418560028076
+          ],
+          "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+          "branches": [
+            {
+              "sourceIndex": 0,
+              "caseId": "case-001",
+              "sessionId": "20261022_073907",
+              "time": 540.0485333333334,
+              "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+              "candidateBox": [
+                0.6295608282089233,
+                0.35052362084388733,
+                0.6444779634475708,
+                0.38133418560028076
+              ],
+              "mode": "full",
+              "cropPixels": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.48021966218948364,
+                    0.348251074552536,
+                    0.4965348243713379,
+                    0.38135451078414917
+                  ],
+                  "score": 0.5693808197975159,
+                  "modelClass": "P-127"
+                },
+                {
+                  "box": [
+                    0.5577191114425659,
+                    0.48108723759651184,
+                    0.5689326524734497,
+                    0.504694938659668
+                  ],
+                  "score": 0.290729284286499,
+                  "modelClass": "P-130"
+                },
+                {
+                  "box": [
+                    0.6295608282089233,
+                    0.35052362084388733,
+                    0.6444779634475708,
+                    0.38133418560028076
+                  ],
+                  "score": 0.2835261821746826,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.6295608282089233,
+                    0.35052362084388733,
+                    0.6444779634475708,
+                    0.38133418560028076
+                  ],
+                  "score": 0.2835261821746826,
+                  "modelClass": "P-127",
+                  "overlap": 1.0
+                }
+              ],
+              "inferenceSeconds": 0.1954388000012841,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            },
+            {
+              "sourceIndex": 0,
+              "caseId": "case-001",
+              "sessionId": "20261022_073907",
+              "time": 540.0485333333334,
+              "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+              "candidateBox": [
+                0.6295608282089233,
+                0.35052362084388733,
+                0.6444779634475708,
+                0.38133418560028076
+              ],
+              "mode": "context",
+              "cropPixels": [
+                751,
+                199,
+                880,
+                328
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.6305208367994055,
+                    0.351784037757251,
+                    0.6462331294082105,
+                    0.38202883882655037
+                  ],
+                  "score": 0.9465250968933105,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.6305208367994055,
+                    0.351784037757251,
+                    0.6462331294082105,
+                    0.38202883882655037
+                  ],
+                  "score": 0.9465250968933105,
+                  "modelClass": "P-127",
+                  "overlap": 0.7895227927422663
+                }
+              ],
+              "inferenceSeconds": 0.25190740000107326,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            }
+          ],
+          "ocrEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.12962590000825003,
+              "readings": [
+                {
+                  "text": "40",
+                  "score": 0.9984,
+                  "integerReading": 40,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    19.375,
+                    0.0
+                  ],
+                  [
+                    19.375,
+                    22.28125
+                  ],
+                  [
+                    0.0,
+                    22.28125
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.12831320002442226,
+              "readings": [
+                {
+                  "text": "40",
+                  "score": 0.99771,
+                  "integerReading": 40,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    19.75,
+                    0.0
+                  ],
+                  [
+                    19.75,
+                    22.75
+                  ],
+                  [
+                    0.0,
+                    22.75
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "value": 80,
+          "rawIntegerReading": 80,
+          "reason": "joint_candidate",
+          "modelLabels": [
+            "P-127"
+          ],
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "sessionId": "20261022_073907",
+          "caseId": "case-002",
+          "time": 540.5151222222222,
+          "box": [
+            0.48873472213745117,
+            0.2820933759212494,
+            0.5117651224136353,
+            0.32416093349456787
+          ],
+          "imageSha256": "5c0516ad305fd8cc81197354f3735e010de4cd39613cd65b8b75922661cefac2",
+          "branches": [
+            {
+              "sourceIndex": 0,
+              "caseId": "case-002",
+              "sessionId": "20261022_073907",
+              "time": 540.5151222222222,
+              "imageSha256": "5c0516ad305fd8cc81197354f3735e010de4cd39613cd65b8b75922661cefac2",
+              "candidateBox": [
+                0.48873472213745117,
+                0.2820933759212494,
+                0.5117651224136353,
+                0.32416093349456787
+              ],
+              "mode": "full",
+              "cropPixels": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.48873472213745117,
+                    0.2820933759212494,
+                    0.5117651224136353,
+                    0.32416093349456787
+                  ],
+                  "score": 0.37017738819122314,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.48873472213745117,
+                    0.2820933759212494,
+                    0.5117651224136353,
+                    0.32416093349456787
+                  ],
+                  "score": 0.37017738819122314,
+                  "modelClass": "P-127",
+                  "overlap": 1.0
+                }
+              ],
+              "inferenceSeconds": 0.22816749999765307,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            },
+            {
+              "sourceIndex": 0,
+              "caseId": "case-002",
+              "sessionId": "20261022_073907",
+              "time": 540.5151222222222,
+              "imageSha256": "5c0516ad305fd8cc81197354f3735e010de4cd39613cd65b8b75922661cefac2",
+              "candidateBox": [
+                0.48873472213745117,
+                0.2820933759212494,
+                0.5117651224136353,
+                0.32416093349456787
+              ],
+              "mode": "context",
+              "cropPixels": [
+                576,
+                154,
+                705,
+                283
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.4882174705853686,
+                    0.2838792907281054,
+                    0.51100466363132,
+                    0.32485307562682364
+                  ],
+                  "score": 0.9557486176490784,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.4882174705853686,
+                    0.2838792907281054,
+                    0.51100466363132,
+                    0.32485307562682364
+                  ],
+                  "score": 0.9557486176490784,
+                  "modelClass": "P-127",
+                  "overlap": 0.8922158094983648
+                }
+              ],
+              "inferenceSeconds": 0.20916320002288558,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            }
+          ],
+          "ocrEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.14346809999551624,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99884,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    30.0,
+                    0.0
+                  ],
+                  [
+                    30.0,
+                    30.0
+                  ],
+                  [
+                    0.0,
+                    30.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.13073370000347495,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99818,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    30.75,
+                    0.0
+                  ],
+                  [
+                    30.75,
+                    30.75
+                  ],
+                  [
+                    0.0,
+                    30.75
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "value": 80,
+          "rawIntegerReading": 80,
+          "reason": "joint_candidate",
+          "modelLabels": [
+            "P-127"
+          ],
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "sessionId": "20261022_073907",
+          "caseId": "case-003",
+          "time": 540.7817444444445,
+          "box": [
+            0.4979040026664734,
+            0.22360652685165405,
+            0.5232645273208618,
+            0.2709624469280243
+          ],
+          "imageSha256": "32eda8c252eaa0f78dfd9e30b9c663e274b9468c017143893d4224e84bfc71e8",
+          "branches": [
+            {
+              "sourceIndex": 0,
+              "caseId": "case-003",
+              "sessionId": "20261022_073907",
+              "time": 540.7817444444445,
+              "imageSha256": "32eda8c252eaa0f78dfd9e30b9c663e274b9468c017143893d4224e84bfc71e8",
+              "candidateBox": [
+                0.4979040026664734,
+                0.22360652685165405,
+                0.5232645273208618,
+                0.2709624469280243
+              ],
+              "mode": "full",
+              "cropPixels": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.4979040026664734,
+                    0.22360652685165405,
+                    0.5232645273208618,
+                    0.2709624469280243
+                  ],
+                  "score": 0.4299573302268982,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.4979040026664734,
+                    0.22360652685165405,
+                    0.5232645273208618,
+                    0.2709624469280243
+                  ],
+                  "score": 0.4299573302268982,
+                  "modelClass": "P-127",
+                  "overlap": 1.0
+                }
+              ],
+              "inferenceSeconds": 0.22057530001620762,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            },
+            {
+              "sourceIndex": 0,
+              "caseId": "case-003",
+              "sessionId": "20261022_073907",
+              "time": 540.7817444444445,
+              "imageSha256": "32eda8c252eaa0f78dfd9e30b9c663e274b9468c017143893d4224e84bfc71e8",
+              "candidateBox": [
+                0.4979040026664734,
+                0.22360652685165405,
+                0.5232645273208618,
+                0.2709624469280243
+              ],
+              "mode": "context",
+              "cropPixels": [
+                588,
+                109,
+                719,
+                247
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.4975557912606746,
+                    0.220774687661065,
+                    0.5253859176766127,
+                    0.2713637429806921
+                  ],
+                  "score": 0.972259521484375,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.4975557912606746,
+                    0.220774687661065,
+                    0.5253859176766127,
+                    0.2713637429806921
+                  ],
+                  "score": 0.972259521484375,
+                  "modelClass": "P-127",
+                  "overlap": 0.8530230450537815
+                }
+              ],
+              "inferenceSeconds": 0.19921120000071824,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            }
+          ],
+          "ocrEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.2218216999899596,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99805,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    32.0,
+                    0.0
+                  ],
+                  [
+                    32.0,
+                    35.0
+                  ],
+                  [
+                    0.0,
+                    35.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.14422350001404993,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99046,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    32.75,
+                    0.0
+                  ],
+                  [
+                    32.75,
+                    35.75
+                  ],
+                  [
+                    0.0,
+                    35.75
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "value": 40,
+          "rawIntegerReading": 40,
+          "reason": "joint_candidate",
+          "modelLabels": [
+            "P-127"
+          ],
+          "objectType": "unknown",
+          "applicability": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "sessionId": "20261022_073907",
+          "caseId": "case-004",
+          "time": 541.0483666666667,
+          "box": [
+            0.8424720764160156,
+            0.12479104101657867,
+            0.8759878277778625,
+            0.18849393725395203
+          ],
+          "imageSha256": "45f7ea653fefc6eef15fa3aa821bb466931d2f2d594e60c4ed6a31c93ecd2580",
+          "branches": [
+            {
+              "sourceIndex": 0,
+              "caseId": "case-004",
+              "sessionId": "20261022_073907",
+              "time": 541.0483666666667,
+              "imageSha256": "45f7ea653fefc6eef15fa3aa821bb466931d2f2d594e60c4ed6a31c93ecd2580",
+              "candidateBox": [
+                0.8424720764160156,
+                0.12479104101657867,
+                0.8759878277778625,
+                0.18849393725395203
+              ],
+              "mode": "full",
+              "cropPixels": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.8424720764160156,
+                    0.12479104101657867,
+                    0.8759878277778625,
+                    0.18849393725395203
+                  ],
+                  "score": 0.47566288709640503,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.8424720764160156,
+                    0.12479104101657867,
+                    0.8759878277778625,
+                    0.18849393725395203
+                  ],
+                  "score": 0.47566288709640503,
+                  "modelClass": "P-127",
+                  "overlap": 1.0
+                }
+              ],
+              "inferenceSeconds": 0.20413970001391135,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            },
+            {
+              "sourceIndex": 0,
+              "caseId": "case-004",
+              "sessionId": "20261022_073907",
+              "time": 541.0483666666667,
+              "imageSha256": "45f7ea653fefc6eef15fa3aa821bb466931d2f2d594e60c4ed6a31c93ecd2580",
+              "candidateBox": [
+                0.8424720764160156,
+                0.12479104101657867,
+                0.8759878277778625,
+                0.18849393725395203
+              ],
+              "mode": "context",
+              "cropPixels": [
+                1014,
+                21,
+                1186,
+                205
+              ],
+              "predictions": [
+                {
+                  "box": [
+                    0.8409649569541215,
+                    0.12360740999380747,
+                    0.8777083612978458,
+                    0.1906884021229214
+                  ],
+                  "score": 0.983634352684021,
+                  "modelClass": "P-127"
+                }
+              ],
+              "matches": [
+                {
+                  "box": [
+                    0.8409649569541215,
+                    0.12360740999380747,
+                    0.8777083612978458,
+                    0.1906884021229214
+                  ],
+                  "score": 0.983634352684021,
+                  "modelClass": "P-127",
+                  "overlap": 0.866222117676315
+                }
+              ],
+              "inferenceSeconds": 0.34147879999363795,
+              "objectType": "unknown",
+              "applicability": "unknown",
+              "effectiveSpeedLimitKmh": null
+            }
+          ],
+          "ocrEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.1500250999815762,
+              "readings": [
+                {
+                  "text": "40",
+                  "score": 0.99964,
+                  "integerReading": 40,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    43.0,
+                    0.0
+                  ],
+                  [
+                    43.0,
+                    46.0
+                  ],
+                  [
+                    0.0,
+                    46.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.1545293999952264,
+              "readings": [
+                {
+                  "text": "40",
+                  "score": 0.99948,
+                  "integerReading": 40,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    43.75,
+                    0.0
+                  ],
+                  [
+                    43.75,
+                    46.75
+                  ],
+                  [
+                    0.0,
+                    46.75
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "grouped": {
+        "policy": {
+          "maxGapSeconds": 0.8,
+          "minimumScore": 0.85,
+          "minimumFrames": 2,
+          "maxSizeRatio": 3.0,
+          "maxCenterDiagonals": 2.0
+        },
+        "groups": [
+          {
+            "groupId": 0,
+            "sessionId": "20261022_073907",
+            "value": 80,
+            "firstSeen": 540.0485333333334,
+            "observations": [
+              {
+                "value": 80,
+                "rawIntegerReading": 80,
+                "reason": "joint_candidate",
+                "modelLabels": [
+                  "P-127"
+                ],
+                "objectType": "unknown",
+                "applicability": "unknown",
+                "effectiveSpeedLimitKmh": null,
+                "sessionId": "20261022_073907",
+                "caseId": "case-000",
+                "time": 540.0485333333334,
+                "box": [
+                  0.48021966218948364,
+                  0.348251074552536,
+                  0.4965348243713379,
+                  0.38135451078414917
+                ],
+                "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+                "branches": [
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-000",
+                    "sessionId": "20261022_073907",
+                    "time": 540.0485333333334,
+                    "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+                    "candidateBox": [
+                      0.48021966218948364,
+                      0.348251074552536,
+                      0.4965348243713379,
+                      0.38135451078414917
+                    ],
+                    "mode": "full",
+                    "cropPixels": [
+                      0,
+                      0,
+                      1280,
+                      720
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.48021966218948364,
+                          0.348251074552536,
+                          0.4965348243713379,
+                          0.38135451078414917
+                        ],
+                        "score": 0.5693808197975159,
+                        "modelClass": "P-127"
+                      },
+                      {
+                        "box": [
+                          0.5577191114425659,
+                          0.48108723759651184,
+                          0.5689326524734497,
+                          0.504694938659668
+                        ],
+                        "score": 0.290729284286499,
+                        "modelClass": "P-130"
+                      },
+                      {
+                        "box": [
+                          0.6295608282089233,
+                          0.35052362084388733,
+                          0.6444779634475708,
+                          0.38133418560028076
+                        ],
+                        "score": 0.2835261821746826,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.48021966218948364,
+                          0.348251074552536,
+                          0.4965348243713379,
+                          0.38135451078414917
+                        ],
+                        "score": 0.5693808197975159,
+                        "modelClass": "P-127",
+                        "overlap": 1.0
+                      }
+                    ],
+                    "inferenceSeconds": 0.1954388000012841,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  },
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-000",
+                    "sessionId": "20261022_073907",
+                    "time": 540.0485333333334,
+                    "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+                    "candidateBox": [
+                      0.48021966218948364,
+                      0.348251074552536,
+                      0.4965348243713379,
+                      0.38135451078414917
+                    ],
+                    "mode": "context",
+                    "cropPixels": [
+                      561,
+                      198,
+                      690,
+                      327
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.4791333741741255,
+                          0.34992406417926153,
+                          0.49647110919468107,
+                          0.38167069231470424
+                        ],
+                        "score": 0.34742945432662964,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.4791333741741255,
+                          0.34992406417926153,
+                          0.49647110919468107,
+                          0.38167069231470424
+                        ],
+                        "score": 0.34742945432662964,
+                        "modelClass": "P-127",
+                        "overlap": 0.8811098535715266
+                      }
+                    ],
+                    "inferenceSeconds": 0.2063328999793157,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  }
+                ],
+                "ocrEvidence": [
+                  {
+                    "scale": 1,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.6366344999987632,
+                    "readings": [
+                      {
+                        "text": "80",
+                        "score": 0.95512,
+                        "integerReading": 80,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          21.3125,
+                          0.0
+                        ],
+                        [
+                          21.3125,
+                          24.21875
+                        ],
+                        [
+                          0.0,
+                          24.21875
+                        ]
+                      ]
+                    ]
+                  },
+                  {
+                    "scale": 4,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.1748057999939192,
+                    "readings": [
+                      {
+                        "text": "80",
+                        "score": 0.97034,
+                        "integerReading": 80,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          21.75,
+                          0.0
+                        ],
+                        [
+                          21.75,
+                          24.75
+                        ],
+                        [
+                          0.0,
+                          24.75
+                        ]
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "value": 80,
+                "rawIntegerReading": 80,
+                "reason": "joint_candidate",
+                "modelLabels": [
+                  "P-127"
+                ],
+                "objectType": "unknown",
+                "applicability": "unknown",
+                "effectiveSpeedLimitKmh": null,
+                "sessionId": "20261022_073907",
+                "caseId": "case-002",
+                "time": 540.5151222222222,
+                "box": [
+                  0.48873472213745117,
+                  0.2820933759212494,
+                  0.5117651224136353,
+                  0.32416093349456787
+                ],
+                "imageSha256": "5c0516ad305fd8cc81197354f3735e010de4cd39613cd65b8b75922661cefac2",
+                "branches": [
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-002",
+                    "sessionId": "20261022_073907",
+                    "time": 540.5151222222222,
+                    "imageSha256": "5c0516ad305fd8cc81197354f3735e010de4cd39613cd65b8b75922661cefac2",
+                    "candidateBox": [
+                      0.48873472213745117,
+                      0.2820933759212494,
+                      0.5117651224136353,
+                      0.32416093349456787
+                    ],
+                    "mode": "full",
+                    "cropPixels": [
+                      0,
+                      0,
+                      1280,
+                      720
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.48873472213745117,
+                          0.2820933759212494,
+                          0.5117651224136353,
+                          0.32416093349456787
+                        ],
+                        "score": 0.37017738819122314,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.48873472213745117,
+                          0.2820933759212494,
+                          0.5117651224136353,
+                          0.32416093349456787
+                        ],
+                        "score": 0.37017738819122314,
+                        "modelClass": "P-127",
+                        "overlap": 1.0
+                      }
+                    ],
+                    "inferenceSeconds": 0.22816749999765307,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  },
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-002",
+                    "sessionId": "20261022_073907",
+                    "time": 540.5151222222222,
+                    "imageSha256": "5c0516ad305fd8cc81197354f3735e010de4cd39613cd65b8b75922661cefac2",
+                    "candidateBox": [
+                      0.48873472213745117,
+                      0.2820933759212494,
+                      0.5117651224136353,
+                      0.32416093349456787
+                    ],
+                    "mode": "context",
+                    "cropPixels": [
+                      576,
+                      154,
+                      705,
+                      283
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.4882174705853686,
+                          0.2838792907281054,
+                          0.51100466363132,
+                          0.32485307562682364
+                        ],
+                        "score": 0.9557486176490784,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.4882174705853686,
+                          0.2838792907281054,
+                          0.51100466363132,
+                          0.32485307562682364
+                        ],
+                        "score": 0.9557486176490784,
+                        "modelClass": "P-127",
+                        "overlap": 0.8922158094983648
+                      }
+                    ],
+                    "inferenceSeconds": 0.20916320002288558,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  }
+                ],
+                "ocrEvidence": [
+                  {
+                    "scale": 1,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.14346809999551624,
+                    "readings": [
+                      {
+                        "text": "80",
+                        "score": 0.99884,
+                        "integerReading": 80,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          30.0,
+                          0.0
+                        ],
+                        [
+                          30.0,
+                          30.0
+                        ],
+                        [
+                          0.0,
+                          30.0
+                        ]
+                      ]
+                    ]
+                  },
+                  {
+                    "scale": 4,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.13073370000347495,
+                    "readings": [
+                      {
+                        "text": "80",
+                        "score": 0.99818,
+                        "integerReading": 80,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          30.75,
+                          0.0
+                        ],
+                        [
+                          30.75,
+                          30.75
+                        ],
+                        [
+                          0.0,
+                          30.75
+                        ]
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "value": 80,
+                "rawIntegerReading": 80,
+                "reason": "joint_candidate",
+                "modelLabels": [
+                  "P-127"
+                ],
+                "objectType": "unknown",
+                "applicability": "unknown",
+                "effectiveSpeedLimitKmh": null,
+                "sessionId": "20261022_073907",
+                "caseId": "case-003",
+                "time": 540.7817444444445,
+                "box": [
+                  0.4979040026664734,
+                  0.22360652685165405,
+                  0.5232645273208618,
+                  0.2709624469280243
+                ],
+                "imageSha256": "32eda8c252eaa0f78dfd9e30b9c663e274b9468c017143893d4224e84bfc71e8",
+                "branches": [
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-003",
+                    "sessionId": "20261022_073907",
+                    "time": 540.7817444444445,
+                    "imageSha256": "32eda8c252eaa0f78dfd9e30b9c663e274b9468c017143893d4224e84bfc71e8",
+                    "candidateBox": [
+                      0.4979040026664734,
+                      0.22360652685165405,
+                      0.5232645273208618,
+                      0.2709624469280243
+                    ],
+                    "mode": "full",
+                    "cropPixels": [
+                      0,
+                      0,
+                      1280,
+                      720
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.4979040026664734,
+                          0.22360652685165405,
+                          0.5232645273208618,
+                          0.2709624469280243
+                        ],
+                        "score": 0.4299573302268982,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.4979040026664734,
+                          0.22360652685165405,
+                          0.5232645273208618,
+                          0.2709624469280243
+                        ],
+                        "score": 0.4299573302268982,
+                        "modelClass": "P-127",
+                        "overlap": 1.0
+                      }
+                    ],
+                    "inferenceSeconds": 0.22057530001620762,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  },
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-003",
+                    "sessionId": "20261022_073907",
+                    "time": 540.7817444444445,
+                    "imageSha256": "32eda8c252eaa0f78dfd9e30b9c663e274b9468c017143893d4224e84bfc71e8",
+                    "candidateBox": [
+                      0.4979040026664734,
+                      0.22360652685165405,
+                      0.5232645273208618,
+                      0.2709624469280243
+                    ],
+                    "mode": "context",
+                    "cropPixels": [
+                      588,
+                      109,
+                      719,
+                      247
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.4975557912606746,
+                          0.220774687661065,
+                          0.5253859176766127,
+                          0.2713637429806921
+                        ],
+                        "score": 0.972259521484375,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.4975557912606746,
+                          0.220774687661065,
+                          0.5253859176766127,
+                          0.2713637429806921
+                        ],
+                        "score": 0.972259521484375,
+                        "modelClass": "P-127",
+                        "overlap": 0.8530230450537815
+                      }
+                    ],
+                    "inferenceSeconds": 0.19921120000071824,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  }
+                ],
+                "ocrEvidence": [
+                  {
+                    "scale": 1,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.2218216999899596,
+                    "readings": [
+                      {
+                        "text": "80",
+                        "score": 0.99805,
+                        "integerReading": 80,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          32.0,
+                          0.0
+                        ],
+                        [
+                          32.0,
+                          35.0
+                        ],
+                        [
+                          0.0,
+                          35.0
+                        ]
+                      ]
+                    ]
+                  },
+                  {
+                    "scale": 4,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.14422350001404993,
+                    "readings": [
+                      {
+                        "text": "80",
+                        "score": 0.99046,
+                        "integerReading": 80,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          32.75,
+                          0.0
+                        ],
+                        [
+                          32.75,
+                          35.75
+                        ],
+                        [
+                          0.0,
+                          35.75
+                        ]
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "closed": false,
+            "applicability": "unknown",
+            "effectiveSpeedLimitKmh": null,
+            "lastSeen": 540.7817444444445,
+            "lastBox": [
+              0.4979040026664734,
+              0.22360652685165405,
+              0.5232645273208618,
+              0.2709624469280243
+            ],
+            "expiresAt": 541.5817444444444
+          },
+          {
+            "groupId": 1,
+            "sessionId": "20261022_073907",
+            "value": 40,
+            "firstSeen": 540.0485333333334,
+            "observations": [
+              {
+                "value": 40,
+                "rawIntegerReading": 40,
+                "reason": "joint_candidate",
+                "modelLabels": [
+                  "P-127"
+                ],
+                "objectType": "unknown",
+                "applicability": "unknown",
+                "effectiveSpeedLimitKmh": null,
+                "sessionId": "20261022_073907",
+                "caseId": "case-001",
+                "time": 540.0485333333334,
+                "box": [
+                  0.6295608282089233,
+                  0.35052362084388733,
+                  0.6444779634475708,
+                  0.38133418560028076
+                ],
+                "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+                "branches": [
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-001",
+                    "sessionId": "20261022_073907",
+                    "time": 540.0485333333334,
+                    "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+                    "candidateBox": [
+                      0.6295608282089233,
+                      0.35052362084388733,
+                      0.6444779634475708,
+                      0.38133418560028076
+                    ],
+                    "mode": "full",
+                    "cropPixels": [
+                      0,
+                      0,
+                      1280,
+                      720
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.48021966218948364,
+                          0.348251074552536,
+                          0.4965348243713379,
+                          0.38135451078414917
+                        ],
+                        "score": 0.5693808197975159,
+                        "modelClass": "P-127"
+                      },
+                      {
+                        "box": [
+                          0.5577191114425659,
+                          0.48108723759651184,
+                          0.5689326524734497,
+                          0.504694938659668
+                        ],
+                        "score": 0.290729284286499,
+                        "modelClass": "P-130"
+                      },
+                      {
+                        "box": [
+                          0.6295608282089233,
+                          0.35052362084388733,
+                          0.6444779634475708,
+                          0.38133418560028076
+                        ],
+                        "score": 0.2835261821746826,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.6295608282089233,
+                          0.35052362084388733,
+                          0.6444779634475708,
+                          0.38133418560028076
+                        ],
+                        "score": 0.2835261821746826,
+                        "modelClass": "P-127",
+                        "overlap": 1.0
+                      }
+                    ],
+                    "inferenceSeconds": 0.1954388000012841,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  },
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-001",
+                    "sessionId": "20261022_073907",
+                    "time": 540.0485333333334,
+                    "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+                    "candidateBox": [
+                      0.6295608282089233,
+                      0.35052362084388733,
+                      0.6444779634475708,
+                      0.38133418560028076
+                    ],
+                    "mode": "context",
+                    "cropPixels": [
+                      751,
+                      199,
+                      880,
+                      328
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.6305208367994055,
+                          0.351784037757251,
+                          0.6462331294082105,
+                          0.38202883882655037
+                        ],
+                        "score": 0.9465250968933105,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.6305208367994055,
+                          0.351784037757251,
+                          0.6462331294082105,
+                          0.38202883882655037
+                        ],
+                        "score": 0.9465250968933105,
+                        "modelClass": "P-127",
+                        "overlap": 0.7895227927422663
+                      }
+                    ],
+                    "inferenceSeconds": 0.25190740000107326,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  }
+                ],
+                "ocrEvidence": [
+                  {
+                    "scale": 1,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.12962590000825003,
+                    "readings": [
+                      {
+                        "text": "40",
+                        "score": 0.9984,
+                        "integerReading": 40,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          19.375,
+                          0.0
+                        ],
+                        [
+                          19.375,
+                          22.28125
+                        ],
+                        [
+                          0.0,
+                          22.28125
+                        ]
+                      ]
+                    ]
+                  },
+                  {
+                    "scale": 4,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.12831320002442226,
+                    "readings": [
+                      {
+                        "text": "40",
+                        "score": 0.99771,
+                        "integerReading": 40,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          19.75,
+                          0.0
+                        ],
+                        [
+                          19.75,
+                          22.75
+                        ],
+                        [
+                          0.0,
+                          22.75
+                        ]
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "closed": false,
+            "applicability": "unknown",
+            "effectiveSpeedLimitKmh": null,
+            "lastSeen": 540.0485333333334,
+            "lastBox": [
+              0.6295608282089233,
+              0.35052362084388733,
+              0.6444779634475708,
+              0.38133418560028076
+            ],
+            "expiresAt": 540.8485333333333
+          },
+          {
+            "groupId": 2,
+            "sessionId": "20261022_073907",
+            "value": 40,
+            "firstSeen": 541.0483666666667,
+            "observations": [
+              {
+                "value": 40,
+                "rawIntegerReading": 40,
+                "reason": "joint_candidate",
+                "modelLabels": [
+                  "P-127"
+                ],
+                "objectType": "unknown",
+                "applicability": "unknown",
+                "effectiveSpeedLimitKmh": null,
+                "sessionId": "20261022_073907",
+                "caseId": "case-004",
+                "time": 541.0483666666667,
+                "box": [
+                  0.8424720764160156,
+                  0.12479104101657867,
+                  0.8759878277778625,
+                  0.18849393725395203
+                ],
+                "imageSha256": "45f7ea653fefc6eef15fa3aa821bb466931d2f2d594e60c4ed6a31c93ecd2580",
+                "branches": [
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-004",
+                    "sessionId": "20261022_073907",
+                    "time": 541.0483666666667,
+                    "imageSha256": "45f7ea653fefc6eef15fa3aa821bb466931d2f2d594e60c4ed6a31c93ecd2580",
+                    "candidateBox": [
+                      0.8424720764160156,
+                      0.12479104101657867,
+                      0.8759878277778625,
+                      0.18849393725395203
+                    ],
+                    "mode": "full",
+                    "cropPixels": [
+                      0,
+                      0,
+                      1280,
+                      720
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.8424720764160156,
+                          0.12479104101657867,
+                          0.8759878277778625,
+                          0.18849393725395203
+                        ],
+                        "score": 0.47566288709640503,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.8424720764160156,
+                          0.12479104101657867,
+                          0.8759878277778625,
+                          0.18849393725395203
+                        ],
+                        "score": 0.47566288709640503,
+                        "modelClass": "P-127",
+                        "overlap": 1.0
+                      }
+                    ],
+                    "inferenceSeconds": 0.20413970001391135,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  },
+                  {
+                    "sourceIndex": 0,
+                    "caseId": "case-004",
+                    "sessionId": "20261022_073907",
+                    "time": 541.0483666666667,
+                    "imageSha256": "45f7ea653fefc6eef15fa3aa821bb466931d2f2d594e60c4ed6a31c93ecd2580",
+                    "candidateBox": [
+                      0.8424720764160156,
+                      0.12479104101657867,
+                      0.8759878277778625,
+                      0.18849393725395203
+                    ],
+                    "mode": "context",
+                    "cropPixels": [
+                      1014,
+                      21,
+                      1186,
+                      205
+                    ],
+                    "predictions": [
+                      {
+                        "box": [
+                          0.8409649569541215,
+                          0.12360740999380747,
+                          0.8777083612978458,
+                          0.1906884021229214
+                        ],
+                        "score": 0.983634352684021,
+                        "modelClass": "P-127"
+                      }
+                    ],
+                    "matches": [
+                      {
+                        "box": [
+                          0.8409649569541215,
+                          0.12360740999380747,
+                          0.8777083612978458,
+                          0.1906884021229214
+                        ],
+                        "score": 0.983634352684021,
+                        "modelClass": "P-127",
+                        "overlap": 0.866222117676315
+                      }
+                    ],
+                    "inferenceSeconds": 0.34147879999363795,
+                    "objectType": "unknown",
+                    "applicability": "unknown",
+                    "effectiveSpeedLimitKmh": null
+                  }
+                ],
+                "ocrEvidence": [
+                  {
+                    "scale": 1,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.1500250999815762,
+                    "readings": [
+                      {
+                        "text": "40",
+                        "score": 0.99964,
+                        "integerReading": 40,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          43.0,
+                          0.0
+                        ],
+                        [
+                          43.0,
+                          46.0
+                        ],
+                        [
+                          0.0,
+                          46.0
+                        ]
+                      ]
+                    ]
+                  },
+                  {
+                    "scale": 4,
+                    "recognitionOnly": false,
+                    "elapsedSeconds": 0.1545293999952264,
+                    "readings": [
+                      {
+                        "text": "40",
+                        "score": 0.99948,
+                        "integerReading": 40,
+                        "signType": "unknown",
+                        "speedLimitKmh": null,
+                        "applicability": "unknown"
+                      }
+                    ],
+                    "textBoxesCropPixels": [
+                      [
+                        [
+                          0.0,
+                          0.0
+                        ],
+                        [
+                          43.75,
+                          0.0
+                        ],
+                        [
+                          43.75,
+                          46.75
+                        ],
+                        [
+                          0.0,
+                          46.75
+                        ]
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "closed": false,
+            "applicability": "unknown",
+            "effectiveSpeedLimitKmh": null,
+            "lastSeen": 541.0483666666667,
+            "lastBox": [
+              0.8424720764160156,
+              0.12479104101657867,
+              0.8759878277778625,
+              0.18849393725395203
+            ],
+            "expiresAt": 541.8483666666666
+          }
+        ],
+        "unresolved": [],
+        "scope": "Geometric reading groups only; no sign identity guarantee, traffic regulation lifetime or lane applicability"
+      },
+      "snapshots": [
+        {
+          "time": 540.0485333333334,
+          "active": [
+            {
+              "value": 80,
+              "frames": 1,
+              "firstSeen": 540.0485333333334,
+              "lastSeen": 540.0485333333334,
+              "expiresAt": 540.8485333333333
+            },
+            {
+              "value": 40,
+              "frames": 1,
+              "firstSeen": 540.0485333333334,
+              "lastSeen": 540.0485333333334,
+              "expiresAt": 540.8485333333333
+            }
+          ]
+        },
+        {
+          "time": 540.5151222222222,
+          "active": [
+            {
+              "value": 80,
+              "frames": 2,
+              "firstSeen": 540.0485333333334,
+              "lastSeen": 540.5151222222222,
+              "expiresAt": 541.3151222222222
+            },
+            {
+              "value": 40,
+              "frames": 1,
+              "firstSeen": 540.0485333333334,
+              "lastSeen": 540.0485333333334,
+              "expiresAt": 540.8485333333333
+            }
+          ]
+        },
+        {
+          "time": 540.7817444444445,
+          "active": [
+            {
+              "value": 80,
+              "frames": 3,
+              "firstSeen": 540.0485333333334,
+              "lastSeen": 540.7817444444445,
+              "expiresAt": 541.5817444444444
+            },
+            {
+              "value": 40,
+              "frames": 1,
+              "firstSeen": 540.0485333333334,
+              "lastSeen": 540.0485333333334,
+              "expiresAt": 540.8485333333333
+            }
+          ]
+        },
+        {
+          "time": 541.0483666666667,
+          "active": [
+            {
+              "value": 80,
+              "frames": 3,
+              "firstSeen": 540.0485333333334,
+              "lastSeen": 540.7817444444445,
+              "expiresAt": 541.5817444444444
+            },
+            {
+              "value": 40,
+              "frames": 1,
+              "firstSeen": 541.0483666666667,
+              "lastSeen": 541.0483666666667,
+              "expiresAt": 541.8483666666666
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

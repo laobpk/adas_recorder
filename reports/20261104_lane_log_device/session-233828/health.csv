@@ -1,0 +1,17 @@
+elapsed_ns,battery_pct,battery_temp_c,charging,thermal_status,free_storage_mb,camera_fps,imu_rate_hz,gps_age_ms,uptime_ms,interactive,device_idle,battery_optimization_exempt,wake_lock_held,background_restricted
+8981502784645,79,26.1,false,0,194091,NaN,NaN,-1,8981502,true,false,true,true,false
+8982505325061,79,26.1,false,0,194089,NaN,NaN,-1,8982505,true,false,true,true,false
+8983508810998,79,26.1,false,0,194089,NaN,NaN,-1,8983508,true,false,true,true,false
+8984511299956,79,26.1,false,0,194088,NaN,NaN,-1,8984511,true,false,true,true,false
+8985514321258,79,26.1,false,0,194095,NaN,NaN,-1,8985514,true,false,true,true,false
+8986517276414,79,26.1,false,0,194180,NaN,NaN,-1,8986517,true,false,true,true,false
+8987520614434,79,26.1,false,0,194180,NaN,NaN,-1,8987520,true,false,true,true,false
+8988525056673,79,26.1,false,0,194179,NaN,NaN,-1,8988525,true,false,true,true,false
+8989528839589,79,26.1,false,0,194179,NaN,NaN,-1,8989528,true,false,true,true,false
+8990532457975,79,26.1,false,0,194178,NaN,NaN,-1,8990532,true,false,true,true,false
+8991537127922,79,30.0,false,0,194178,NaN,NaN,-1,8991537,true,false,true,true,false
+8992541161672,79,30.0,false,0,194177,NaN,NaN,-1,8992541,true,false,true,true,false
+8993545391463,79,30.0,false,0,194177,NaN,NaN,-1,8993545,true,false,true,true,false
+8994549435056,79,30.0,false,0,194176,NaN,NaN,-1,8994549,true,false,true,true,false
+8995553349796,79,30.0,false,0,194176,NaN,NaN,-1,8995553,true,false,true,true,false
+8996557628337,79,30.0,false,0,194176,NaN,NaN,-1,8996557,true,false,true,true,false

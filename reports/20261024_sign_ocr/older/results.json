@@ -1,0 +1,129 @@
+{
+  "inputSha256": "4044fc35696e206334a087954c9e0bf1eecd18e13f13cdb7c2e8cb2e7eda759a",
+  "scope": "OCR only; no sign semantics or effective speed limit",
+  "versions": {
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.31.0",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "modelHashes": {
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+  },
+  "rows": [
+    {
+      "caseId": "case-001",
+      "sessionId": "20261016_073745",
+      "time": 750.0602555555555,
+      "imageSha256": "830dfe3c87ae4e457e0f40d57194cdd105a03e2b538f58dc853a368dd61fb853",
+      "cropPixels": [
+        234,
+        210,
+        257,
+        259
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "elapsedSeconds": 0.4693554999976186,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "elapsedSeconds": 0.4209365999995498,
+          "readings": [
+            {
+              "text": "车",
+              "score": 0.58022,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                22.75,
+                0.0
+              ],
+              [
+                22.75,
+                48.75
+              ],
+              [
+                0.0,
+                48.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "case-029",
+      "sessionId": "20261021_073437",
+      "time": 2112.8628444444444,
+      "imageSha256": "198f51bdbd6b9ec7bcae9c8609a5b0feaaa2fbd38939c33a5d98ca7676f40e5b",
+      "cropPixels": [
+        709,
+        283,
+        733,
+        339
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "elapsedSeconds": 0.20354959999531275,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "elapsedSeconds": 0.2850060000055237,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "case-050",
+      "sessionId": "20261020_202922",
+      "time": 1817.8624222222222,
+      "imageSha256": "77ed4d3092a3df830ccf67c1c6c5f82380ac92fdf4f1e259755a43c38c2b7a4b",
+      "cropPixels": [
+        950,
+        341,
+        989,
+        375
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "elapsedSeconds": 0.14040139999997336,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "elapsedSeconds": 0.09213209999870742,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    }
+  ]
+}

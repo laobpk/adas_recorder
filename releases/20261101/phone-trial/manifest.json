@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-01",
+  "files": [
+    {
+      "sha256": "3fad76b49507db009910f6dfff0a84879f3f9b905e7187a2717b4a81c301cb19",
+      "name": "ADASRecorder.apk",
+      "bytes": 97226057
+    },
+    {
+      "sha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+      "name": "yolop-640.onnx",
+      "bytes": 35902568
+    }
+  ],
+  "versionName": "0.3",
+  "runtime": "onnxruntime-android 1.23.2",
+  "versionCode": 3,
+  "package": "com.example.adasrecorder",
+  "featureRevision": "analysis-cadence-1-2-3s"
+}

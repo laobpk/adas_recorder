@@ -1,0 +1,446 @@
+{
+  "shapeSha256": "b50827fe55a3ddd82f94cb93b0f683d4397ac3e0c2ff83812367eedff248c27f",
+  "scope": "Development conjunction, not a validated sign type classifier",
+  "datasets": [
+    {
+      "ocr": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_day_sign_scan\\ocr\\results.json",
+      "ocrSha256": "e7eb10c9c3f4bb8239a4927ec3a4a2779384f24d878703d3bb4cc61acf70982a",
+      "rows": [
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "candidate-01",
+          "sessionId": "20261023_073854",
+          "time": 80.06428888888888,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": {
+            "caseId": "candidate-01",
+            "kind": "other_text_board",
+            "visibleNumber": null,
+            "applicability": "unknown",
+            "note": "Red roadside notice board, not a speed sign."
+          }
+        },
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 80,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "candidate-08",
+          "sessionId": "20261023_073854",
+          "time": 1750.0433777777778,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": {
+            "caseId": "candidate-08",
+            "kind": "speed_limit_sign",
+            "visibleNumber": 80,
+            "supplementaryText": "unresolved",
+            "applicability": "unknown",
+            "note": "Full original image inspected. Red-ring 80 visible; supplementary plate present but not transcribed. Does not establish current effective vehicle speed limit."
+          }
+        },
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 60,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "candidate-10",
+          "sessionId": "20261023_073854",
+          "time": 2030.0617777777777,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": {
+            "caseId": "candidate-10",
+            "kind": "speed_limit_sign",
+            "visibleNumber": 60,
+            "supplementaryText": "出口",
+            "applicability": "unknown",
+            "note": "Full original image inspected. Exit supplementary plate visible; do not generalize to every lane or main road."
+          }
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "candidate-11",
+          "sessionId": "20261023_073854",
+          "time": 2270.020233333333,
+          "typeCue": "unknown",
+          "assistantReview": {
+            "caseId": "candidate-11",
+            "kind": "vehicle_lamp",
+            "visibleNumber": null,
+            "applicability": "unknown",
+            "note": "Circular red tail lamp in contact sheet, not evidence of a traffic signal."
+          }
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "candidate-14",
+          "sessionId": "20261023_073854",
+          "time": 2370.0028666666667,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": {
+            "caseId": "candidate-14",
+            "kind": "other_road_sign",
+            "visibleNumber": null,
+            "applicability": "unknown",
+            "note": "Turn-prohibition symbol in contact sheet, not a speed digit sign."
+          }
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "candidate-19",
+          "sessionId": "20261023_073854",
+          "time": 2800.0622,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": {
+            "caseId": "candidate-19",
+            "kind": "stop_sign_candidate",
+            "visibleText": "停",
+            "visibleNumber": null,
+            "applicability": "unknown",
+            "note": "Octagonal sign with visible text; road applicability not assessed."
+          }
+        }
+      ]
+    },
+    {
+      "ocr": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_sign_ocr\\new\\results.json",
+      "ocrSha256": "f398a30db859a0dbaafd8170f310a6f8eac44d9c38c0127abafc499092aa67b3",
+      "rows": [
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "case-001",
+          "sessionId": "20261022_073907",
+          "time": 3001.2237777777777,
+          "typeCue": "unknown",
+          "assistantReview": {
+            "caseId": "case-001",
+            "kind": "traffic_light",
+            "visibleState": "unknown",
+            "applicability": "unknown",
+            "note": "Side-facing lamp housing; do not interpret dark appearance as red or off."
+          }
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "case-002",
+          "sessionId": "20261022_073907",
+          "time": 3005.2230777777777,
+          "typeCue": "unknown",
+          "assistantReview": {
+            "caseId": "case-002",
+            "kind": "traffic_light",
+            "visibleState": "unknown",
+            "applicability": "unknown",
+            "note": "Side-facing lamp housing; front illuminated aspect not reliably visible."
+          }
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "case-003",
+          "sessionId": "20261022_073907",
+          "time": 3010.222222222222,
+          "typeCue": "unknown",
+          "assistantReview": {
+            "caseId": "case-003",
+            "kind": "traffic_light",
+            "visibleState": "unknown",
+            "applicability": "unknown",
+            "note": "Side-facing lamp housing; vehicle lane applicability unconfirmed."
+          }
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "case-004",
+          "sessionId": "20261022_180717",
+          "time": 300.25916666666666,
+          "typeCue": "unknown",
+          "assistantReview": {
+            "caseId": "case-004",
+            "kind": "traffic_light",
+            "visibleState": "green",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "note": "Visible green glow; saturated center prevents reliable arrow/shape judgment."
+          }
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "case-005",
+          "sessionId": "20261022_180717",
+          "time": 300.85906666666665,
+          "typeCue": "unknown",
+          "assistantReview": {
+            "caseId": "case-005",
+            "kind": "traffic_light",
+            "visibleState": "green",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "note": "Visible green glow; not permission to proceed."
+          }
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "case-006",
+          "sessionId": "20261022_180717",
+          "time": 301.2589888888889,
+          "typeCue": "unknown",
+          "assistantReview": {
+            "caseId": "case-006",
+            "kind": "traffic_light",
+            "visibleState": "green",
+            "direction": "unknown",
+            "applicability": "unknown",
+            "note": "Visible green glow; saturated, no direction label."
+          }
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "case-007",
+          "sessionId": "20261020_202922",
+          "time": 1802.265111111111,
+          "typeCue": "unknown",
+          "assistantReview": {
+            "caseId": "case-007",
+            "kind": "road_sign",
+            "signType": "unknown",
+            "speedLimitKmh": null,
+            "applicability": "unknown",
+            "note": "Circular roadside signs, not a traffic light. Do not infer speed restriction from red ring or uncertain digits; weight/height/other restriction not ruled out."
+          }
+        }
+      ]
+    },
+    {
+      "ocr": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_sign_sequence\\limit80\\ocr\\results.json",
+      "ocrSha256": "ebe441feec9295d9272e15b56b1e9d14cfb26773fb53a7cde2a29704977d4743",
+      "rows": [
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 80,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-01-candidate-00",
+          "sessionId": "20261023_073854",
+          "time": 1749.5101444444444,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        },
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 80,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-02-candidate-01",
+          "sessionId": "20261023_073854",
+          "time": 1750.0433777777778,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        },
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 80,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-03-candidate-02",
+          "sessionId": "20261023_073854",
+          "time": 1750.5099666666667,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        }
+      ]
+    },
+    {
+      "ocr": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_sign_sequence\\limit60\\ocr\\results.json",
+      "ocrSha256": "6afdb972b2d21f7ffd673a8469ad8910eafec1d7307909022e603347f8d23436",
+      "rows": [
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-00-candidate-00",
+          "sessionId": "20261023_073854",
+          "time": 2029.0619555555556,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-01-candidate-01",
+          "sessionId": "20261023_073854",
+          "time": 2029.5285444444444,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        },
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 60,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-02-candidate-02",
+          "sessionId": "20261023_073854",
+          "time": 2030.0617777777777,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        },
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 60,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-03-candidate-03",
+          "sessionId": "20261023_073854",
+          "time": 2030.5283666666667,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        },
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 60,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-04-candidate-04",
+          "sessionId": "20261023_073854",
+          "time": 2031.061611111111,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        },
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 40,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-05-candidate-05",
+          "sessionId": "20261023_073854",
+          "time": 2031.5282,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        },
+        {
+          "evidenceCue": "red_ring_with_digits",
+          "integerReading": 40,
+          "readingReason": "single_value",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "frame-06-candidate-06",
+          "sessionId": "20261023_073854",
+          "time": 2032.0614333333333,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        }
+      ]
+    },
+    {
+      "ocr": "C:\\Users\\17998\\Documents\\ChatGPT\\New project 2\\adas-recorder\\reports\\20261024_sign_shapes\\ocr-tail-lamps\\results.json",
+      "ocrSha256": "62e33fa76abea08c50fc09c90d188624fdbf71e1b5ca9585e28ba1bd3a444219",
+      "rows": [
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "candidate-12",
+          "sessionId": "20261023_073854",
+          "time": 2330.0096444444443,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        },
+        {
+          "evidenceCue": "unknown",
+          "integerReading": null,
+          "readingReason": "insufficient",
+          "objectType": "unknown",
+          "effectiveSpeedLimitKmh": null,
+          "applicability": "unknown",
+          "caseId": "candidate-13",
+          "sessionId": "20261023_073854",
+          "time": 2330.0096444444443,
+          "typeCue": "red_ring_white_center",
+          "assistantReview": null
+        }
+      ]
+    }
+  ]
+}

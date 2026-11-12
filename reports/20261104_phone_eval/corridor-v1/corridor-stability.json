@@ -1,0 +1,248 @@
+{
+  "window": [
+    -0.133,
+    -0.067,
+    0.0,
+    0.067,
+    0.133
+  ],
+  "rows": 0.45,
+  "summary": {
+    "samples": 30,
+    "allValid": 19,
+    "stable": 9,
+    "stableOrFour": 1,
+    "unstable": 17
+  },
+  "samples": [
+    {
+      "sample": "1103am-01",
+      "validFrames": 4,
+      "leftSpread": 0.0402,
+      "rightSpread": 0.0312,
+      "widthSpread": 0.0676,
+      "stable": false
+    },
+    {
+      "sample": "1103am-02",
+      "validFrames": 5,
+      "leftSpread": 0.2169,
+      "rightSpread": 0.0809,
+      "widthSpread": 0.2277,
+      "stable": false
+    },
+    {
+      "sample": "1103am-03",
+      "validFrames": 5,
+      "leftSpread": 0.0052,
+      "rightSpread": 0.0688,
+      "widthSpread": 0.074,
+      "stable": false
+    },
+    {
+      "sample": "1103am-04",
+      "validFrames": 5,
+      "leftSpread": 0.0311,
+      "rightSpread": 0.0948,
+      "widthSpread": 0.0657,
+      "stable": false
+    },
+    {
+      "sample": "1103am-05",
+      "validFrames": 5,
+      "leftSpread": 0.0032,
+      "rightSpread": 0.0116,
+      "widthSpread": 0.013,
+      "stable": true
+    },
+    {
+      "sample": "1103am-06",
+      "validFrames": 4,
+      "leftSpread": 0.004,
+      "rightSpread": 0.0163,
+      "widthSpread": 0.0172,
+      "stable": true
+    },
+    {
+      "sample": "1103am-07",
+      "validFrames": 0,
+      "stable": false
+    },
+    {
+      "sample": "1103am-08",
+      "validFrames": 5,
+      "leftSpread": 0.1025,
+      "rightSpread": 0.0312,
+      "widthSpread": 0.0831,
+      "stable": false
+    },
+    {
+      "sample": "1103am-09",
+      "validFrames": 0,
+      "stable": false
+    },
+    {
+      "sample": "1103am-10",
+      "validFrames": 5,
+      "leftSpread": 0.0077,
+      "rightSpread": 0.0513,
+      "widthSpread": 0.0568,
+      "stable": false
+    },
+    {
+      "sample": "1104am-01",
+      "validFrames": 4,
+      "leftSpread": 0.0867,
+      "rightSpread": 0.081,
+      "widthSpread": 0.0553,
+      "stable": false
+    },
+    {
+      "sample": "1104am-02",
+      "validFrames": 5,
+      "leftSpread": 0.0076,
+      "rightSpread": 0.0164,
+      "widthSpread": 0.0191,
+      "stable": true
+    },
+    {
+      "sample": "1104am-03",
+      "validFrames": 5,
+      "leftSpread": 0.002,
+      "rightSpread": 0.0559,
+      "widthSpread": 0.0577,
+      "stable": false
+    },
+    {
+      "sample": "1104am-04",
+      "validFrames": 5,
+      "leftSpread": 0.0012,
+      "rightSpread": 0.0035,
+      "widthSpread": 0.0038,
+      "stable": true
+    },
+    {
+      "sample": "1104am-05",
+      "validFrames": 5,
+      "leftSpread": 0.0773,
+      "rightSpread": 0.0015,
+      "widthSpread": 0.0785,
+      "stable": false
+    },
+    {
+      "sample": "1104am-06",
+      "validFrames": 5,
+      "leftSpread": 0.021,
+      "rightSpread": 0.0042,
+      "widthSpread": 0.0218,
+      "stable": false
+    },
+    {
+      "sample": "1104am-07",
+      "validFrames": 5,
+      "leftSpread": 0.003,
+      "rightSpread": 0.0009,
+      "widthSpread": 0.0027,
+      "stable": true
+    },
+    {
+      "sample": "1104am-08",
+      "validFrames": 5,
+      "leftSpread": 0.1519,
+      "rightSpread": 0.1342,
+      "widthSpread": 0.0547,
+      "stable": false
+    },
+    {
+      "sample": "1103pm-01",
+      "validFrames": 5,
+      "leftSpread": 0.1148,
+      "rightSpread": 0.173,
+      "widthSpread": 0.0582,
+      "stable": false
+    },
+    {
+      "sample": "1103pm-02",
+      "validFrames": 4,
+      "leftSpread": 0.0133,
+      "rightSpread": 0.0307,
+      "widthSpread": 0.0261,
+      "stable": false
+    },
+    {
+      "sample": "1103pm-03",
+      "validFrames": 1,
+      "leftSpread": 0.0,
+      "rightSpread": 0.0,
+      "widthSpread": 0.0,
+      "stable": false
+    },
+    {
+      "sample": "1103pm-04",
+      "validFrames": 1,
+      "leftSpread": 0.0,
+      "rightSpread": 0.0,
+      "widthSpread": 0.0,
+      "stable": false
+    },
+    {
+      "sample": "1103pm-05",
+      "validFrames": 5,
+      "leftSpread": 0.0035,
+      "rightSpread": 0.0058,
+      "widthSpread": 0.0025,
+      "stable": true
+    },
+    {
+      "sample": "1103pm-06",
+      "validFrames": 5,
+      "leftSpread": 0.0054,
+      "rightSpread": 0.0055,
+      "widthSpread": 0.009,
+      "stable": true
+    },
+    {
+      "sample": "1103pm-07",
+      "validFrames": 5,
+      "leftSpread": 0.0077,
+      "rightSpread": 0.0063,
+      "widthSpread": 0.0132,
+      "stable": true
+    },
+    {
+      "sample": "1103pm-08",
+      "validFrames": 5,
+      "leftSpread": 0.0043,
+      "rightSpread": 0.099,
+      "widthSpread": 0.1015,
+      "stable": false
+    },
+    {
+      "sample": "1103pm-09",
+      "validFrames": 5,
+      "leftSpread": 0.0019,
+      "rightSpread": 0.0006,
+      "widthSpread": 0.002,
+      "stable": true
+    },
+    {
+      "sample": "1103pm-10",
+      "validFrames": 0,
+      "stable": false
+    },
+    {
+      "sample": "1103pm-11",
+      "validFrames": 4,
+      "leftSpread": 0.0155,
+      "rightSpread": 0.0729,
+      "widthSpread": 0.0777,
+      "stable": false
+    },
+    {
+      "sample": "1103pm-12",
+      "validFrames": 0,
+      "stable": false
+    }
+  ],
+  "rule": "at least 4 of 5 frames valid and boundary spread <=0.02 at y=0.65"
+}

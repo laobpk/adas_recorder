@@ -1,0 +1,14 @@
+test_commute_report_route (test_replay.ReplayTests.test_commute_report_route) ... ok
+test_extrema_and_gaps (test_replay.ReplayTests.test_extrema_and_gaps) ... ok
+test_gps_only_and_http (test_replay.ReplayTests.test_gps_only_and_http) ... ok
+test_lan_binding_and_host_guard (test_replay.ReplayTests.test_lan_binding_and_host_guard) ... ok
+test_nov6_real_session_http (test_replay.ReplayTests.test_nov6_real_session_http) ... ok
+test_ranges (test_replay.ReplayTests.test_ranges) ... ok
+test_real_sessions (test_replay.ReplayTests.test_real_sessions) ... skipped 'Local road-test recordings unavailable'
+test_live_and_closed_port (test_service_health.ServiceHealthTests.test_live_and_closed_port) ... ok
+test_refused_is_distinct_from_timeout (test_service_health.ServiceHealthTests.test_refused_is_distinct_from_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 8.806s
+
+OK (skipped=1)

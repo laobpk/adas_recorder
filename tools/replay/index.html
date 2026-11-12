@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ADAS · 录制回放</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><strong>ADAS <span>录制回放</span></strong><a href="/annotate.html">框级标注</a><a href="/commute-review/">11月6日通勤复核</a><span class="local">本地 · 原始录制只读</span></header>
+<div class="layout">
+<aside><h2>录制会话</h2><label>车辆<select id="vehicle"><option value="">全部车辆</option></select></label><label>安装位置<select id="mount"><option value="">全部安装位置</option></select></label><div id="sessions"></div></aside>
+<main>
+<div class="heading"><div><h1 id="title">正在读取会话…</h1><p id="profile"></p></div><span id="status" role="status"></span></div>
+<div class="primary"><section class="video-area"><video id="video" controls preload="metadata" playsinline></video><div id="no-video" hidden>此会话未录制视频</div></section><section class="route-area"><h2>GPS 轨迹 <small>相对位置 · 米</small></h2><canvas id="route" aria-label="GPS 相对轨迹"></canvas><p id="gps-state">等待数据</p></section></div>
+<section class="transport"><div class="time-row"><time id="elapsed">00:00.0</time><span id="wall">—</span><label>倍速<select id="rate"><option>0.5</option><option selected>1</option><option>1.5</option><option>2</option><option>4</option></select></label><span id="total">—</span></div><input id="seek" aria-label="回放时间" type="range" min="0" max="1" step="0.01" value="0"></section>
+<div class="metrics"><div>GPS 速度<strong id="speed">—</strong></div><div>定位精度<strong id="accuracy">—</strong></div><div>电池温度<strong id="temp">—</strong></div><div>剩余电量<strong id="battery">—</strong></div><div>屏幕状态<strong id="screen">—</strong></div></div>
+<section class="charts"><h2>速度 <small>km/h</small></h2><canvas id="speed-chart" aria-label="速度曲线，点击跳转"></canvas><h2>电池温度 <small>°C</small></h2><canvas id="temp-chart" aria-label="电池温度曲线，点击跳转"></canvas><div class="imu-head"><h2>IMU</h2><select id="imu-mode" aria-label="IMU 类型"><option value="accel">加速度 · m/s²</option><option value="gyro">角速度 · rad/s</option></select><span class="x">X</span><span class="y">Y</span><span class="z">Z</span><small>分桶极值预览</small></div><canvas id="imu-chart" aria-label="IMU 曲线，点击跳转"></canvas></section>
+<section class="gaps"><h2>采样间隔检查 <small id="summary"></small></h2><div id="gap-list"></div></section>
+<section class="installation"><details id="installation-panel"><summary>安装档案 <span id="installation-state">未建档 · 未标定</span></summary>
+<form id="installation-form"><fieldset id="installation-fields" disabled><div class="installation-grid">
+<label>车辆<select id="install-vehicle" required><option value="">选择车辆</option><option value="toyota_levin_hybrid">雷凌双擎</option><option value="lynkco_03">领克03</option></select></label>
+<label>安装位置 / 编号<input id="install-label" maxlength="80" required></label>
+<label>镜头离地高度（m）<input id="heightM" type="number" min="0.1" max="3" step="any" placeholder="未测量"></label>
+<label>距车身中线偏移（m，右正）<input id="offsetRightM" type="number" min="-2" max="2" step="any" placeholder="未测量"></label>
+<label>偏航角（°，向右为正）<input id="yawRightDeg" type="number" min="-180" max="180" step="any" placeholder="未测量"></label>
+<label>俯仰角（°，向下为正）<input id="pitchDownDeg" type="number" min="-90" max="90" step="any" placeholder="未测量"></label>
+<label>滚转角（°，沿镜头看向道路顺时针为正）<input id="rollClockwiseDeg" type="number" min="-180" max="180" step="any" placeholder="未测量"></label>
+<label>参考时刻<button type="button" id="set-reference">选取当前视频时刻</button><span id="reference-time">未选择</span></label>
+</div><label>安装状态 / 测量依据<textarea id="install-notes" rows="2" maxlength="2000"></textarea></label>
+<div class="installation-actions"><button type="submit" id="save-installation">保存新版本</button><span id="install-message" role="status"></span></div>
+</fieldset></form><h2>版本记录</h2><div id="installation-history"></div></details></section>
+<section class="installation"><details id="materials-panel"><summary>安装照片与内参标定 <span id="material-state">先保存安装档案</span></summary>
+<p><a href="/checkerboard.html" target="_blank" rel="noopener">9 × 6 标定板 · A4 横向</a></p><fieldset id="material-fields" disabled>
+<div class="installation-grid"><label>素材类别<select id="material-kind"><option value="mount">安装照片</option><option value="board">棋盘格标定图片</option></select></label><label>JPEG / PNG · 单张 ≤ 8 MB<input id="material-files" type="file" multiple accept="image/jpeg,image/png"></label><div class="upload-action"><button id="upload-material" type="button">归档所选图片</button></div></div>
+<p id="upload-status" role="status"></p><div id="material-gallery"></div>
+<form id="intrinsics-form"><div class="installation-grid">
+<label>横向内角点数<input id="board-columns" type="number" value="9" min="3" max="20" step="1" required></label>
+<label>纵向内角点数<input id="board-rows" type="number" value="6" min="3" max="20" step="1" required></label>
+<label>实测方格边长（mm）<input id="board-square" type="number" min="1" max="200" step="any" required></label>
+</div><label>镜头 / 分辨率 / 变焦及防抖配置<input id="camera-label" maxlength="160" required></label>
+<label class="confirmation"><input id="pipeline-confirmed" type="checkbox" required>所有标定图片来自同一镜头和相同拍摄配置，未缩放或裁剪</label>
+<div class="installation-actions"><button type="submit" id="solve-intrinsics">求解候选内参</button><span id="solve-status" role="status"></span></div></form>
+</fieldset><div id="intrinsics-results"></div></details></section>
+<p class="footnote">轨迹不含底图；采样间隔不等于已确认丢帧。未标定数据不用于车道偏移或车辆控制。</p>
+</main></div><script src="/app.js"></script><script src="/cone-replay.js"></script><script src="/installation.js"></script><script src="/materials.js"></script>
+<link rel="stylesheet" href="/perception.css"><script src="/perception.js"></script><script src="/signs.js"></script><link rel="stylesheet" href="/reviews.css"><script src="/reviews.js"></script></body></html>

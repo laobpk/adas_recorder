@@ -1,0 +1,15 @@
+{
+  "reviewedRun":"../20261024_tracking_replay/city-hybrid.json",
+  "review":"../20261024_background_review/source-01/review.json",
+  "thresholds":[0.35,0.4],
+  "labels":[
+    {"frameIndex":306,"objectIndex":6,"label":"not_motor_vehicle","reviewer":"assistant_visual_review","note":"Previously reviewed upright roadside shape, not empty-space truth."},
+    {"frameIndex":321,"objectIndex":2,"label":"not_motor_vehicle","reviewer":"assistant_visual_review","note":"Previously reviewed figure-like shape, possible person, not empty-space truth."}
+  ],
+  "cases":[
+    {"name":"city-night","dataset":"../20261024_selected_comparison_details/dataset.json","run":"../20261024_tracking_replay/city-hybrid.json"},
+    {"name":"highway-day","dataset":"../20261024_expanded_visible/day-results/dataset.json","run":"../20261022_yolop_audit/road-day.json"},
+    {"name":"highway-night","dataset":"../20261024_expanded_visible/night-results/dataset.json","run":"../20261022_yolop_audit/road-night.json"},
+    {"name":"small-visible-car","dataset":"counterexample-result/dataset.json","run":"../20261022_yolop_audit/road-day.json"}
+  ]
+}

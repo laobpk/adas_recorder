@@ -1,0 +1,11 @@
+{
+  "yolop-640.onnx": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+  "yolox.onnx": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "videoSource": {
+    "name": "camera.mp4",
+    "bytes": 877384711,
+    "sha256": "9c2a0bb782c51fa217913f53d60814432cd80cfd1570ae76f8d19bad5977b67d",
+    "mtimeNs": 1793443009000000000
+  },
+  "videoHashOrigin": "Existing complete recording-quality audit; temporal run verified source size/mtime signature"
+}

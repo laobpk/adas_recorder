@@ -1,0 +1,20 @@
+[
+  {
+    "session": "20261023_073854",
+    "durationSeconds": 3254.179544444444,
+    "videoBytes": 1220245907,
+    "videoMtimeNs": 1792715589000000000,
+    "status": "reserved_unreviewed",
+    "role": "new_session_candidate_validation",
+    "note": "Not confirmed to contain traffic lights; no accuracy label"
+  },
+  {
+    "session": "20261023_180335",
+    "durationSeconds": 2815.820455555556,
+    "videoBytes": 1055784550,
+    "videoMtimeNs": 1792752631000000000,
+    "status": "reserved_unreviewed",
+    "role": "new_session_candidate_validation",
+    "note": "Not confirmed to contain traffic lights; no accuracy label"
+  }
+]

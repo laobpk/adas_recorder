@@ -1,0 +1,451 @@
+{
+  "scope": "PC RGB model mask supporting mobile sparse-row candidate geometry; not equivalent to phone YUV inference, not truth or a filter",
+  "modelSha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+  "frames": [
+    {
+      "requested": 208,
+      "sourceSeconds": 208.511006827,
+      "rgbSha256": "fe12fda7a53abab3a73989a2d3ef43a570a2b4d7fe563f3027f2bd127e4f59a6",
+      "candidates": []
+    },
+    {
+      "requested": 210,
+      "sourceSeconds": 209.577489483,
+      "rgbSha256": "5dc5317d40f6228bff4dc90b18bd6462722de901a9fb06a8d466786d4a7b728c",
+      "candidates": [
+        {
+          "candidate": 0,
+          "line": {
+            "slope": 1.1600160193982998,
+            "intercept": -0.025459932026945742,
+            "yMin": 0.5388888888888889,
+            "yMax": 0.7,
+            "support": 5,
+            "maxResidual": 0.0007479525358475847,
+            "points": [
+              {
+                "row": 1,
+                "x": 0.5992187261581421,
+                "y": 0.5388888888888889
+              },
+              {
+                "row": 2,
+                "x": 0.6484375,
+                "y": 0.5805555555555556
+              },
+              {
+                "row": 3,
+                "x": 0.6929687559604645,
+                "y": 0.6194444444444445
+              },
+              {
+                "row": 4,
+                "x": 0.7421875,
+                "y": 0.6611111111111111
+              },
+              {
+                "row": 5,
+                "x": 0.7859375178813934,
+                "y": 0.7
+              }
+            ]
+          },
+          "support": {
+            "sampledRows": 58,
+            "supportedRows": 58,
+            "fraction": 1.0,
+            "longestUnsupportedRows": 0,
+            "maskHeight": 360,
+            "radiusPixels": 2
+          }
+        }
+      ]
+    },
+    {
+      "requested": 212,
+      "sourceSeconds": 211.643799588,
+      "rgbSha256": "dc81c9732b4d9c902e0c1d38e56fca38839058ba4c61d197d2577e66be48cf43",
+      "candidates": [
+        {
+          "candidate": 0,
+          "line": {
+            "slope": 1.799886295180615,
+            "intercept": -0.4376293772619184,
+            "yMin": 0.5,
+            "yMax": 0.6611111111111111,
+            "support": 4,
+            "maxResidual": 0.0008248051201285023,
+            "points": [
+              {
+                "row": 0,
+                "x": 0.46171875298023224,
+                "y": 0.5
+              },
+              {
+                "row": 1,
+                "x": 0.5328125059604645,
+                "y": 0.5388888888888889
+              },
+              {
+                "row": 3,
+                "x": 0.6781249940395355,
+                "y": 0.6194444444444445
+              },
+              {
+                "row": 4,
+                "x": 0.7515625059604645,
+                "y": 0.6611111111111111
+              }
+            ]
+          },
+          "support": {
+            "sampledRows": 59,
+            "supportedRows": 40,
+            "fraction": 0.6779661016949152,
+            "longestUnsupportedRows": 12,
+            "maskHeight": 360,
+            "radiusPixels": 2
+          }
+        }
+      ]
+    },
+    {
+      "requested": 335,
+      "sourceSeconds": 334.616551577,
+      "rgbSha256": "f201a9b84ef5566b603f7d5485a1d1ee8f852e95bf9dd0a5acf25191e34b8c93",
+      "candidates": [
+        {
+          "candidate": 0,
+          "line": {
+            "slope": 0.4772208943121193,
+            "intercept": 0.2544618723582741,
+            "yMin": 0.5,
+            "yMax": 0.6611111111111111,
+            "support": 5,
+            "maxResidual": 0.0006934277300873481,
+            "points": [
+              {
+                "row": 0,
+                "x": 0.4937499910593033,
+                "y": 0.5
+              },
+              {
+                "row": 1,
+                "x": 0.5109374821186066,
+                "y": 0.5388888888888889
+              },
+              {
+                "row": 2,
+                "x": 0.53125,
+                "y": 0.5805555555555556
+              },
+              {
+                "row": 3,
+                "x": 0.5499999821186066,
+                "y": 0.6194444444444445
+              },
+              {
+                "row": 4,
+                "x": 0.5703125,
+                "y": 0.6611111111111111
+              }
+            ]
+          },
+          "support": {
+            "sampledRows": 59,
+            "supportedRows": 59,
+            "fraction": 1.0,
+            "longestUnsupportedRows": 0,
+            "maskHeight": 360,
+            "radiusPixels": 2
+          }
+        },
+        {
+          "candidate": 1,
+          "line": {
+            "slope": -1.27613782848676,
+            "intercept": 1.083753686946042,
+            "yMin": 0.5,
+            "yMax": 0.6611111111111111,
+            "support": 5,
+            "maxResidual": 0.002632207685218102,
+            "points": [
+              {
+                "row": 0,
+                "x": 0.44453124701976776,
+                "y": 0.5
+              },
+              {
+                "row": 1,
+                "x": 0.3968750089406967,
+                "y": 0.5388888888888889
+              },
+              {
+                "row": 2,
+                "x": 0.3453124910593033,
+                "y": 0.5805555555555556
+              },
+              {
+                "row": 3,
+                "x": 0.2906249910593033,
+                "y": 0.6194444444444445
+              },
+              {
+                "row": 4,
+                "x": 0.24062499403953552,
+                "y": 0.6611111111111111
+              }
+            ]
+          },
+          "support": {
+            "sampledRows": 59,
+            "supportedRows": 59,
+            "fraction": 1.0,
+            "longestUnsupportedRows": 0,
+            "maskHeight": 360,
+            "radiusPixels": 2
+          }
+        },
+        {
+          "candidate": 2,
+          "line": {
+            "slope": -1.1632125598606091,
+            "intercept": 1.0125950829473722,
+            "yMin": 0.5,
+            "yMax": 0.6611111111111111,
+            "support": 4,
+            "maxResidual": 0.008026922031006967,
+            "points": [
+              {
+                "row": 0,
+                "x": 0.4273437559604645,
+                "y": 0.5
+              },
+              {
+                "row": 2,
+                "x": 0.3453124910593033,
+                "y": 0.5805555555555556
+              },
+              {
+                "row": 3,
+                "x": 0.2906249910593033,
+                "y": 0.6194444444444445
+              },
+              {
+                "row": 4,
+                "x": 0.24062499403953552,
+                "y": 0.6611111111111111
+              }
+            ]
+          },
+          "support": {
+            "sampledRows": 59,
+            "supportedRows": 56,
+            "fraction": 0.9491525423728814,
+            "longestUnsupportedRows": 3,
+            "maskHeight": 360,
+            "radiusPixels": 2
+          }
+        }
+      ]
+    },
+    {
+      "requested": 337,
+      "sourceSeconds": 336.684196253,
+      "rgbSha256": "183a4a41efacf2ed410ef65be642832bd5ce96ef5749f31b5879e2a2a6495eec",
+      "candidates": [
+        {
+          "candidate": 0,
+          "line": {
+            "slope": 0.5044792942023899,
+            "intercept": 0.25412074982587074,
+            "yMin": 0.5,
+            "yMax": 0.6611111111111111,
+            "support": 5,
+            "maxResidual": 0.0025551399963311128,
+            "points": [
+              {
+                "row": 0,
+                "x": 0.5070312321186066,
+                "y": 0.5
+              },
+              {
+                "row": 1,
+                "x": 0.5265624821186066,
+                "y": 0.5388888888888889
+              },
+              {
+                "row": 2,
+                "x": 0.5460937321186066,
+                "y": 0.5805555555555556
+              },
+              {
+                "row": 3,
+                "x": 0.5640625059604645,
+                "y": 0.6194444444444445
+              },
+              {
+                "row": 4,
+                "x": 0.58984375,
+                "y": 0.6611111111111111
+              }
+            ]
+          },
+          "support": {
+            "sampledRows": 59,
+            "supportedRows": 59,
+            "fraction": 1.0,
+            "longestUnsupportedRows": 0,
+            "maskHeight": 360,
+            "radiusPixels": 2
+          }
+        }
+      ]
+    },
+    {
+      "requested": 339,
+      "sourceSeconds": 338.750506357,
+      "rgbSha256": "4712daf780771257e3b297ea74794341a0cdd840e854f58abbb8bab0e2e2ca53",
+      "candidates": [
+        {
+          "candidate": 0,
+          "line": {
+            "slope": 0.5425095375670054,
+            "intercept": 0.24532760781289792,
+            "yMin": 0.5,
+            "yMax": 0.7,
+            "support": 6,
+            "maxResidual": 0.0009573765964006054,
+            "points": [
+              {
+                "row": 0,
+                "x": 0.515625,
+                "y": 0.5
+              },
+              {
+                "row": 1,
+                "x": 0.538281261920929,
+                "y": 0.5388888888888889
+              },
+              {
+                "row": 2,
+                "x": 0.5609374940395355,
+                "y": 0.5805555555555556
+              },
+              {
+                "row": 3,
+                "x": 0.5812499821186066,
+                "y": 0.6194444444444445
+              },
+              {
+                "row": 4,
+                "x": 0.6046874821186066,
+                "y": 0.6611111111111111
+              },
+              {
+                "row": 5,
+                "x": 0.624218761920929,
+                "y": 0.7
+              }
+            ]
+          },
+          "support": {
+            "sampledRows": 72,
+            "supportedRows": 72,
+            "fraction": 1.0,
+            "longestUnsupportedRows": 0,
+            "maskHeight": 360,
+            "radiusPixels": 2
+          }
+        },
+        {
+          "candidate": 1,
+          "line": {
+            "slope": -1.3324733838419147,
+            "intercept": 1.1256470614362177,
+            "yMin": 0.5,
+            "yMax": 0.6611111111111111,
+            "support": 5,
+            "maxResidual": 0.0007458775045074972,
+            "points": [
+              {
+                "row": 0,
+                "x": 0.46015624701976776,
+                "y": 0.5
+              },
+              {
+                "row": 1,
+                "x": 0.40703125298023224,
+                "y": 0.5388888888888889
+              },
+              {
+                "row": 2,
+                "x": 0.3515625,
+                "y": 0.5805555555555556
+              },
+              {
+                "row": 3,
+                "x": 0.29999999701976776,
+                "y": 0.6194444444444445
+              },
+              {
+                "row": 4,
+                "x": 0.24531249701976776,
+                "y": 0.6611111111111111
+              }
+            ]
+          },
+          "support": {
+            "sampledRows": 59,
+            "supportedRows": 59,
+            "fraction": 1.0,
+            "longestUnsupportedRows": 0,
+            "maskHeight": 360,
+            "radiusPixels": 2
+          }
+        },
+        {
+          "candidate": 2,
+          "line": {
+            "slope": 2.2373907268862054,
+            "intercept": -0.9434837179962181,
+            "yMin": 0.5388888888888889,
+            "yMax": 0.7,
+            "support": 4,
+            "maxResidual": 0.003883398446051345,
+            "points": [
+              {
+                "row": 1,
+                "x": 0.265625,
+                "y": 0.5388888888888889
+              },
+              {
+                "row": 2,
+                "x": 0.3515625,
+                "y": 0.5805555555555556
+              },
+              {
+                "row": 3,
+                "x": 0.44140625,
+                "y": 0.6194444444444445
+              },
+              {
+                "row": 5,
+                "x": 0.624218761920929,
+                "y": 0.7
+              }
+            ]
+          },
+          "support": {
+            "sampledRows": 58,
+            "supportedRows": 10,
+            "fraction": 0.1724137931034483,
+            "longestUnsupportedRows": 27,
+            "maskHeight": 360,
+            "radiusPixels": 2
+          }
+        }
+      ]
+    }
+  ]
+}

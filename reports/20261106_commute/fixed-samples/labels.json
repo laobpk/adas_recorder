@@ -1,0 +1,268 @@
+{
+  "session": "20261106_073531",
+  "scope": "fixed review sample selected from phone cone candidates; presence and category are context-labelled, not an accuracy measurement",
+  "selection": {
+    "left_construction": {
+      "start": 997.0,
+      "end": 1099.0,
+      "count": 3
+    },
+    "right_construction": {
+      "start": 1740.0,
+      "end": 1744.0,
+      "count": 2
+    },
+    "red_light": {
+      "start": 356.0,
+      "end": 404.0,
+      "count": 3
+    }
+  },
+  "samples": [
+    {
+      "id": "01-red_light",
+      "group": "red_light",
+      "sourceSeconds": 356.348766,
+      "ptsErrorMs": 0.001,
+      "rgbSha256": "064cc3c1c251501691816bcb8e212bfac728c21a06cb14201086af9ef19c87fd",
+      "boxes": [
+        {
+          "x1": 0.4875,
+          "y1": 0.2291,
+          "x2": 0.4986,
+          "y2": 0.2742,
+          "score": 0.637
+        },
+        {
+          "x1": 0.4994,
+          "y1": 0.2299,
+          "x2": 0.512,
+          "y2": 0.2739,
+          "score": 0.598
+        }
+      ],
+      "label": "false_positive_traffic_light",
+      "laneRelation": "none",
+      "notes": "两个候选落在红灯灯体上，不是锥桶；红灯误报的固定样本",
+      "laneRelationScope": "局部左右关系，不是“在本车道内”的判定"
+    },
+    {
+      "id": "02-red_light",
+      "group": "red_light",
+      "sourceSeconds": 381.411108,
+      "ptsErrorMs": 0.003,
+      "rgbSha256": "26900c3b2687ac20c516fc5202c026f0f356fbfc3f27e90506a0eb2272240c70",
+      "boxes": [
+        {
+          "x1": 0.5,
+          "y1": 0.2183,
+          "x2": 0.511,
+          "y2": 0.2594,
+          "score": 0.687
+        },
+        {
+          "x1": 0.4864,
+          "y1": 0.2178,
+          "x2": 0.4967,
+          "y2": 0.2608,
+          "score": 0.647
+        }
+      ],
+      "label": "false_positive_traffic_light",
+      "laneRelation": "none",
+      "notes": "同上，两个候选重叠在红灯上",
+      "laneRelationScope": "局部左右关系，不是“在本车道内”的判定"
+    },
+    {
+      "id": "03-red_light",
+      "group": "red_light",
+      "sourceSeconds": 403.271224,
+      "ptsErrorMs": 0.002,
+      "rgbSha256": "8f7e4ce0914579eadd9870c7dd37b33bc14099a9f7aa61ff33a8c21209966082",
+      "boxes": [
+        {
+          "x1": 0.4858,
+          "y1": 0.2142,
+          "x2": 0.4989,
+          "y2": 0.2629,
+          "score": 0.749
+        }
+      ],
+      "label": "false_positive_traffic_light",
+      "laneRelation": "none",
+      "notes": "一个候选落在红灯上",
+      "laneRelationScope": "局部左右关系，不是“在本车道内”的判定"
+    },
+    {
+      "id": "04-left_construction",
+      "group": "left_construction",
+      "sourceSeconds": 997.843174,
+      "ptsErrorMs": 0.004,
+      "rgbSha256": "08dd1d12d1c610fffa49762ecb41d1dfa7bbf4fbea1a7d578327259d1d9aae22",
+      "boxes": [
+        {
+          "x1": 0.2706,
+          "y1": 0.4782,
+          "x2": 0.2874,
+          "y2": 0.5444,
+          "score": 0.833
+        },
+        {
+          "x1": 0.1441,
+          "y1": 0.4833,
+          "x2": 0.1704,
+          "y2": 0.5905,
+          "score": 0.832
+        },
+        {
+          "x1": 0.3331,
+          "y1": 0.4792,
+          "x2": 0.3452,
+          "y2": 0.5224,
+          "score": 0.824
+        },
+        {
+          "x1": 0.3702,
+          "y1": 0.4789,
+          "x2": 0.3805,
+          "y2": 0.5135,
+          "score": 0.713
+        },
+        {
+          "x1": 0.4072,
+          "y1": 0.4747,
+          "x2": 0.4145,
+          "y2": 0.5001,
+          "score": 0.597
+        }
+      ],
+      "label": "cones_visible",
+      "laneRelation": "left_local",
+      "notes": "左侧封闭车道起点，5 个候选均落在红白锥桶上",
+      "laneRelationScope": "局部左右关系，不是“在本车道内”的判定"
+    },
+    {
+      "id": "05-left_construction",
+      "group": "left_construction",
+      "sourceSeconds": 1044.901976,
+      "ptsErrorMs": 0.002,
+      "rgbSha256": "1fdb4345702316a5ce58bd8e2a511217acdab37e9987e27b852484086ced12b6",
+      "boxes": [
+        {
+          "x1": 0.1261,
+          "y1": 0.5165,
+          "x2": 0.1717,
+          "y2": 0.6877,
+          "score": 0.862
+        },
+        {
+          "x1": 0.4061,
+          "y1": 0.484,
+          "x2": 0.417,
+          "y2": 0.5274,
+          "score": 0.715
+        }
+      ],
+      "label": "cones_visible",
+      "laneRelation": "left_local",
+      "notes": "近处 1 枚锥桶与远处 1 枚；近处置信度 0.86",
+      "laneRelationScope": "局部左右关系，不是“在本车道内”的判定"
+    },
+    {
+      "id": "06-left_construction",
+      "group": "left_construction",
+      "sourceSeconds": 1097.959487,
+      "ptsErrorMs": 0.002,
+      "rgbSha256": "5bccaefc04d01f8e26a1dcb0012d483512aece14aa38a811d749f5026acac223",
+      "boxes": [
+        {
+          "x1": 0.1783,
+          "y1": 0.4897,
+          "x2": 0.1928,
+          "y2": 0.5507,
+          "score": 0.716
+        },
+        {
+          "x1": 0.277,
+          "y1": 0.485,
+          "x2": 0.2862,
+          "y2": 0.5192,
+          "score": 0.627
+        },
+        {
+          "x1": 0.2586,
+          "y1": 0.4894,
+          "x2": 0.2696,
+          "y2": 0.5288,
+          "score": 0.552
+        }
+      ],
+      "label": "cones_visible",
+      "laneRelation": "left_local",
+      "notes": "红白警示柱/锥桶，含 120 限速牌旁两枚；类别介于锥桶与轮廓柱之间",
+      "laneRelationScope": "局部左右关系，不是“在本车道内”的判定"
+    },
+    {
+      "id": "07-right_construction",
+      "group": "right_construction",
+      "sourceSeconds": 1740.382136,
+      "ptsErrorMs": 0.003,
+      "rgbSha256": "e4b8d6fb8b178682619d193d3c02ed9d29d2730044758f2d4ad32780d25d7e33",
+      "boxes": [
+        {
+          "x1": 0.8193,
+          "y1": 0.4909,
+          "x2": 0.8298,
+          "y2": 0.5294,
+          "score": 0.786
+        },
+        {
+          "x1": 0.717,
+          "y1": 0.4846,
+          "x2": 0.7251,
+          "y2": 0.5134,
+          "score": 0.719
+        },
+        {
+          "x1": 0.6544,
+          "y1": 0.4788,
+          "x2": 0.6611,
+          "y2": 0.5022,
+          "score": 0.548
+        }
+      ],
+      "label": "cones_visible",
+      "laneRelation": "right_local",
+      "notes": "右侧路肩三枚锥桶",
+      "laneRelationScope": "局部左右关系，不是“在本车道内”的判定"
+    },
+    {
+      "id": "08-right_construction",
+      "group": "right_construction",
+      "sourceSeconds": 1743.448274,
+      "ptsErrorMs": 0.004,
+      "rgbSha256": "4831f269d136ebded5c415154e55224f1abc10dfb46c909053b74710b0a894d8",
+      "boxes": [
+        {
+          "x1": 0.7641,
+          "y1": 0.4945,
+          "x2": 0.7749,
+          "y2": 0.5337,
+          "score": 0.802
+        },
+        {
+          "x1": 0.665,
+          "y1": 0.4864,
+          "x2": 0.6722,
+          "y2": 0.5126,
+          "score": 0.571
+        }
+      ],
+      "label": "cones_visible",
+      "laneRelation": "right_local",
+      "notes": "施工箭头车后方两枚锥桶",
+      "laneRelationScope": "局部左右关系，不是“在本车道内”的判定"
+    }
+  ],
+  "labelsBy": "2026-11-06 视觉复核（逐张叠图检查），非模型准确率"
+}

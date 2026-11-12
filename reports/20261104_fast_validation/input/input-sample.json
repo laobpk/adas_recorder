@@ -1,0 +1,26 @@
+{
+  "width": 640,
+  "height": 360,
+  "sensorTimestampNs": 60619731288608,
+  "receivedNs": 60619797359102,
+  "planes": [
+    {
+      "rowStride": 640,
+      "pixelStride": 1,
+      "position": 0,
+      "bytes": 230400
+    },
+    {
+      "rowStride": 640,
+      "pixelStride": 2,
+      "position": 0,
+      "bytes": 115199
+    },
+    {
+      "rowStride": 640,
+      "pixelStride": 2,
+      "position": 0,
+      "bytes": 115199
+    }
+  ]
+}

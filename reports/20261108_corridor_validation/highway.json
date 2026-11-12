@@ -1,0 +1,139 @@
+{
+  "label": "highway",
+  "window": [
+    600.0,
+    780.0
+  ],
+  "frames": 180,
+  "status": {
+    "unknown": 64,
+    "near": 38,
+    "partial": 64,
+    "clear": 14
+  },
+  "reasons": {
+    "left:line_not_near_boundary": 63,
+    "right:line_not_near_boundary": 42,
+    "left:ok": 76,
+    "right:too_few_rows": 7,
+    "left:mixed_lines": 37,
+    "right:ok": 68,
+    "right:mixed_lines": 62,
+    "left:too_few_rows": 3,
+    "left:no_line": 1,
+    "right:no_line": 1
+  },
+  "events": [
+    {
+      "side": "right",
+      "start": 639.061,
+      "end": 642.059,
+      "frames": 4,
+      "minDistancePx": -26.0,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 664.056,
+      "end": 666.056,
+      "frames": 3,
+      "minDistancePx": -1.8,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 673.054,
+      "end": 674.054,
+      "frames": 2,
+      "minDistancePx": 20.1,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 680.053,
+      "end": 681.053,
+      "frames": 2,
+      "minDistancePx": 24.2,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 684.053,
+      "end": 687.052,
+      "frames": 4,
+      "minDistancePx": 2.7,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 700.05,
+      "end": 701.049,
+      "frames": 2,
+      "minDistancePx": 12.9,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 718.046,
+      "end": 720.046,
+      "frames": 3,
+      "minDistancePx": 14.1,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 758.038,
+      "end": 761.038,
+      "frames": 4,
+      "minDistancePx": 0.9,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 765.038,
+      "end": 766.038,
+      "frames": 2,
+      "minDistancePx": 15.5,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    },
+    {
+      "side": "right",
+      "start": 771.036,
+      "end": 772.036,
+      "frames": 2,
+      "minDistancePx": -34.0,
+      "crossedFrames": 0,
+      "containsCrossed": false,
+      "maxConsecutiveCrossed": 0,
+      "severity": "near"
+    }
+  ],
+  "eventCount": 10
+}

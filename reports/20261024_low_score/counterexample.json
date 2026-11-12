@@ -1,0 +1,6 @@
+{
+  "review":"day/audit.json",
+  "reviewer":"assistant_visual_review",
+  "note":"Small visible sedan between left SUV and right truck, manually boxed on raw image. Selected after seeing candidate output; development counterexample, not independent validation.",
+  "samples":[{"frameIndex":43,"visibility":"visible","pixelBoxes":[[581,382,597,397]]}]
+}

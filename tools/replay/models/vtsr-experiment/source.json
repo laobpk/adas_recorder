@@ -1,0 +1,12 @@
+{
+  "repository": "https://huggingface.co/liamxdev/vtsr",
+  "revision": "550d5844685059befd78909414baa33202700c87",
+  "filename": "vtsr_int8.onnx",
+  "bytes": 3367466,
+  "sha256": "08586b55e8761ba257035a4c1fcd12aeec5ae5206eb737f4fe16029e64c01854",
+  "licenseDeclaredByPublisher": "AGPL-3.0",
+  "datasetDeclaredByPublisher": "Vietnam Traffic Sign Dataset v3; CC BY 4.0",
+  "scope": "Local cross-domain research candidate, not bundled into APK or production replay",
+  "runtime": "Existing .venv-signs ONNX Runtime 1.31.0 CPU; 1.20.1 cannot initialize ConvInteger node",
+  "mapping": "Read class indices from embedded ONNX metadata; label-mapping.json provides publisher descriptions"
+}

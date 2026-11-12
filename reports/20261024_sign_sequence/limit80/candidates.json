@@ -1,0 +1,71 @@
+{
+  "inputSha256": "0d55fe3c5b155236076d90d2beeff7801346502f365b2f2ea1825c386ec5254a",
+  "sourceSignature": {
+    "videoBytes": 1220245907,
+    "videoMtimeNs": 1792715589000000000,
+    "metadataSha256": "636e35a07916d0df6d17f68a0a450371c8603dac1e9a094d6284b93038d5f7dc"
+  },
+  "scope": "Red-shape candidates in selected window only",
+  "cases": [
+    {
+      "id": "frame-01-candidate-00",
+      "sessionId": "20261023_073854",
+      "time": 1749.5101444444444,
+      "box": [
+        0.5140625,
+        0.49722222222222223,
+        0.5328125,
+        0.5277777777777778
+      ],
+      "frame": {
+        "index": 1,
+        "requestedTime": 1749.5,
+        "actualTime": 1749.5101444444444,
+        "image": "frame-01.png",
+        "imageSha256": "3e37584aa717c4d0d4f161be74c92d6ae2fffe7fd71c98350e88c7e57cf6afd3"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "frame-02-candidate-01",
+      "sessionId": "20261023_073854",
+      "time": 1750.0433777777778,
+      "box": [
+        0.5578125,
+        0.475,
+        0.58125,
+        0.5166666666666667
+      ],
+      "frame": {
+        "index": 2,
+        "requestedTime": 1750.0,
+        "actualTime": 1750.0433777777778,
+        "image": "frame-02.png",
+        "imageSha256": "6629ad73d336e4adf2446dff299724fcdc37f29e6d61b8db32bf7ab40c124093"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "frame-03-candidate-02",
+      "sessionId": "20261023_073854",
+      "time": 1750.5099666666667,
+      "box": [
+        0.6390625,
+        0.4305555555555556,
+        0.675,
+        0.49444444444444446
+      ],
+      "frame": {
+        "index": 3,
+        "requestedTime": 1750.5,
+        "actualTime": 1750.5099666666667,
+        "image": "frame-03.png",
+        "imageSha256": "4b431c794bde1f7f67da68cabbe0dc2caefcfeed5ba2059b2da32207a5a4f670"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    }
+  ]
+}

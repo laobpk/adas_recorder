@@ -1,0 +1,190 @@
+{
+  "v2": {
+    "drawnSides": 10,
+    "acceptedDrawnSides": 10,
+    "medianAbsPx": 120.2,
+    "maxAbsPx": 443.0,
+    "rows": [
+      {
+        "sample": "1103am-01",
+        "side": "left",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -45.8,
+          "0.8": 80.8
+        }
+      },
+      {
+        "sample": "1103am-01",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": 19.1,
+          "0.8": -151.7
+        }
+      },
+      {
+        "sample": "1103am-03",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -104.4,
+          "0.8": -284.7
+        }
+      },
+      {
+        "sample": "1103pm-08",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -41.9,
+          "0.8": -195.2
+        }
+      },
+      {
+        "sample": "1103am-04",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -132.7,
+          "0.8": -443.0
+        }
+      },
+      {
+        "sample": "1103am-08",
+        "side": "left",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": 120.2,
+          "0.8": 369.0
+        }
+      },
+      {
+        "sample": "1103am-08",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -50.3,
+          "0.8": -221.5
+        }
+      },
+      {
+        "sample": "1103am-10",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -100.9,
+          "0.8": -282.0
+        }
+      },
+      {
+        "sample": "1104am-02",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": 0.9,
+          "0.8": -226.1
+        }
+      },
+      {
+        "sample": "1104am-05",
+        "side": "left",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -64.3,
+          "0.8": -117.9
+        }
+      }
+    ]
+  },
+  "v3": {
+    "drawnSides": 10,
+    "acceptedDrawnSides": 8,
+    "medianAbsPx": 130.9,
+    "maxAbsPx": 505.3,
+    "rows": [
+      {
+        "sample": "1103am-01",
+        "side": "left",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": 0.4,
+          "0.8": 58.4
+        }
+      },
+      {
+        "sample": "1103am-01",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": 272.5,
+          "0.8": 505.3
+        }
+      },
+      {
+        "sample": "1103am-03",
+        "side": "right",
+        "accepted": false
+      },
+      {
+        "sample": "1103pm-08",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": 355.5,
+          "0.8": 304.3
+        }
+      },
+      {
+        "sample": "1103am-04",
+        "side": "right",
+        "accepted": false
+      },
+      {
+        "sample": "1103am-08",
+        "side": "left",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": 7.5,
+          "0.8": 4.9
+        }
+      },
+      {
+        "sample": "1103am-08",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -23.3,
+          "0.8": -204.2
+        }
+      },
+      {
+        "sample": "1103am-10",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -111.0,
+          "0.8": -334.8
+        }
+      },
+      {
+        "sample": "1104am-02",
+        "side": "right",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": 12.9,
+          "0.8": -195.4
+        }
+      },
+      {
+        "sample": "1104am-05",
+        "side": "left",
+        "accepted": true,
+        "deltaPx": {
+          "0.62": -65.3,
+          "0.8": -130.9
+        }
+      }
+    ]
+  }
+}

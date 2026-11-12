@@ -1,0 +1,272 @@
+[
+  {
+    "runId": "182ae50c-fc26-4860-b0b2-817c2837bace",
+    "scope": "selected_visible_motor_vehicles",
+    "iouThreshold": 0.3,
+    "selectedTargets": 6,
+    "matched": 6,
+    "unmatched": 0,
+    "selectedTargetMatchRate": 1.0,
+    "precision": null,
+    "falsePositives": null,
+    "limitation": "Selected development samples only; not full-scene recall, miss duration or safety accuracy",
+    "rows": [
+      {
+        "time": 2125.4606777777776,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.8966429322817252,
+          0.7936750365720862
+        ]
+      },
+      {
+        "time": 2126.0606666666667,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.9074634577440661,
+          0.8815015934022244
+        ]
+      },
+      {
+        "time": 2126.4606222222224,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.8742004480034351,
+          0.8067630301995797
+        ]
+      }
+    ],
+    "inputSha256": "8085599aeb30d189ba7613904f23ff588edd6e8bec407233c3911e421c88121a"
+  },
+  {
+    "runId": "182ae50c-fc26-4860-b0b2-817c2837bace",
+    "scope": "selected_visible_motor_vehicles",
+    "iouThreshold": 0.5,
+    "selectedTargets": 6,
+    "matched": 6,
+    "unmatched": 0,
+    "selectedTargetMatchRate": 1.0,
+    "precision": null,
+    "falsePositives": null,
+    "limitation": "Selected development samples only; not full-scene recall, miss duration or safety accuracy",
+    "rows": [
+      {
+        "time": 2125.4606777777776,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.8966429322817252,
+          0.7936750365720862
+        ]
+      },
+      {
+        "time": 2126.0606666666667,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.9074634577440661,
+          0.8815015934022244
+        ]
+      },
+      {
+        "time": 2126.4606222222224,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.8742004480034351,
+          0.8067630301995797
+        ]
+      }
+    ],
+    "inputSha256": "8085599aeb30d189ba7613904f23ff588edd6e8bec407233c3911e421c88121a"
+  },
+  {
+    "runId": "182ae50c-fc26-4860-b0b2-817c2837bace",
+    "scope": "selected_visible_motor_vehicles",
+    "iouThreshold": 0.7,
+    "selectedTargets": 6,
+    "matched": 6,
+    "unmatched": 0,
+    "selectedTargetMatchRate": 1.0,
+    "precision": null,
+    "falsePositives": null,
+    "limitation": "Selected development samples only; not full-scene recall, miss duration or safety accuracy",
+    "rows": [
+      {
+        "time": 2125.4606777777776,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.8966429322817252,
+          0.7936750365720862
+        ]
+      },
+      {
+        "time": 2126.0606666666667,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.9074634577440661,
+          0.8815015934022244
+        ]
+      },
+      {
+        "time": 2126.4606222222224,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.8742004480034351,
+          0.8067630301995797
+        ]
+      }
+    ],
+    "inputSha256": "8085599aeb30d189ba7613904f23ff588edd6e8bec407233c3911e421c88121a"
+  },
+  {
+    "runId": "50a3eb4b-7a18-4b67-85c0-74a6bac91cc7",
+    "scope": "selected_visible_motor_vehicles",
+    "iouThreshold": 0.3,
+    "selectedTargets": 6,
+    "matched": 5,
+    "unmatched": 1,
+    "selectedTargetMatchRate": 0.8333333333333334,
+    "precision": null,
+    "falsePositives": null,
+    "limitation": "Selected development samples only; not full-scene recall, miss duration or safety accuracy",
+    "rows": [
+      {
+        "time": 2125.4606777777776,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.9401090274855614,
+          0.739444162559998
+        ]
+      },
+      {
+        "time": 2126.0606666666667,
+        "selectedTargets": 2,
+        "matched": 1,
+        "unmatched": 1,
+        "bestIouPerTarget": [
+          0.9401510495614496,
+          0.23113917318424068
+        ]
+      },
+      {
+        "time": 2126.4606222222224,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.988467035800883,
+          0.6815065913806457
+        ]
+      }
+    ],
+    "inputSha256": "37489e93b771b4e81349bcd5276177a046db3a8a76c5a0bdeeba4ab26900d3ff"
+  },
+  {
+    "runId": "50a3eb4b-7a18-4b67-85c0-74a6bac91cc7",
+    "scope": "selected_visible_motor_vehicles",
+    "iouThreshold": 0.5,
+    "selectedTargets": 6,
+    "matched": 5,
+    "unmatched": 1,
+    "selectedTargetMatchRate": 0.8333333333333334,
+    "precision": null,
+    "falsePositives": null,
+    "limitation": "Selected development samples only; not full-scene recall, miss duration or safety accuracy",
+    "rows": [
+      {
+        "time": 2125.4606777777776,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.9401090274855614,
+          0.739444162559998
+        ]
+      },
+      {
+        "time": 2126.0606666666667,
+        "selectedTargets": 2,
+        "matched": 1,
+        "unmatched": 1,
+        "bestIouPerTarget": [
+          0.9401510495614496,
+          0.23113917318424068
+        ]
+      },
+      {
+        "time": 2126.4606222222224,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.988467035800883,
+          0.6815065913806457
+        ]
+      }
+    ],
+    "inputSha256": "37489e93b771b4e81349bcd5276177a046db3a8a76c5a0bdeeba4ab26900d3ff"
+  },
+  {
+    "runId": "50a3eb4b-7a18-4b67-85c0-74a6bac91cc7",
+    "scope": "selected_visible_motor_vehicles",
+    "iouThreshold": 0.7,
+    "selectedTargets": 6,
+    "matched": 4,
+    "unmatched": 2,
+    "selectedTargetMatchRate": 0.6666666666666666,
+    "precision": null,
+    "falsePositives": null,
+    "limitation": "Selected development samples only; not full-scene recall, miss duration or safety accuracy",
+    "rows": [
+      {
+        "time": 2125.4606777777776,
+        "selectedTargets": 2,
+        "matched": 2,
+        "unmatched": 0,
+        "bestIouPerTarget": [
+          0.9401090274855614,
+          0.739444162559998
+        ]
+      },
+      {
+        "time": 2126.0606666666667,
+        "selectedTargets": 2,
+        "matched": 1,
+        "unmatched": 1,
+        "bestIouPerTarget": [
+          0.9401510495614496,
+          0.23113917318424068
+        ]
+      },
+      {
+        "time": 2126.4606222222224,
+        "selectedTargets": 2,
+        "matched": 1,
+        "unmatched": 1,
+        "bestIouPerTarget": [
+          0.988467035800883,
+          0.6815065913806457
+        ]
+      }
+    ],
+    "inputSha256": "37489e93b771b4e81349bcd5276177a046db3a8a76c5a0bdeeba4ab26900d3ff"
+  }
+]

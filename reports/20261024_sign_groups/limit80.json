@@ -1,0 +1,480 @@
+{
+  "policy": {
+    "maxGapSeconds": 0.8,
+    "minimumScore": 0.85,
+    "minimumFrames": 2,
+    "maxSizeRatio": 3.0,
+    "maxCenterDiagonals": 2.0
+  },
+  "groups": [
+    {
+      "groupId": 0,
+      "sessionId": "20261023_073854",
+      "value": 80,
+      "firstSeen": 1749.5101444444444,
+      "observations": [
+        {
+          "sessionId": "20261023_073854",
+          "caseId": "frame-01-candidate-00",
+          "time": 1749.5101444444444,
+          "box": [
+            0.5140625,
+            0.49722222222222223,
+            0.5328125,
+            0.5277777777777778
+          ],
+          "value": 80,
+          "reason": "single_value",
+          "mainEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.48153150000143796,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99916,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    23.25,
+                    0.0
+                  ],
+                  [
+                    23.25,
+                    21.3125
+                  ],
+                  [
+                    0.0,
+                    21.3125
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.21958720000111498,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99792,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    23.75,
+                    0.0
+                  ],
+                  [
+                    23.75,
+                    21.75
+                  ],
+                  [
+                    0.0,
+                    21.75
+                  ]
+                ]
+              ]
+            }
+          ],
+          "supplementEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.414655299995502,
+              "readings": [],
+              "textBoxesCropPixels": null
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.374793300004967,
+              "readings": [
+                {
+                  "text": "01",
+                  "score": 0.58234,
+                  "integerReading": 1,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    23.75,
+                    0.0
+                  ],
+                  [
+                    23.75,
+                    43.75
+                  ],
+                  [
+                    0.0,
+                    43.75
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "sessionId": "20261023_073854",
+          "caseId": "frame-02-candidate-01",
+          "time": 1750.0433777777778,
+          "box": [
+            0.5578125,
+            0.475,
+            0.58125,
+            0.5166666666666667
+          ],
+          "value": 80,
+          "reason": "single_value",
+          "mainEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.21773669999674894,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99926,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    29.0,
+                    0.0
+                  ],
+                  [
+                    29.0,
+                    30.0
+                  ],
+                  [
+                    0.0,
+                    30.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.12567180000041844,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99878,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    29.75,
+                    0.0
+                  ],
+                  [
+                    29.75,
+                    30.75
+                  ],
+                  [
+                    0.0,
+                    30.75
+                  ]
+                ]
+              ]
+            }
+          ],
+          "supplementEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.2602513000019826,
+              "readings": [
+                {
+                  "text": "18",
+                  "score": 0.71508,
+                  "integerReading": 18,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    29.0,
+                    0.0
+                  ],
+                  [
+                    29.0,
+                    61.0
+                  ],
+                  [
+                    0.0,
+                    61.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.22448979999899166,
+              "readings": [
+                {
+                  "text": "18",
+                  "score": 0.73508,
+                  "integerReading": 18,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    29.75,
+                    0.0
+                  ],
+                  [
+                    29.75,
+                    61.75
+                  ],
+                  [
+                    0.0,
+                    61.75
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "sessionId": "20261023_073854",
+          "caseId": "frame-03-candidate-02",
+          "time": 1750.5099666666667,
+          "box": [
+            0.6390625,
+            0.4305555555555556,
+            0.675,
+            0.49444444444444446
+          ],
+          "value": 80,
+          "reason": "single_value",
+          "mainEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.10552889999962645,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99688,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    45.0,
+                    0.0
+                  ],
+                  [
+                    45.0,
+                    41.0
+                  ],
+                  [
+                    0.0,
+                    42.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.14942270000028657,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99434,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    45.75,
+                    0.0
+                  ],
+                  [
+                    45.75,
+                    42.5
+                  ],
+                  [
+                    0.0,
+                    42.0
+                  ]
+                ]
+              ]
+            }
+          ],
+          "supplementEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.20140130000072531,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.99782,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    45.0,
+                    0.0
+                  ],
+                  [
+                    45.0,
+                    40.0
+                  ],
+                  [
+                    0.0,
+                    43.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.19588750000548316,
+              "readings": [
+                {
+                  "text": "80",
+                  "score": 0.9945,
+                  "integerReading": 80,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    45.75,
+                    0.0
+                  ],
+                  [
+                    45.75,
+                    42.0
+                  ],
+                  [
+                    0.0,
+                    42.75
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "closed": false,
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null,
+      "lastSeen": 1750.5099666666667,
+      "lastBox": [
+        0.6390625,
+        0.4305555555555556,
+        0.675,
+        0.49444444444444446
+      ],
+      "expiresAt": 1751.3099666666667
+    }
+  ],
+  "unresolved": [],
+  "scope": "Geometric reading groups only; no sign identity guarantee, traffic regulation lifetime or lane applicability",
+  "inputHashes": [
+    "2ffb487e41a5ef0c030f405715aacf29eee88ae957d68dc60bf81990b84df535",
+    "ebe441feec9295d9272e15b56b1e9d14cfb26773fb53a7cde2a29704977d4743",
+    "06259266ee391fe1b151ca7a0960a880b26d1761b55caa0268be2ea0111693d4"
+  ]
+}

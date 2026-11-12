@@ -1,0 +1,102 @@
+{
+  "session": "20261031_175639",
+  "sampling": "30..1680 seconds, every 30 seconds; actual PTS recorded",
+  "threshold": 0.25,
+  "model": "YOLOX existing generic detector, not phone YOLOP output",
+  "modelSha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "windows": [
+    {
+      "start": 200,
+      "end": 250,
+      "purpose": "城市路口：信号灯/商铺发光背景"
+    },
+    {
+      "start": 350,
+      "end": 400,
+      "purpose": "高架下路口：前车尾灯与信号灯"
+    },
+    {
+      "start": 440,
+      "end": 490,
+      "purpose": "公交LED与路口灯"
+    },
+    {
+      "start": 590,
+      "end": 640,
+      "purpose": "匝道箭头/道路边界"
+    },
+    {
+      "start": 780,
+      "end": 930,
+      "purpose": "拥堵/大车遮挡"
+    },
+    {
+      "start": 1540,
+      "end": 1570,
+      "purpose": "顶部指路牌"
+    },
+    {
+      "start": 1635,
+      "end": 1665,
+      "purpose": "道路电子显示牌"
+    }
+  ],
+  "imageSha256": {
+    "frame-0030.jpg": "8da08a9385f9e7367b3e39cf075ba2a92f939a3779c3c8bdbfe3b7ac6a498540",
+    "frame-0060.jpg": "75e18a972a0909628856a212a8466388e989cfe9507bfd37ac2c5685e7125eb7",
+    "frame-0090.jpg": "ac548f06f83933a983e4b01dfa8662643521b884f2f70e86e23c5a4134cc0cd4",
+    "frame-0120.jpg": "b5a2bd1c962f97371aa7baef06b74e3c96554282e36dd984be3d46dbcf64b5a3",
+    "frame-0150.jpg": "89479a67f45ab82c898379c339fce034f756d12a503ef3a8dff01f5e717a7323",
+    "frame-0180.jpg": "09f1d6253547bce15f0f57907dd29f287d520099beecf836068ffa7751aec0de",
+    "frame-0210.jpg": "cfd1b1a5d5137c7e67d46effaf1d8c35d910717a642ce4f6935d3e441db3a88b",
+    "frame-0240.jpg": "c6a3ff478f38ece855a8755181c2f0166357674d2c00ac1bc33774f2ffd9ee5d",
+    "frame-0270.jpg": "e091f4bc79f449ca1aefa93660af40af3d2b78c59824adde0326c0d8722309c2",
+    "frame-0300.jpg": "da2697ccffb920ad6f6e188ab0e8fbbf98341a7f3a8cc0bac017518354b00b57",
+    "frame-0330.jpg": "872b2e50bf48a6527082e95ee164fb955e28d70bb1bf302b072cc651d6bf4627",
+    "frame-0360.jpg": "80fd6cbb2d440cb0c446365bc24b37c3f248b8034dc662532c0cf4a43f7bfb89",
+    "frame-0390.jpg": "c15ddfe4e1068134dcc86d0c44f2c858856d7237b1e29b8045e938067829357d",
+    "frame-0420.jpg": "ee435bd77eb17fc9a69420c6fc4e1163118030273281e97126556fd16a1f3670",
+    "frame-0450.jpg": "6b2a8789e6f59647ae5fde9d7264cb59f18e659b0edfcc8224a34e7978a7f90b",
+    "frame-0480.jpg": "24f7215b918c422f2d3a0bdf2aaa8e7b06d492e21a7606612d7864e8d4634170",
+    "frame-0510.jpg": "25b64316b7f4f5ed61c098762a475e92ef925895fa2bc041b841f82e0ee21113",
+    "frame-0540.jpg": "822bee79fce48659df26ab3bbdf0ca759a1566d51756c285125805ef2580244d",
+    "frame-0570.jpg": "ba3b0ac4ee29b3f60bb0f409cec412f44a28b8064e1e4e8f710b47cd5b389865",
+    "frame-0600.jpg": "59425d60220cd200308bd581cd524f26574e5c45bfc90af64c6fb24fffa85f72",
+    "frame-0630.jpg": "25b107afa69566c30699550248f53a1351545c73e181ed7182b403d86937dcec",
+    "frame-0660.jpg": "4746bbb58d922578c7dd3cfb23a747586a61f931a88adb91a39cd7831ce1bc9e",
+    "frame-0690.jpg": "58ce1e5d614416ff8a6b88c7a38c74fdc92209345718a659ce4afd89ec23a136",
+    "frame-0720.jpg": "3ffc31c79c6cb8d3f00f06561641651a46e480a2884db3cb100e0bce0ae41cf5",
+    "frame-0750.jpg": "5225c8510421d476d0f03f430869ed2b21fe400e96dfe13f316516335069e5ee",
+    "frame-0780.jpg": "0fc1a9675533de81c398cf756c9881ac72c58c686390e9c020c93723e97d033b",
+    "frame-0810.jpg": "b891ec74284c6f3732f4111ddc50759b44768e219b5bfdcf0b036d331f8dd8c7",
+    "frame-0840.jpg": "298fac709f4d8ce904c16e88a975086dd7db0b4b364a03a3cc07d8109f0955a7",
+    "frame-0870.jpg": "c7e1c1fa9422e9b398e29d57b9c67c2aece50a06bc99f1b6f8c6addbb0278912",
+    "frame-0900.jpg": "c646eb331ed13d617c472ed7c5ad465a6458eab184d00803afa29ba65bc0b183",
+    "frame-0930.jpg": "cd97ccb790e662d7141468a6dd66b98ea4a2c84f7863e40257907aaff173f1d9",
+    "frame-0960.jpg": "5d3ba4f61e4d01bc0f387a60e0d72789e50f4f0d09c0980286c8fb28d4d06a4b",
+    "frame-0990.jpg": "4ade8cf5ee6c487c9299f6b601b5b90323d8d66a9c5dea5ce8bb33c2a8989ec1",
+    "frame-1020.jpg": "a11507456d0a66ff2709fd0f3b2cb98f846474a3f1352def7337a056eb670e04",
+    "frame-1050.jpg": "45f126cc9a2bcceab43c60b022ff64edac2f9be41bdf5ef3eafc127b7b1c6f17",
+    "frame-1080.jpg": "fece02933c160c468d8a4befecce9030a64b5186439ce89fe9ed3979fe88e400",
+    "frame-1110.jpg": "0ff637e0d8c799243c17fc9f1246f9dfd24b58fdd07ba83ff8dbd94e56e3d4ee",
+    "frame-1140.jpg": "8dcc35e295a7e68785e1344170116d774befecd1dac973dda944cfd81013449c",
+    "frame-1170.jpg": "bd4fe5c8ea278ff2c25bd05b6e6050461f1c0a7460e9f43556f223d10e328a78",
+    "frame-1200.jpg": "4d409a5725e2ce2095228254948dafc4c0d7c45a667642f08aa3f3ab7aa492c2",
+    "frame-1230.jpg": "5f13e4aa25059dc00305ff60ec5d99af98c633fb941c5d1b1581c1b84fe525ab",
+    "frame-1260.jpg": "2ddb59c2f830057d9beecc622c708da0d98c5b4589a15bd05762fab0ce0602d1",
+    "frame-1290.jpg": "f92bc208ea0c85c2964d11aaf6b82bbc52888d3f2933a581462a672b156c9761",
+    "frame-1320.jpg": "7e19dddccb7632d8d8b72aa10127674c0207f3bf6acf638b3b1e03723e933c41",
+    "frame-1350.jpg": "3372ecd922d12e4a64d652f6ed432e513e9cb640637b05c4563a4d1692d47fcc",
+    "frame-1380.jpg": "721a0e644c5bc35a4ed4088a73d1c4eada53528c185398328a4eb6576d852755",
+    "frame-1410.jpg": "2ae4b4bf04f6f42ea86aedc34c78f2abbe5b7a8b8ac8459a2c89084851264399",
+    "frame-1440.jpg": "95f00345627f0af41bdf501428781294a5b4c9573627c3cb5abaaf9dd9fd5138",
+    "frame-1470.jpg": "767f08f50112e3730a47ac2a35be0779d3a4ba2f6de31a0ce78a3a90396b13f8",
+    "frame-1500.jpg": "08be144ce3e45be674cf1cdee85645c858504a632816d8c9f416dc7c7b8dcd04",
+    "frame-1530.jpg": "723e402cc8007ae46fac725abfeaa51bf983bb762cb30f672335adc3b43ca901",
+    "frame-1560.jpg": "1e858b80d2c5312785f706de5ba9823068665b6c046f7f39810250eff8273f8c",
+    "frame-1590.jpg": "4ef1db4d2323fbafcc2901811ec683ce7dc865dfeb24667ef24049e425245ae2",
+    "frame-1620.jpg": "41ebd721f16d8799851aaf6b13247d1e47a1eaf5d3eeb850fb4aa543b7bb3ce2",
+    "frame-1650.jpg": "444900289dbdecf34a5841062485cc4bc1b1d36bbbb7182cb5a2a9133fd19898",
+    "frame-1680.jpg": "ed5f4819155c6f8dd3bee9fe0d807d2b4be9234874bec8519987c05ce31820f0"
+  }
+}

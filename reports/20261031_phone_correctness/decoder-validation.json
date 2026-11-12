@@ -1,0 +1,29 @@
+[
+  {
+    "name": "day",
+    "session": "20261022_073907",
+    "time": 539.0487111111111,
+    "boxes": 13,
+    "maxNormalizedBoxError": 4.969999999882013e-07,
+    "passed": true,
+    "rawSha256": "f62486d507fd77f883d107177a7855302d30946689cc1409e67a45ca48f08a51"
+  },
+  {
+    "name": "night",
+    "session": "20261020_202922",
+    "time": 1800.065488888889,
+    "boxes": 4,
+    "maxNormalizedBoxError": 4.919999999630775e-07,
+    "passed": true,
+    "rawSha256": "b70d9ebd7ba5f480e79a485d416395a6920604f20b00ea42017a2889b1d68c1f"
+  },
+  {
+    "name": "occlusion",
+    "session": "20261021_073437",
+    "time": 2125.4606777777776,
+    "boxes": 4,
+    "maxNormalizedBoxError": 4.94999999989254e-07,
+    "passed": true,
+    "rawSha256": "d1301c996a4abfa0051847ef4a28bf095e627e4a147f50fc001fda24b6081a16"
+  }
+]

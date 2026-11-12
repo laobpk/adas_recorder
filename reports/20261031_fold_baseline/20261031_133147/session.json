@@ -1,0 +1,78 @@
+{
+  "id": "20261031_133147",
+  "vehicleProfile": {
+    "schemaVersion": 1,
+    "vehicleId": "lynkco_03",
+    "vehicleName": "领克03",
+    "mountId": "41100eb8-693c-4ee2-9155-ec11342a68cb",
+    "mountLabel": "中控支架-01",
+    "calibrationStatus": "uncalibrated",
+    "calibrationId": null
+  },
+  "status": "STOPPED",
+  "startedElapsedNs": 367641318390366,
+  "startedWallMs": 1793424707560,
+  "dir": "\/storage\/emulated\/0\/Android\/data\/com.example.adasrecorder\/files\/ADAS\/20261031_133147",
+  "cameraMp4": "camera.mp4",
+  "cameraTimestampCsv": "camera_timestamps.csv",
+  "imuCsv": "imu.csv",
+  "gpsCsv": "gps.csv",
+  "healthCsv": "health.csv",
+  "cameraCapabilitiesTxt": "camera_capabilities.txt",
+  "events": [
+    {
+      "elapsedNs": 367641319978908,
+      "wallMs": 1793424707561,
+      "type": "session_created",
+      "message": "\/storage\/emulated\/0\/Android\/data\/com.example.adasrecorder\/files\/ADAS\/20261031_133147"
+    },
+    {
+      "elapsedNs": 367641319988231,
+      "wallMs": 1793424707561,
+      "type": "recording_mode",
+      "message": "video_720p15"
+    },
+    {
+      "elapsedNs": 367641319993231,
+      "wallMs": 1793424707561,
+      "type": "focus_policy",
+      "message": "record_template_default"
+    },
+    {
+      "elapsedNs": 367641319995887,
+      "wallMs": 1793424707561,
+      "type": "exposure_policy",
+      "message": "record_template_default"
+    },
+    {
+      "elapsedNs": 367641358117502,
+      "wallMs": 1793424707600,
+      "type": "recorder_started",
+      "message": "ImuRecorder"
+    },
+    {
+      "elapsedNs": 367641366952502,
+      "wallMs": 1793424707608,
+      "type": "recorder_started",
+      "message": "GpsRecorder"
+    },
+    {
+      "elapsedNs": 367641368818023,
+      "wallMs": 1793424707610,
+      "type": "recorder_started",
+      "message": "HealthRecorder"
+    },
+    {
+      "elapsedNs": 367641727061043,
+      "wallMs": 1793424707969,
+      "type": "recorder_started",
+      "message": "CameraRecorder"
+    },
+    {
+      "elapsedNs": 367770232529953,
+      "wallMs": 1793424836474,
+      "type": "session_stopped",
+      "message": "user_request"
+    }
+  ]
+}

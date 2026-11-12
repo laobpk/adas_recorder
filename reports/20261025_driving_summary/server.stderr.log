@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Users\17998\Documents\ChatGPT\New project 2\adas-recorder\tools\replay\server.py", line 336, in <module>
+    server = make_server(args.root.resolve(), args.port, args.host)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17998\Documents\ChatGPT\New project 2\adas-recorder\tools\replay\server.py", line 327, in make_server
+    return ThreadingHTTPServer((host, port), Handler)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17998\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "C:\Users\17998\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "C:\Users\17998\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+PermissionError: [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。

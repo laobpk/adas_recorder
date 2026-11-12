@@ -1,0 +1,4096 @@
+{
+  "modelSha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+  "scope": "PC road mask on same recorded source frames; not phone mask or clearance; window groups are context not per-box truth",
+  "summary": {
+    "left_construction": {
+      "boxes": 65,
+      "roadFractionAtLeastHalf": 1,
+      "noMaskOverlap": 54
+    },
+    "other_unlabelled": {
+      "boxes": 56,
+      "roadFractionAtLeastHalf": 1,
+      "noMaskOverlap": 47
+    },
+    "red_light_window": {
+      "boxes": 32,
+      "roadFractionAtLeastHalf": 0,
+      "noMaskOverlap": 32
+    },
+    "right_construction": {
+      "boxes": 5,
+      "roadFractionAtLeastHalf": 0,
+      "noMaskOverlap": 2
+    }
+  },
+  "frames": [
+    {
+      "source": 118.391552909,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.0026465555578170097,
+      "rgbSha256": "f585697dfe54144f06adfb983580446239843e2da83f1d3aa354a21ddc216cce",
+      "items": [
+        {
+          "box": [
+            0.08073391,
+            0.5082431,
+            0.103619024,
+            0.5878478,
+            0.7688322
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.084375,
+              0.5805555555555556,
+              0.1,
+              0.5944444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 156.252588311,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.0005778888692020701,
+      "rgbSha256": "52ac5e856848ce5836ca049301c242684bc8ac9ddc8201800395d40f2a550481",
+      "items": [
+        {
+          "box": [
+            0.028986616,
+            0.56840837,
+            0.043583266,
+            0.6266966,
+            0.55671895
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.03125,
+              0.6194444444444445,
+              0.0421875,
+              0.6333333333333333
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 159.450860839,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.005283444437509388,
+      "rgbSha256": "d41ae9a322005bfe5f13e2955016157d39f4bbf315ff388eaba71099491db050",
+      "items": [
+        {
+          "box": [
+            0.78834575,
+            0.52419984,
+            0.79939926,
+            0.55552936,
+            0.7907959
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.7890625,
+              0.5472222222222223,
+              0.7984375,
+              0.5611111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.70902604,
+            0.51518303,
+            0.71842545,
+            0.5428329,
+            0.7110905
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.709375,
+              0.5361111111111111,
+              0.7171875,
+              0.55
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.7273847,
+            0.52363294,
+            0.7387466,
+            0.55654323,
+            0.6996663
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.728125,
+              0.55,
+              0.7375,
+              0.5638888888888889
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 171.983318239,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.003983222228498562,
+      "rgbSha256": "c3b24b31bda053dfcf1a23a800047a2e186e0064b3d21f60ceddaddb00a270b6",
+      "items": [
+        {
+          "box": [
+            0.80003345,
+            0.56350195,
+            0.81797475,
+            0.62163466,
+            0.54416645
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 40,
+            "region": [
+              0.803125,
+              0.6138888888888889,
+              0.815625,
+              0.6277777777777778
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 356.348765582,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.0010846666782526881,
+      "rgbSha256": "064cc3c1c251501691816bcb8e212bfac728c21a06cb14201086af9ef19c87fd",
+      "items": [
+        {
+          "box": [
+            0.48747766,
+            0.22909337,
+            0.49861595,
+            0.27424473,
+            0.6371341
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4890625,
+              0.26666666666666666,
+              0.496875,
+              0.28055555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.49941507,
+            0.2299047,
+            0.512038,
+            0.2739327,
+            0.59807485
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.5015625,
+              0.26666666666666666,
+              0.5109375,
+              0.28055555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 359.481558342,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.0027864444973602076,
+      "rgbSha256": "5a5014f8c4c681c21023d1a2d06fce80abb9c77e7bdc88fd016bbd864fd263b6",
+      "items": [
+        {
+          "box": [
+            0.49952608,
+            0.21670826,
+            0.5104753,
+            0.2583637,
+            0.57206446
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.48625696,
+            0.21617113,
+            0.49642313,
+            0.25946555,
+            0.5523353
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 362.681006259,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.004852111089803657,
+      "rgbSha256": "301c8a03db8037d35bf37e7f3ab239316103d67ff9900f2d2e9007eeb0541078",
+      "items": [
+        {
+          "box": [
+            0.49936745,
+            0.21769421,
+            0.5104529,
+            0.2591554,
+            0.6506868
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.4861793,
+            0.21715656,
+            0.49641508,
+            0.26078078,
+            0.57478195
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 365.747143863,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.000581444453473523,
+      "rgbSha256": "21aa0ee41ac87d3d290a0e06b2d3ae0a9cd35f1aa09d8fe31348174006b80136",
+      "items": [
+        {
+          "box": [
+            0.49943292,
+            0.21808553,
+            0.5104222,
+            0.25926796,
+            0.6450324
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.4861353,
+            0.21716732,
+            0.49633372,
+            0.26064184,
+            0.5882687
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 368.879936623,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.003289666665295954,
+      "rgbSha256": "5967ad7eb4343e538776b0203edca4306232c321176de91fc93db78f3a22abf0",
+      "items": [
+        {
+          "box": [
+            0.49913535,
+            0.21864711,
+            0.5100702,
+            0.25934678,
+            0.5767235
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.5,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.48603058,
+            0.2176995,
+            0.49624586,
+            0.26061437,
+            0.555165
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 372.012729384,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.003949333347463835,
+      "rgbSha256": "cc8b9e71ae703947f48bd7c0908191c6472e6131a5365ad08aabecc228f85c6f",
+      "items": [
+        {
+          "box": [
+            0.49996614,
+            0.21771696,
+            0.51085335,
+            0.25883985,
+            0.6693634
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.48642328,
+            0.21706958,
+            0.4966019,
+            0.26066184,
+            0.61213493
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 375.212177353,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.00042477773831706145,
+      "rgbSha256": "e7cefa3910deb7377ad9b015ca34a42f402132c39c85ccfb42acda3932465ded",
+      "items": [
+        {
+          "box": [
+            0.4999571,
+            0.21746905,
+            0.51087725,
+            0.25851387,
+            0.64853734
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.4865115,
+            0.21706344,
+            0.4967244,
+            0.26044887,
+            0.58770645
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 378.344970113,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.0034463333236089966,
+      "rgbSha256": "cce4d7dd36af8d0dfb26c04ef76e01c8d86ffd66f2311b49b864fff7dbf3f7c2",
+      "items": [
+        {
+          "box": [
+            0.49936435,
+            0.2180878,
+            0.5103568,
+            0.25919622,
+            0.6251901
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.4862603,
+            0.21761179,
+            0.49646235,
+            0.2607615,
+            0.5578125
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 381.411107717,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.0033941111041713157,
+      "rgbSha256": "26900c3b2687ac20c516fc5202c026f0f356fbfc3f27e90506a0eb2272240c70",
+      "items": [
+        {
+          "box": [
+            0.50000644,
+            0.21833579,
+            0.51095027,
+            0.25938603,
+            0.68655854
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.48644984,
+            0.21783943,
+            0.49670616,
+            0.26083407,
+            0.64655656
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 384.543900478,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.00047800000402276055,
+      "rgbSha256": "0c217f2f1daf6891bcdac965c2f0ba8cc0cfbe8d42cb7f77d033c13d39a31a90",
+      "items": [
+        {
+          "box": [
+            0.49959773,
+            0.2177332,
+            0.51066464,
+            0.25881007,
+            0.6691345
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.48621967,
+            0.21714437,
+            0.49653614,
+            0.26065743,
+            0.5903286
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 387.740983537,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.005759222176493495,
+      "rgbSha256": "5ff534ba01b13c8681b04e02ddfb7066e5d0d0c68ed047012cf8b9491fc2fa88",
+      "items": [
+        {
+          "box": [
+            0.5002282,
+            0.2172669,
+            0.5112672,
+            0.2594622,
+            0.6636104
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.48644426,
+            0.21656695,
+            0.49667555,
+            0.26102716,
+            0.64713997
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 390.940018223,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.003999222258244117,
+      "rgbSha256": "fa6194b1aa72d84480a363776f17dd2d97444437892a79ae0eae9a90ae06d10a",
+      "items": [
+        {
+          "box": [
+            0.50001997,
+            0.21702334,
+            0.5112175,
+            0.25967988,
+            0.62687236
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.48638213,
+            0.21648967,
+            0.49665827,
+            0.26136506,
+            0.5704414
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25555555555555554,
+              0.4953125,
+              0.26944444444444443
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 394.006155827,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.0002714444349294354,
+      "rgbSha256": "fa584b831369964d2575bc93cb6d9076856b43945afa656b95cc9978c8834387",
+      "items": [
+        {
+          "box": [
+            0.4858279,
+            0.21711294,
+            0.49635023,
+            0.2615273,
+            0.6875325
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25555555555555554,
+              0.4953125,
+              0.26944444444444443
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.49964172,
+            0.21776523,
+            0.51095295,
+            0.260673,
+            0.685004
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.525434,
+            0.21414001,
+            0.5350816,
+            0.25255454,
+            0.5590651
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5265625,
+              0.24444444444444444,
+              0.534375,
+              0.25833333333333336
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 397.072293431,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.004542111128102988,
+      "rgbSha256": "888d2c39041ca5463b0949cd4ecffe7a8c4fea57c567dabcf3a6f4e775d8443c",
+      "items": [
+        {
+          "box": [
+            0.48588514,
+            0.21776098,
+            0.49645,
+            0.26078203,
+            0.70773304
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25277777777777777,
+              0.4953125,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.49984103,
+            0.21834323,
+            0.51092327,
+            0.2597422,
+            0.68909115
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 400.138431036,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.0022973333670961438,
+      "rgbSha256": "7850c9efa3aa145a7803552bab7ea115a9e82644b31fac455fe998d1de65abbc",
+      "items": [
+        {
+          "box": [
+            0.50000334,
+            0.21752238,
+            0.51102215,
+            0.25946286,
+            0.6510199
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.5015625,
+              0.25277777777777777,
+              0.509375,
+              0.26666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.4865147,
+            0.2169209,
+            0.4967451,
+            0.26120424,
+            0.61837083
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4875,
+              0.25555555555555554,
+              0.4953125,
+              0.26944444444444443
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 403.271223796,
+      "group": "red_light_window",
+      "ptsErrorMs": 0.001573777808516752,
+      "rgbSha256": "8f7e4ce0914579eadd9870c7dd37b33bc14099a9f7aa61ff33a8c21209966082",
+      "items": [
+        {
+          "box": [
+            0.48582837,
+            0.2142274,
+            0.4989447,
+            0.2629225,
+            0.7489007
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.4875,
+              0.25555555555555554,
+              0.496875,
+              0.26944444444444443
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 801.743739879,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.004565444442050648,
+      "rgbSha256": "798cff30286389884548c454d9306f73251efeda84d130c689d7e534663fab96",
+      "items": [
+        {
+          "box": [
+            0.49878454,
+            0.49999225,
+            0.50683904,
+            0.53032535,
+            0.6452629
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.5,
+              0.5222222222222223,
+              0.50625,
+              0.5361111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 804.809877483,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.00029477769203367643,
+      "rgbSha256": "48766e23b2448293c08edef677b0483da99c0b33dbef9887c04ab7cfb1f38551",
+      "items": [
+        {
+          "box": [
+            0.7358548,
+            0.53384215,
+            0.7595289,
+            0.6557415,
+            0.69154096
+          ],
+          "road": {
+            "maskFraction": 0.654545,
+            "samplePixels": 55,
+            "region": [
+              0.7390625,
+              0.65,
+              0.75625,
+              0.6638888888888889
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.6751546,
+            0.5273732,
+            0.69526726,
+            0.6140297,
+            0.6443142
+          ],
+          "road": {
+            "maskFraction": 0.2,
+            "samplePixels": 45,
+            "region": [
+              0.678125,
+              0.6083333333333333,
+              0.6921875,
+              0.6222222222222222
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.31438366,
+            0.5075823,
+            0.33110517,
+            0.5853549,
+            0.6248802
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.3171875,
+              0.5777777777777777,
+              0.328125,
+              0.5916666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.95128244,
+            0.510839,
+            0.9676447,
+            0.5864791,
+            0.6187443
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 40,
+            "region": [
+              0.953125,
+              0.5805555555555556,
+              0.965625,
+              0.5944444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.6046782,
+            0.5024656,
+            0.61949104,
+            0.56688553,
+            0.5963492
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.60625,
+              0.5611111111111111,
+              0.6171875,
+              0.575
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.22237521,
+            0.5500777,
+            0.24820529,
+            0.66449845,
+            0.59120476
+          ],
+          "road": {
+            "maskFraction": 0.054545,
+            "samplePixels": 55,
+            "region": [
+              0.2265625,
+              0.6583333333333333,
+              0.24375,
+              0.6722222222222223
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.33571598,
+            0.5082528,
+            0.3493557,
+            0.5698475,
+            0.59075755
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.3375,
+              0.5638888888888889,
+              0.346875,
+              0.5777777777777777
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.28145525,
+            0.5194537,
+            0.300985,
+            0.6175861,
+            0.5869231
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 45,
+            "region": [
+              0.284375,
+              0.6111111111111112,
+              0.2984375,
+              0.625
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.6337847,
+            0.5063672,
+            0.65269244,
+            0.5855831,
+            0.56907797
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 40,
+            "region": [
+              0.6375,
+              0.5777777777777777,
+              0.65,
+              0.5916666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 873.464588389,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.0004998888698537485,
+      "rgbSha256": "5d4fa655073143550402c2b919681add87c2adde8ab6a52350f3b108e4d99886",
+      "items": [
+        {
+          "box": [
+            0.6386176,
+            0.47958457,
+            0.64482975,
+            0.5006469,
+            0.5506089
+          ],
+          "road": {
+            "maskFraction": 0.4,
+            "samplePixels": 15,
+            "region": [
+              0.6390625,
+              0.49444444444444446,
+              0.64375,
+              0.5083333333333333
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 876.597786748,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.002140888909707428,
+      "rgbSha256": "33e324f0404e2077fa353c0153b69fa12c9e9f5aeeb553bd8069a70de21769a2",
+      "items": [
+        {
+          "box": [
+            0.6677447,
+            0.49177226,
+            0.6741959,
+            0.5150124,
+            0.60468394
+          ],
+          "road": {
+            "maskFraction": 0.2,
+            "samplePixels": 15,
+            "region": [
+              0.66875,
+              0.5083333333333333,
+              0.6734375,
+              0.5222222222222223
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 879.663924352,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.002129777726622706,
+      "rgbSha256": "49bdecd656589c49e04e023750767361ab521f2a213f451b9645a291757299ba",
+      "items": [
+        {
+          "box": [
+            0.93392825,
+            0.49201757,
+            0.9478313,
+            0.53499717,
+            0.85951316
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.9359375,
+              0.5277777777777778,
+              0.9453125,
+              0.5416666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.8494689,
+            0.49027044,
+            0.8633777,
+            0.5320729,
+            0.7701176
+          ],
+          "road": {
+            "maskFraction": 0.033333,
+            "samplePixels": 30,
+            "region": [
+              0.8515625,
+              0.525,
+              0.8609375,
+              0.5388888888888889
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.7013114,
+            0.4909046,
+            0.70993495,
+            0.5197804,
+            0.7583952
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.7015625,
+              0.5138888888888888,
+              0.709375,
+              0.5277777777777778
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.64076644,
+            0.4869748,
+            0.6492815,
+            0.5155803,
+            0.72831047
+          ],
+          "road": {
+            "maskFraction": 0.4,
+            "samplePixels": 20,
+            "region": [
+              0.6421875,
+              0.5083333333333333,
+              0.6484375,
+              0.5222222222222223
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.76757866,
+            0.49377513,
+            0.77728474,
+            0.5239336,
+            0.66075695
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.76875,
+              0.5166666666666667,
+              0.7765625,
+              0.5305555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 926.122436449,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.003115666686426266,
+      "rgbSha256": "e4da079494e99a8b6ea0c7d1492fee5d3a16b327b4234d1e1806736fd4a29ada",
+      "items": [
+        {
+          "box": [
+            0.30234188,
+            0.51013166,
+            0.31180912,
+            0.5419041,
+            0.5582778
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.303125,
+              0.5361111111111111,
+              0.3109375,
+              0.55
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 997.843173805,
+      "group": "left_construction",
+      "ptsErrorMs": 0.003972777790295368,
+      "rgbSha256": "08dd1d12d1c610fffa49762ecb41d1dfa7bbf4fbea1a7d578327259d1d9aae22",
+      "items": [
+        {
+          "box": [
+            0.27056968,
+            0.47821122,
+            0.28741136,
+            0.5444226,
+            0.8325037
+          ],
+          "road": {
+            "maskFraction": 0.114286,
+            "samplePixels": 35,
+            "region": [
+              0.2734375,
+              0.5361111111111111,
+              0.284375,
+              0.55
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.14409804,
+            0.48330322,
+            0.17035602,
+            0.5905184,
+            0.8322232
+          ],
+          "road": {
+            "maskFraction": 0.345455,
+            "samplePixels": 55,
+            "region": [
+              0.1484375,
+              0.5833333333333334,
+              0.165625,
+              0.5972222222222222
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.3331099,
+            0.4791561,
+            0.34517586,
+            0.52238667,
+            0.82353586
+          ],
+          "road": {
+            "maskFraction": 0.1,
+            "samplePixels": 30,
+            "region": [
+              0.334375,
+              0.5166666666666667,
+              0.34375,
+              0.5305555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.37020224,
+            0.478865,
+            0.38052642,
+            0.5135444,
+            0.7125173
+          ],
+          "road": {
+            "maskFraction": 0.36,
+            "samplePixels": 25,
+            "region": [
+              0.371875,
+              0.5055555555555555,
+              0.3796875,
+              0.5194444444444445
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.40717852,
+            0.47473803,
+            0.4145308,
+            0.5000826,
+            0.596808
+          ],
+          "road": {
+            "maskFraction": 0.4,
+            "samplePixels": 20,
+            "region": [
+              0.4078125,
+              0.49444444444444446,
+              0.4140625,
+              0.5083333333333333
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1001.042621722,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0005002221996619483,
+      "rgbSha256": "d7463dea9abcbb28b2b70525500495b87cae03f1311f7bb04f3f40eb76a81850",
+      "items": [
+        {
+          "box": [
+            0.2198222,
+            0.49743626,
+            0.24876508,
+            0.61604816,
+            0.8614609
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 60,
+            "region": [
+              0.225,
+              0.6083333333333333,
+              0.24375,
+              0.6222222222222222
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.337416,
+            0.48906207,
+            0.3556817,
+            0.5589937,
+            0.83779716
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 40,
+            "region": [
+              0.340625,
+              0.5527777777777778,
+              0.353125,
+              0.5666666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.38862127,
+            0.48469648,
+            0.40137988,
+            0.5312692,
+            0.7820844
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.390625,
+              0.525,
+              0.4,
+              0.5388888888888889
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.42055017,
+            0.48565218,
+            0.42975587,
+            0.51702946,
+            0.5862544
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.421875,
+              0.5111111111111111,
+              0.428125,
+              0.525
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1004.109014706,
+      "group": "left_construction",
+      "ptsErrorMs": 0.003594888880797953,
+      "rgbSha256": "c94df9533b9cbd99f66cf75848153c2fea0d37536bf1ce7a058994ab4b30062e",
+      "items": [
+        {
+          "box": [
+            0.32975012,
+            0.5003841,
+            0.34617323,
+            0.5596873,
+            0.84279525
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.3328125,
+              0.5527777777777778,
+              0.34375,
+              0.5666666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.40499926,
+            0.48484895,
+            0.41453618,
+            0.51783097,
+            0.67838544
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.40625,
+              0.5111111111111111,
+              0.4140625,
+              0.525
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1007.17515231,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0032455554901389405,
+      "rgbSha256": "f73e28c7f3dc26266690c3070a08cf6a2c226f09c4aa8d1d322c47459743e97c",
+      "items": [
+        {
+          "box": [
+            0.32109955,
+            0.49868852,
+            0.34026772,
+            0.5614796,
+            0.86209095
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 45,
+            "region": [
+              0.3234375,
+              0.5555555555555556,
+              0.3375,
+              0.5694444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.40402052,
+            0.48540163,
+            0.4140846,
+            0.5185066,
+            0.7415271
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4046875,
+              0.5111111111111111,
+              0.4125,
+              0.525
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.42985344,
+            0.4795485,
+            0.43689382,
+            0.5033958,
+            0.5502241
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 15,
+            "region": [
+              0.43125,
+              0.49722222222222223,
+              0.4359375,
+              0.5111111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1010.241289914,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0010251111461911933,
+      "rgbSha256": "5481c5fd45ff798156ad57683bcdcf627c7409598f72968ec8baee447e43a273",
+      "items": [
+        {
+          "box": [
+            0.40957186,
+            0.48806208,
+            0.4180084,
+            0.51828796,
+            0.63759905
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.4109375,
+              0.5111111111111111,
+              0.4171875,
+              0.525
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1013.374082675,
+      "group": "left_construction",
+      "ptsErrorMs": 0.004897222197541851,
+      "rgbSha256": "2929afa729331e8938fda7b20558d19435055eeaef9f292147f10c91c35f4470",
+      "items": [
+        {
+          "box": [
+            0.30586073,
+            0.49081624,
+            0.32044396,
+            0.54589194,
+            0.8398338
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.3078125,
+              0.5388888888888889,
+              0.31875,
+              0.5527777777777778
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1019.706323404,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0011817778613476548,
+      "rgbSha256": "9e6b277fc059cc291763b6c37bb5739815eec3024fa5acfd84eed039a27c4569",
+      "items": [
+        {
+          "box": [
+            0.087332755,
+            0.49026972,
+            0.10945935,
+            0.58327264,
+            0.8006782
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.090625,
+              0.575,
+              0.10625,
+              0.5888888888888889
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.3079496,
+            0.48542708,
+            0.3183096,
+            0.52177817,
+            0.7518187
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.309375,
+              0.5138888888888888,
+              0.3171875,
+              0.5277777777777778
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.37448862,
+            0.47771728,
+            0.38218844,
+            0.50554013,
+            0.6063678
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.375,
+              0.49722222222222223,
+              0.38125,
+              0.5111111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1022.90577132,
+      "group": "left_construction",
+      "ptsErrorMs": 0.004653333348869637,
+      "rgbSha256": "d6c292a758842dea034b66df15d1bade994859ba02595802d2abfa52f22ac482",
+      "items": [
+        {
+          "box": [
+            0.3088257,
+            0.48681334,
+            0.32100248,
+            0.53104186,
+            0.7973108
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.3109375,
+              0.525,
+              0.31875,
+              0.5388888888888889
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.13985749,
+            0.48914188,
+            0.1631513,
+            0.5823216,
+            0.66398495
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.14375,
+              0.575,
+              0.159375,
+              0.5888888888888889
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.36352152,
+            0.4822777,
+            0.37366834,
+            0.51586455,
+            0.6587374
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.3640625,
+              0.5083333333333333,
+              0.371875,
+              0.5222222222222223
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.3904223,
+            0.4775681,
+            0.39922482,
+            0.5055169,
+            0.5630594
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.390625,
+              0.49722222222222223,
+              0.3984375,
+              0.5111111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1026.038564081,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0025856666070467327,
+      "rgbSha256": "57ffe6ca82db2e0dd9f73498c2770e2bd4df7011c7d71846515f372db9d79666",
+      "items": [
+        {
+          "box": [
+            0.36415002,
+            0.49233642,
+            0.37838718,
+            0.53808707,
+            0.8261635
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.365625,
+              0.5305555555555556,
+              0.3765625,
+              0.5444444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1029.171356893,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0013374444733926794,
+      "rgbSha256": "26a124d9e65c3023e055bcbfbbe723bbd4d3f785837f8d01edcf93b69cc54c40",
+      "items": [
+        {
+          "box": [
+            0.21552517,
+            0.49707025,
+            0.25159916,
+            0.6373568,
+            0.8440096
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 75,
+            "region": [
+              0.221875,
+              0.6305555555555555,
+              0.2453125,
+              0.6444444444444445
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.40811464,
+            0.48774648,
+            0.41954085,
+            0.53368515,
+            0.76236266
+          ],
+          "road": {
+            "maskFraction": 0.4,
+            "samplePixels": 30,
+            "region": [
+              0.409375,
+              0.5277777777777778,
+              0.41875,
+              0.5416666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1032.37080481,
+      "group": "left_construction",
+      "ptsErrorMs": 0.004810000064026099,
+      "rgbSha256": "f62b0a81907fb618a92743e78f9e0ee68191c52fbcc36570faf08da595731afe",
+      "items": [
+        {
+          "box": [
+            0.26772603,
+            0.49985158,
+            0.29958612,
+            0.6217753,
+            0.88374925
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 65,
+            "region": [
+              0.2734375,
+              0.6138888888888889,
+              0.29375,
+              0.6277777777777778
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.41909888,
+            0.4923116,
+            0.43002683,
+            0.53351253,
+            0.7327229
+          ],
+          "road": {
+            "maskFraction": 0.32,
+            "samplePixels": 25,
+            "region": [
+              0.4203125,
+              0.5277777777777778,
+              0.428125,
+              0.5416666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1035.50359757,
+      "group": "left_construction",
+      "ptsErrorMs": 0.002429999995001708,
+      "rgbSha256": "6900444c9b9fade12d26606b8eed4e919838765670a0abc54c8362f8abc7e963",
+      "items": [
+        {
+          "box": [
+            0.32862374,
+            0.4969585,
+            0.35017526,
+            0.58360755,
+            0.82119477
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 45,
+            "region": [
+              0.3328125,
+              0.5777777777777777,
+              0.346875,
+              0.5916666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.4238064,
+            0.48559225,
+            0.43391663,
+            0.5244389,
+            0.67137
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.425,
+              0.5166666666666667,
+              0.4328125,
+              0.5305555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1038.636390331,
+      "group": "left_construction",
+      "ptsErrorMs": 0.001442111170035787,
+      "rgbSha256": "22b2ffd98fc4c0c30a04c185f3e32e1f7cacd1bee893b20939525b0be9afb00c",
+      "items": [
+        {
+          "box": [
+            0.35753945,
+            0.4935973,
+            0.37570077,
+            0.566794,
+            0.6973011
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 40,
+            "region": [
+              0.3609375,
+              0.5611111111111111,
+              0.3734375,
+              0.575
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.43468666,
+            0.48478848,
+            0.4443862,
+            0.52018756,
+            0.6292187
+          ],
+          "road": {
+            "maskFraction": 0.04,
+            "samplePixels": 25,
+            "region": [
+              0.4359375,
+              0.5138888888888888,
+              0.44375,
+              0.5277777777777778
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1041.702527935,
+      "group": "left_construction",
+      "ptsErrorMs": 0.005398333314587944,
+      "rgbSha256": "6bd1f6aba212b9277c5351fd2258850c125e453af843c748a0e70833c53e6ecd",
+      "items": [
+        {
+          "box": [
+            0.0074871685,
+            0.5252498,
+            0.06370381,
+            0.716704,
+            0.8906856
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 115,
+            "region": [
+              0.0171875,
+              0.7111111111111111,
+              0.053125,
+              0.725
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.39783224,
+            0.48896006,
+            0.4103112,
+            0.5395932,
+            0.7805933
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.4,
+              0.5333333333333333,
+              0.409375,
+              0.5472222222222223
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1044.901975852,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0019257777239545248,
+      "rgbSha256": "1fdb4345702316a5ce58bd8e2a511217acdab37e9987e27b852484086ced12b6",
+      "items": [
+        {
+          "box": [
+            0.12610558,
+            0.5164636,
+            0.171724,
+            0.6877161,
+            0.86207366
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 95,
+            "region": [
+              0.134375,
+              0.6805555555555556,
+              0.1640625,
+              0.6944444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.40606073,
+            0.4839584,
+            0.41696936,
+            0.52742153,
+            0.71517736
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.4078125,
+              0.5194444444444445,
+              0.415625,
+              0.5333333333333333
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1047.968113456,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0023448890260624466,
+      "rgbSha256": "e939a9eae0b19c7f93a4a9ad1497b7013d22c59f1c63ae9176ccc3cc64d8d865",
+      "items": [
+        {
+          "box": [
+            0.3510019,
+            0.48530188,
+            0.37420398,
+            0.5734841,
+            0.8547248
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.3546875,
+              0.5666666666666667,
+              0.3703125,
+              0.5805555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1051.100906268,
+      "group": "left_construction",
+      "ptsErrorMs": 0.004843111128138844,
+      "rgbSha256": "03b464dd3c9b18f3b82e124e9fd477a7af70eb15911e662f62f015fa1cf92ad0",
+      "items": [
+        {
+          "box": [
+            0.40394863,
+            0.49107316,
+            0.4193667,
+            0.5468378,
+            0.8328014
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.40625,
+              0.5388888888888889,
+              0.4171875,
+              0.5527777777777778
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.4502359,
+            0.483138,
+            0.45849025,
+            0.5132007,
+            0.6365829
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.4515625,
+              0.5055555555555555,
+              0.4578125,
+              0.5194444444444445
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1054.167043872,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0005724443781218724,
+      "rgbSha256": "8b4da236133e682f76cd626f76bdc3d835ac158fa217fe121e866e8954f93a24",
+      "items": [
+        {
+          "box": [
+            0.43046445,
+            0.48611718,
+            0.44072896,
+            0.5230694,
+            0.77428025
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.43125,
+              0.5166666666666667,
+              0.4390625,
+              0.5305555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.31556287,
+            0.4991897,
+            0.33840936,
+            0.59632254,
+            0.69137275
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.31875,
+              0.5888888888888889,
+              0.334375,
+              0.6027777777777777
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1057.233181477,
+      "group": "left_construction",
+      "ptsErrorMs": 0.003699222133946023,
+      "rgbSha256": "10cd2b7877c3e17a78b862f865c759b4642e3aa3d133dc0d9cf4e275eaef8ed9",
+      "items": [
+        {
+          "box": [
+            0.39702976,
+            0.48803052,
+            0.41326284,
+            0.55059576,
+            0.86341447
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.4,
+              0.5444444444444444,
+              0.4109375,
+              0.5583333333333333
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.4499165,
+            0.48497707,
+            0.4583454,
+            0.514122,
+            0.56463516
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.4515625,
+              0.5083333333333333,
+              0.4578125,
+              0.5222222222222223
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1060.299319081,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0031412221233040327,
+      "rgbSha256": "986b850f926e47cb33dbf5c99907fd18789dbcfa7de6ce83826f6d20d5990a3a",
+      "items": [
+        {
+          "box": [
+            0.36016738,
+            0.49328393,
+            0.3822185,
+            0.5838549,
+            0.80888784
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 45,
+            "region": [
+              0.3640625,
+              0.5777777777777777,
+              0.378125,
+              0.5916666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.441706,
+            0.48260888,
+            0.4523787,
+            0.5192885,
+            0.65064734
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.44375,
+              0.5111111111111111,
+              0.4515625,
+              0.525
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1066.564904602,
+      "group": "left_construction",
+      "ptsErrorMs": 0.004601999989972683,
+      "rgbSha256": "934f77684fe790408ec7cc7e41b9e92b9f60dde854972be33930a4597460a5da",
+      "items": [
+        {
+          "box": [
+            0.018694174,
+            0.50088865,
+            0.0954204,
+            0.7274307,
+            0.895343
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 155,
+            "region": [
+              0.0328125,
+              0.7194444444444444,
+              0.08125,
+              0.7333333333333333
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.40914834,
+            0.481316,
+            0.42184103,
+            0.5242915,
+            0.8183839
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.4109375,
+              0.5166666666666667,
+              0.4203125,
+              0.5305555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.34232384,
+            0.48425847,
+            0.36448714,
+            0.5694259,
+            0.8149771
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.3453125,
+              0.5611111111111111,
+              0.3609375,
+              0.575
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.4364207,
+            0.47273275,
+            0.44495475,
+            0.5042569,
+            0.58254313
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.4375,
+              0.49722222222222223,
+              0.44375,
+              0.5111111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1069.697697362,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0026379998416814487,
+      "rgbSha256": "ba5c23920ffa6e6e4e57117e2c03a9ce65c88e0c4fcb45b8e33bb091e9920b38",
+      "items": [
+        {
+          "box": [
+            0.05642638,
+            0.48955745,
+            0.10312724,
+            0.65926445,
+            0.90843093
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 95,
+            "region": [
+              0.065625,
+              0.6527777777777778,
+              0.0953125,
+              0.6666666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.33429068,
+            0.47467262,
+            0.34901187,
+            0.5298844,
+            0.80032784
+          ],
+          "road": {
+            "maskFraction": 0.142857,
+            "samplePixels": 35,
+            "region": [
+              0.3359375,
+              0.5222222222222223,
+              0.346875,
+              0.5361111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1072.830490122,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0012331111065577716,
+      "rgbSha256": "fd0554e652d615bd25a44fdf2e5554911a9f0e4fc89f6f8df0bcb288e8b65766",
+      "items": [
+        {
+          "box": [
+            0.11358015,
+            0.48673528,
+            0.13638642,
+            0.5749815,
+            0.8426206
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.1171875,
+              0.5666666666666667,
+              0.1328125,
+              0.5805555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1075.963282883,
+      "group": "left_construction",
+      "ptsErrorMs": 0.005105222044221591,
+      "rgbSha256": "9239c5c35353292ecd6d77e63a1a4c747d9d4584aa5d19a66e316e19c0cec1ea",
+      "items": [
+        {
+          "box": [
+            0.20528375,
+            0.48831084,
+            0.21997033,
+            0.54348737,
+            0.8124103
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.2078125,
+              0.5361111111111111,
+              0.2171875,
+              0.55
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1079.096075695,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0020827776552323485,
+      "rgbSha256": "0193a7f0a912746c7226c35082e85ece126a149f570db862cae8eba682a414f9",
+      "items": [
+        {
+          "box": [
+            0.31818515,
+            0.48312372,
+            0.3301132,
+            0.5224052,
+            0.8009149
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.3203125,
+              0.5166666666666667,
+              0.328125,
+              0.5305555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.36871716,
+            0.47820836,
+            0.3770427,
+            0.5077311,
+            0.69324756
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.3703125,
+              0.5,
+              0.3765625,
+              0.5138888888888888
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1088.494453977,
+      "group": "left_construction",
+      "ptsErrorMs": 0.0015785556115588406,
+      "rgbSha256": "ac79b59af47fa19db9557dc85844565c1b75751f92538957432dc8c9af27a4f0",
+      "items": [
+        {
+          "box": [
+            0.19206525,
+            0.4780287,
+            0.21709098,
+            0.5733714,
+            0.84712225
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.196875,
+              0.5666666666666667,
+              0.2125,
+              0.5805555555555556
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.29960912,
+            0.4740796,
+            0.31529886,
+            0.5334004,
+            0.7974466
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.3015625,
+              0.5277777777777778,
+              0.3125,
+              0.5416666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.35800263,
+            0.47602937,
+            0.36835858,
+            0.5131306,
+            0.54162836
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.359375,
+              0.5055555555555555,
+              0.3671875,
+              0.5194444444444445
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1091.627246737,
+      "group": "left_construction",
+      "ptsErrorMs": 0.002292555564054055,
+      "rgbSha256": "51f9fcae451bfd41bfe0045af80b03425dcd6d597b2e0e5d863e8c2903038fce",
+      "items": [
+        {
+          "box": [
+            0.12112127,
+            0.48712987,
+            0.14540441,
+            0.5886193,
+            0.8298467
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.125,
+              0.5805555555555556,
+              0.140625,
+              0.5944444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.30257627,
+            0.48200005,
+            0.31552607,
+            0.5351109,
+            0.80151856
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.3046875,
+              0.5277777777777778,
+              0.3140625,
+              0.5416666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1094.760039497,
+      "group": "left_construction",
+      "ptsErrorMs": 0.004947444494973752,
+      "rgbSha256": "da8129b60aaf4a21e0bbbe925531c5b3259ea6087f128b4858acae4acf911118",
+      "items": [
+        {
+          "box": [
+            0.17929752,
+            0.4949421,
+            0.19568136,
+            0.5554302,
+            0.8404032
+          ],
+          "road": {
+            "maskFraction": 0.6,
+            "samplePixels": 40,
+            "region": [
+              0.18125,
+              0.5472222222222223,
+              0.19375,
+              0.5611111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.2729472,
+            0.48879007,
+            0.28443515,
+            0.5284399,
+            0.7869939
+          ],
+          "road": {
+            "maskFraction": 0.28,
+            "samplePixels": 25,
+            "region": [
+              0.275,
+              0.5222222222222223,
+              0.2828125,
+              0.5361111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1097.959487466,
+      "group": "left_construction",
+      "ptsErrorMs": 0.001422888999513816,
+      "rgbSha256": "5bccaefc04d01f8e26a1dcb0012d483512aece14aa38a811d749f5026acac223",
+      "items": [
+        {
+          "box": [
+            0.17826115,
+            0.48974746,
+            0.19277701,
+            0.55068916,
+            0.7161229
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.1796875,
+              0.5444444444444444,
+              0.190625,
+              0.5583333333333333
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.27695197,
+            0.48503792,
+            0.28616306,
+            0.5191936,
+            0.6266967
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.278125,
+              0.5111111111111111,
+              0.284375,
+              0.525
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.25857353,
+            0.48937225,
+            0.26962313,
+            0.52882594,
+            0.5522878
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.259375,
+              0.5222222222222223,
+              0.26875,
+              0.5361111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1740.382136079,
+      "group": "right_construction",
+      "ptsErrorMs": 0.0027456667339720298,
+      "rgbSha256": "e4b8d6fb8b178682619d193d3c02ed9d29d2730044758f2d4ad32780d25d7e33",
+      "items": [
+        {
+          "box": [
+            0.8193047,
+            0.49085087,
+            0.82976,
+            0.529392,
+            0.78626484
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.8203125,
+              0.5222222222222223,
+              0.828125,
+              0.5361111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.71701014,
+            0.484631,
+            0.7251418,
+            0.51344,
+            0.7187648
+          ],
+          "road": {
+            "maskFraction": 0.2,
+            "samplePixels": 25,
+            "region": [
+              0.7171875,
+              0.5055555555555555,
+              0.725,
+              0.5194444444444445
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.6544301,
+            0.47877926,
+            0.6611363,
+            0.50217247,
+            0.5484024
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.6546875,
+              0.49444444444444446,
+              0.6609375,
+              0.5083333333333333
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 1743.448273683,
+      "group": "right_construction",
+      "ptsErrorMs": 0.004094777750651701,
+      "rgbSha256": "4831f269d136ebded5c415154e55224f1abc10dfb46c909053b74710b0a894d8",
+      "items": [
+        {
+          "box": [
+            0.76408523,
+            0.49450085,
+            0.77486855,
+            0.53370506,
+            0.80190015
+          ],
+          "road": {
+            "maskFraction": 0.2,
+            "samplePixels": 25,
+            "region": [
+              0.765625,
+              0.5277777777777778,
+              0.7734375,
+              0.5416666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.664961,
+            0.48644564,
+            0.67215246,
+            0.51261854,
+            0.570923
+          ],
+          "road": {
+            "maskFraction": 0.35,
+            "samplePixels": 20,
+            "region": [
+              0.665625,
+              0.5055555555555555,
+              0.671875,
+              0.5194444444444445
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2227.164306759,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.004352111318439711,
+      "rgbSha256": "2a054a71effd7a5d77c66c4705dc6ec6162f6c0dfda0475b35fd3275aa470b46",
+      "items": [
+        {
+          "box": [
+            0.85601485,
+            0.49446732,
+            0.87219644,
+            0.55846363,
+            0.74194807
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 40,
+            "region": [
+              0.8578125,
+              0.5527777777777778,
+              0.8703125,
+              0.5666666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2510.781798378,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.0016220001270994544,
+      "rgbSha256": "9bd1759b84de4d9019d74241e2c38da9f42d1c38b3d5722dea50a196242d490d",
+      "items": [
+        {
+          "box": [
+            0.5449549,
+            0.5002036,
+            0.55860007,
+            0.55038995,
+            0.74304104
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.546875,
+              0.5444444444444444,
+              0.55625,
+              0.5583333333333333
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.5679125,
+            0.5004944,
+            0.58372796,
+            0.5587565,
+            0.643993
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.5703125,
+              0.5527777777777778,
+              0.58125,
+              0.5666666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2513.847935982,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.0026486663955438416,
+      "rgbSha256": "e810364cb3eccb5ef8769c828496d1c25bfd9559ca60c95f80f85e69404c7f5c",
+      "items": [
+        {
+          "box": [
+            0.54624134,
+            0.50232154,
+            0.5600327,
+            0.5541929,
+            0.7737876
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.5484375,
+              0.5472222222222223,
+              0.5578125,
+              0.5611111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.5691261,
+            0.5088801,
+            0.58435035,
+            0.5637322,
+            0.6927374
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.571875,
+              0.5555555555555556,
+              0.5828125,
+              0.5694444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2516.980728742,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.00459133343611029,
+      "rgbSha256": "b577c3cc25fec0a56346b40fafa0f5b016c7ef2984a2a6c65af2ea67c230d7eb",
+      "items": [
+        {
+          "box": [
+            0.31601304,
+            0.53479415,
+            0.3335921,
+            0.5891111,
+            0.65681964
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 40,
+            "region": [
+              0.31875,
+              0.5833333333333334,
+              0.33125,
+              0.5972222222222222
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.6434664,
+            0.52310914,
+            0.66165596,
+            0.58709884,
+            0.6264393
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 40,
+            "region": [
+              0.646875,
+              0.5805555555555556,
+              0.659375,
+              0.5944444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.6982437,
+            0.557047,
+            0.71095043,
+            0.6030482,
+            0.62327874
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 30,
+            "region": [
+              0.7,
+              0.5972222222222222,
+              0.709375,
+              0.6111111111111112
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2519.979806359,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.004752111181005603,
+      "rgbSha256": "52a4c7741a747c023eae26d40ccaf8c9fb6f14133d4471b80552e48a9cfe60b0",
+      "items": [
+        {
+          "box": [
+            0.8309032,
+            0.50532323,
+            0.8766891,
+            0.70934314,
+            0.884122
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 95,
+            "region": [
+              0.8390625,
+              0.7027777777777777,
+              0.86875,
+              0.7166666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.20991375,
+            0.50239336,
+            0.25615284,
+            0.6790131,
+            0.8805579
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 95,
+            "region": [
+              0.21875,
+              0.6722222222222223,
+              0.2484375,
+              0.6861111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.17089088,
+            0.5054249,
+            0.21598838,
+            0.6945319,
+            0.63251436
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 90,
+            "region": [
+              0.1796875,
+              0.6888888888888889,
+              0.2078125,
+              0.7027777777777777
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2523.11259912,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.0008799997885944322,
+      "rgbSha256": "9a71008a79343e98179deb6ad3ba88f260e43f3404a9ecc5549351e711ce026a",
+      "items": [
+        {
+          "box": [
+            0.8534116,
+            0.5085068,
+            0.9050386,
+            0.7203593,
+            0.8730278
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 105,
+            "region": [
+              0.8625,
+              0.7138888888888889,
+              0.8953125,
+              0.7277777777777777
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.20202345,
+            0.5177788,
+            0.24862316,
+            0.6956629,
+            0.85581726
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 95,
+            "region": [
+              0.2109375,
+              0.6888888888888889,
+              0.240625,
+              0.7027777777777777
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.14959456,
+            0.5146036,
+            0.20252943,
+            0.71718967,
+            0.8134234
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 105,
+            "region": [
+              0.159375,
+              0.7111111111111111,
+              0.1921875,
+              0.725
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2526.245391932,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.0030431110644713044,
+      "rgbSha256": "afaaf640d7499370c38648b5490788abca34e0b8deb0b2d07645702fcd8ee6e9",
+      "items": [
+        {
+          "box": [
+            0.1480951,
+            0.5259733,
+            0.20602904,
+            0.7308691,
+            0.874241
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 115,
+            "region": [
+              0.159375,
+              0.725,
+              0.1953125,
+              0.7388888888888889
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.20130743,
+            0.51359546,
+            0.24994013,
+            0.6958171,
+            0.86649275
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 95,
+            "region": [
+              0.2109375,
+              0.6888888888888889,
+              0.240625,
+              0.7027777777777777
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.8537947,
+            0.5070989,
+            0.90323037,
+            0.72405654,
+            0.8339503
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 100,
+            "region": [
+              0.8625,
+              0.7166666666666667,
+              0.89375,
+              0.7305555555555555
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2529.444839849,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.004595444352162303,
+      "rgbSha256": "2dd7633a97f5b4d9be5e8bdbe91b8cdd8bb82c75a3958bc8740380eb538f4a52",
+      "items": [
+        {
+          "box": [
+            0.19456802,
+            0.5111204,
+            0.24137983,
+            0.70435584,
+            0.8497488
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 95,
+            "region": [
+              0.203125,
+              0.6972222222222222,
+              0.2328125,
+              0.7111111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.85859865,
+            0.5096459,
+            0.9151442,
+            0.7642829,
+            0.7549463
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 115,
+            "region": [
+              0.86875,
+              0.7583333333333333,
+              0.9046875,
+              0.7722222222222223
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.14631256,
+            0.5075397,
+            0.19240838,
+            0.67097795,
+            0.6190873
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 95,
+            "region": [
+              0.1546875,
+              0.6638888888888889,
+              0.184375,
+              0.6777777777777778
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2598.232959381,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.0038254443097685,
+      "rgbSha256": "593541963d22c32e67da6fc4150bdd806fce5820289826e028ab1a9a4db8b011",
+      "items": [
+        {
+          "box": [
+            0.11388311,
+            0.5553821,
+            0.130695,
+            0.6033156,
+            0.8019767
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.1171875,
+              0.5972222222222222,
+              0.128125,
+              0.6111111111111112
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2601.433063595,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.003071666469622869,
+      "rgbSha256": "8f4e741eb0704de005825834b4f5d3d06f0dec8d2e417a7b4f448f0e1dfa4fd9",
+      "items": [
+        {
+          "box": [
+            0.07750755,
+            0.55371,
+            0.093749955,
+            0.5980272,
+            0.5860404
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.0796875,
+              0.5916666666666667,
+              0.090625,
+              0.6055555555555555
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2760.47261726,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.004962222192261834,
+      "rgbSha256": "df176aec9bfd7858708d444ccaa698ecfe7536eab0dd5f919526d42958da4219",
+      "items": [
+        {
+          "box": [
+            0.87782454,
+            0.50292414,
+            0.8870151,
+            0.53452384,
+            0.83781826
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.878125,
+              0.5277777777777778,
+              0.8859375,
+              0.5416666666666666
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2785.134506528,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.004583110694511561,
+      "rgbSha256": "255387a6f113c6a81d017b279ca9f66d47dae54b26dda2824acaca509e94f741",
+      "items": [
+        {
+          "box": [
+            0.36025926,
+            0.49507064,
+            0.37161604,
+            0.5419095,
+            0.5741467
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.3625,
+              0.5361111111111111,
+              0.3703125,
+              0.55
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2788.267055378,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.00017755564840626903,
+      "rgbSha256": "8ccd2203070ae3e6b31d3f6eba5c47386236c43c40effca94b23ebbe1257dbec",
+      "items": [
+        {
+          "box": [
+            0.37332264,
+            0.48338845,
+            0.38808185,
+            0.5398586,
+            0.7842045
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 35,
+            "region": [
+              0.375,
+              0.5333333333333333,
+              0.3859375,
+              0.5472222222222223
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2791.333192982,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.004093111328984378,
+      "rgbSha256": "a49d498867a01e960d288d54c3572ccb440b9f166a58a5aa2d7f0c73eaefa296",
+      "items": [
+        {
+          "box": [
+            0.114742674,
+            0.46873358,
+            0.1334178,
+            0.5375497,
+            0.81670153
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 40,
+            "region": [
+              0.1171875,
+              0.5305555555555556,
+              0.1296875,
+              0.5444444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 2822.393964808,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.0018586665646580514,
+      "rgbSha256": "06ca8816cc0037a4729fa7ba8688d03ea9171fba6513c6f198115db8393767a5",
+      "items": [
+        {
+          "box": [
+            0.48864186,
+            0.48388058,
+            0.4956236,
+            0.5050233,
+            0.6434266
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 20,
+            "region": [
+              0.4890625,
+              0.49722222222222223,
+              0.4953125,
+              0.5111111111111111
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 3056.221392118,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.003229111371183535,
+      "rgbSha256": "6f188cf37d00c155c60ab4e4d0e7fb7ebc24770504821fe467f270479ca1c2d9",
+      "items": [
+        {
+          "box": [
+            0.7196278,
+            0.53130203,
+            0.7289025,
+            0.56166965,
+            0.8140988
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.7203125,
+              0.5555555555555556,
+              0.728125,
+              0.5694444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.93895406,
+            0.5945072,
+            0.9630054,
+            0.661809,
+            0.8004594
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 50,
+            "region": [
+              0.94375,
+              0.6555555555555556,
+              0.959375,
+              0.6694444444444444
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.7902323,
+            0.5562186,
+            0.80214083,
+            0.5905773,
+            0.72030514
+          ],
+          "road": {
+            "maskFraction": 0.0,
+            "samplePixels": 25,
+            "region": [
+              0.7921875,
+              0.5833333333333334,
+              0.8,
+              0.5972222222222222
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    },
+    {
+      "source": 3068.886032034,
+      "group": "other_unlabelled",
+      "ptsErrorMs": 0.001299333234783262,
+      "rgbSha256": "417fb2bf3796d8680d1521e053b3e93b465c2aace1387cdff0f2a0392f73c5b7",
+      "items": [
+        {
+          "box": [
+            0.6553409,
+            0.5567491,
+            0.6797894,
+            0.68552595,
+            0.6368298
+          ],
+          "road": {
+            "maskFraction": 0.18,
+            "samplePixels": 50,
+            "region": [
+              0.659375,
+              0.6777777777777778,
+              0.675,
+              0.6916666666666667
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        },
+        {
+          "box": [
+            0.6186837,
+            0.53879976,
+            0.63824135,
+            0.637345,
+            0.5766733
+          ],
+          "road": {
+            "maskFraction": 0.275,
+            "samplePixels": 40,
+            "region": [
+              0.621875,
+              0.6305555555555555,
+              0.634375,
+              0.6444444444444445
+            ],
+            "bottomClipped": false,
+            "meaning": "Box-bottom image strip overlap; not ego lane, true ground contact or collision risk"
+          },
+          "decision": "retain_candidate"
+        }
+      ]
+    }
+  ]
+}

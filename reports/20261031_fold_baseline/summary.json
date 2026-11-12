@@ -1,0 +1,24 @@
+{
+  "session": "20261031_133147",
+  "status": "STOPPED",
+  "frames": 1915,
+  "spanSeconds": 127.65465555555555,
+  "maxGapMs": 133.3111111111111,
+  "p95GapMs": 66.65555555555613,
+  "gapsOver100Ms": [
+    {
+      "at": 0.0,
+      "gapMs": 133.3111111111111
+    }
+  ],
+  "observedStateChanges": [
+    {
+      "state": "CLOSED",
+      "videoSecondsBracket": [
+        9.00162321596872,
+        9.17162321601063
+      ]
+    }
+  ],
+  "perceptionFileExists": false
+}

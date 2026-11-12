@@ -1,0 +1,38 @@
+[
+  {
+    "scene": "day",
+    "frames": 13,
+    "observations": 143,
+    "localSupported": 11,
+    "globalSupported": 12,
+    "localOnly": 0,
+    "globalOnly": 1
+  },
+  {
+    "scene": "night",
+    "frames": 150,
+    "observations": 1110,
+    "localSupported": 53,
+    "globalSupported": 56,
+    "localOnly": 7,
+    "globalOnly": 10
+  },
+  {
+    "scene": "occlusion",
+    "frames": 6,
+    "observations": 27,
+    "localSupported": 0,
+    "globalSupported": 0,
+    "localOnly": 0,
+    "globalOnly": 0
+  },
+  {
+    "scene": "new_commute",
+    "frames": 56,
+    "observations": 369,
+    "localSupported": 13,
+    "globalSupported": 17,
+    "localOnly": 5,
+    "globalOnly": 9
+  }
+]

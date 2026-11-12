@@ -1,0 +1,333 @@
+{
+  "status": "evaluated",
+  "target": "phone_saved_boxes",
+  "confirmedFrames": 30,
+  "skippedFrames": 0,
+  "iouThreshold": 0.5,
+  "classPolicy": "car/bus/truck grouped; no tracking or subtype accuracy",
+  "tp": 87,
+  "fp": 57,
+  "fn": 9,
+  "precision": 0.6041666666666666,
+  "recall": 0.90625,
+  "groups": {
+    "day": {
+      "samples": 18,
+      "tp": 58,
+      "fp": 39,
+      "fn": 5,
+      "precision": 0.5979381443298969,
+      "recall": 0.9206349206349206
+    },
+    "night": {
+      "samples": 12,
+      "tp": 29,
+      "fp": 18,
+      "fn": 4,
+      "precision": 0.6170212765957447,
+      "recall": 0.8787878787878788
+    }
+  },
+  "rows": [
+    {
+      "sampleId": "1103am-01",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 3,
+      "predicted": 4,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103am-02",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 5,
+      "predicted": 12,
+      "tp": 5,
+      "fp": 7,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103am-03",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 0,
+      "predicted": 2,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103am-04",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 4,
+      "predicted": 5,
+      "tp": 4,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103am-05",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 5,
+      "predicted": 5,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103am-06",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 4,
+      "predicted": 6,
+      "tp": 3,
+      "fp": 3,
+      "fn": 1
+    },
+    {
+      "sampleId": "1103am-07",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 2,
+      "predicted": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103am-08",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 0,
+      "predicted": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103am-09",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 5,
+      "predicted": 7,
+      "tp": 5,
+      "fp": 2,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103am-10",
+      "sessionId": "20261103_073507",
+      "scenario": "day",
+      "truth": 2,
+      "predicted": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "sampleId": "1104am-01",
+      "sessionId": "20261104_073801",
+      "scenario": "day",
+      "truth": 1,
+      "predicted": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1104am-02",
+      "sessionId": "20261104_073801",
+      "scenario": "day",
+      "truth": 3,
+      "predicted": 4,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1104am-03",
+      "sessionId": "20261104_073801",
+      "scenario": "day",
+      "truth": 4,
+      "predicted": 6,
+      "tp": 4,
+      "fp": 2,
+      "fn": 0
+    },
+    {
+      "sampleId": "1104am-04",
+      "sessionId": "20261104_073801",
+      "scenario": "day",
+      "truth": 4,
+      "predicted": 5,
+      "tp": 3,
+      "fp": 2,
+      "fn": 1
+    },
+    {
+      "sampleId": "1104am-05",
+      "sessionId": "20261104_073801",
+      "scenario": "day",
+      "truth": 6,
+      "predicted": 7,
+      "tp": 6,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1104am-06",
+      "sessionId": "20261104_073801",
+      "scenario": "day",
+      "truth": 3,
+      "predicted": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 2
+    },
+    {
+      "sampleId": "1104am-07",
+      "sessionId": "20261104_073801",
+      "scenario": "day",
+      "truth": 5,
+      "predicted": 6,
+      "tp": 5,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1104am-08",
+      "sessionId": "20261104_073801",
+      "scenario": "day",
+      "truth": 7,
+      "predicted": 19,
+      "tp": 6,
+      "fp": 13,
+      "fn": 1
+    },
+    {
+      "sampleId": "1103pm-01",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 0,
+      "predicted": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103pm-02",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 1,
+      "predicted": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103pm-03",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 2,
+      "predicted": 3,
+      "tp": 2,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103pm-04",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 1,
+      "predicted": 3,
+      "tp": 1,
+      "fp": 2,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103pm-05",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 4,
+      "predicted": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103pm-06",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 4,
+      "predicted": 6,
+      "tp": 4,
+      "fp": 2,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103pm-07",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 5,
+      "predicted": 6,
+      "tp": 5,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103pm-08",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 4,
+      "predicted": 5,
+      "tp": 3,
+      "fp": 2,
+      "fn": 1
+    },
+    {
+      "sampleId": "1103pm-09",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 5,
+      "predicted": 6,
+      "tp": 3,
+      "fp": 3,
+      "fn": 2
+    },
+    {
+      "sampleId": "1103pm-10",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 3,
+      "predicted": 4,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "sampleId": "1103pm-11",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 3,
+      "predicted": 6,
+      "tp": 2,
+      "fp": 4,
+      "fn": 1
+    },
+    {
+      "sampleId": "1103pm-12",
+      "sessionId": "20261103_211511",
+      "scenario": "night",
+      "truth": 1,
+      "predicted": 3,
+      "tp": 1,
+      "fp": 2,
+      "fn": 0
+    }
+  ]
+}

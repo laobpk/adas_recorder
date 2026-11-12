@@ -1,0 +1,45 @@
+{
+  "session": "20261106_073531",
+  "source": "manual two points + existing/default other side",
+  "left": {
+    "slope": -0.5757166679901534,
+    "intercept": 0.7644734924164219,
+    "sourceSeconds": 211.0,
+    "points": [
+      [
+        0.43833,
+        0.5665
+      ],
+      [
+        0.36583,
+        0.69243
+      ]
+    ],
+    "driftFromDefaultPx": 27.7
+  },
+  "right": {
+    "slope": 0.5440027929145829,
+    "intercept": 0.22918344857008793,
+    "residual": 0.002100450442823476,
+    "rows": 3,
+    "sourceSeconds": 336.684,
+    "clickedPoints": [
+      [
+        0.5556,
+        0.6
+      ],
+      [
+        0.6535,
+        0.78
+      ]
+    ],
+    "fitRows": 3,
+    "fitApplied": true,
+    "driftFromDefaultPx": 2.0
+  },
+  "metricValidated": false,
+  "notes": [
+    "image-space only",
+    "manual clicks on a hug frame"
+  ]
+}

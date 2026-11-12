@@ -1,0 +1,11 @@
+{
+  "sourceSignature": {
+    "videoBytes": 1055784550,
+    "videoMtimeNs": 1792752631000000000,
+    "metadataSha256": "babf85878ee2ac564be08dabf5a07877b777e43332937359059b9ed9c248e394"
+  },
+  "cases": [],
+  "parentCandidatesSha256": "38fd831dfaba63571de8fa5e33487698f5053be7f319a7dba3f66f060fa89986",
+  "modelEvidenceSha256": "3de0ebc4bfd027218ff81bb5b3e07196040c1ae0b851264f4b85774bf8470c29",
+  "scope": "Additional proposals only, not confirmed signs; only frames represented by original candidates"
+}

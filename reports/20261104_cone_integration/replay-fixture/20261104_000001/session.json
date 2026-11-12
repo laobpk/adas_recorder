@@ -1,0 +1,8 @@
+{
+  "id": "20261104_000001",
+  "startedElapsedNs": 89112513742694,
+  "startedWallMs": 1793794040455,
+  "events": [],
+  "testFixture": true,
+  "note": "Synthetic session envelope around unchanged real instrumentation artifacts; not a commute session"
+}

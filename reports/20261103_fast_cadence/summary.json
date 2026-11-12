@@ -1,0 +1,9 @@
+{
+  "records": 28,
+  "pipelineMedianMs": 344.7770315,
+  "observedCompletionHz": 1.8745017336174117,
+  "configuredIntervalMs": 500,
+  "minimumStartGapMs": 527.33802,
+  "videoFrames": 221,
+  "maxVideoGap": 0.1333111111111111
+}

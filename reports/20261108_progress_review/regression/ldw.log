@@ -1,0 +1,13 @@
+test_inside_frames_do_not_fire (test_shadow_ldw.ShadowLdwTests.test_inside_frames_do_not_fire) ... ok
+test_low_speed_is_unknown (test_shadow_ldw.ShadowLdwTests.test_low_speed_is_unknown) ... ok
+test_missing_time_cannot_join_single_observations (test_shadow_ldw.ShadowLdwTests.test_missing_time_cannot_join_single_observations) ... ok
+test_right_side_and_merging (test_shadow_ldw.ShadowLdwTests.test_right_side_and_merging) ... ok
+test_separate_events_when_gap_is_large (test_shadow_ldw.ShadowLdwTests.test_separate_events_when_gap_is_large) ... ok
+test_single_close_frame_is_not_an_event (test_shadow_ldw.ShadowLdwTests.test_single_close_frame_is_not_an_event) ... ok
+test_sustained_crossed_is_an_event (test_shadow_ldw.ShadowLdwTests.test_sustained_crossed_is_an_event) ... ok
+test_two_close_frames_make_an_event (test_shadow_ldw.ShadowLdwTests.test_two_close_frames_make_an_event) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

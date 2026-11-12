@@ -1,0 +1,487 @@
+{
+  "inputSha256": "5e693f0b3c465258fb5ed8b2cf2c5edd12493d9798c93aced0dcdf6e5c44334e",
+  "scope": "OCR only; no sign semantics or effective speed limit",
+  "versions": {
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.31.0",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "modelHashes": {
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+  },
+  "rows": [
+    {
+      "caseId": "case-000",
+      "sessionId": "20261022_073907",
+      "time": 540.0485333333334,
+      "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+      "candidatePixels": [
+        614,
+        250,
+        636,
+        275
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        614,
+        250,
+        636,
+        275
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.6366344999987632,
+          "readings": [
+            {
+              "text": "80",
+              "score": 0.95512,
+              "integerReading": 80,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                21.3125,
+                0.0
+              ],
+              [
+                21.3125,
+                24.21875
+              ],
+              [
+                0.0,
+                24.21875
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.1748057999939192,
+          "readings": [
+            {
+              "text": "80",
+              "score": 0.97034,
+              "integerReading": 80,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                21.75,
+                0.0
+              ],
+              [
+                21.75,
+                24.75
+              ],
+              [
+                0.0,
+                24.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "case-001",
+      "sessionId": "20261022_073907",
+      "time": 540.0485333333334,
+      "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+      "candidatePixels": [
+        805,
+        252,
+        825,
+        275
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        805,
+        252,
+        825,
+        275
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.12962590000825003,
+          "readings": [
+            {
+              "text": "40",
+              "score": 0.9984,
+              "integerReading": 40,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                19.375,
+                0.0
+              ],
+              [
+                19.375,
+                22.28125
+              ],
+              [
+                0.0,
+                22.28125
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.12831320002442226,
+          "readings": [
+            {
+              "text": "40",
+              "score": 0.99771,
+              "integerReading": 40,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                19.75,
+                0.0
+              ],
+              [
+                19.75,
+                22.75
+              ],
+              [
+                0.0,
+                22.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "case-002",
+      "sessionId": "20261022_073907",
+      "time": 540.5151222222222,
+      "imageSha256": "5c0516ad305fd8cc81197354f3735e010de4cd39613cd65b8b75922661cefac2",
+      "candidatePixels": [
+        625,
+        203,
+        656,
+        234
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        625,
+        203,
+        656,
+        234
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.14346809999551624,
+          "readings": [
+            {
+              "text": "80",
+              "score": 0.99884,
+              "integerReading": 80,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                30.0,
+                0.0
+              ],
+              [
+                30.0,
+                30.0
+              ],
+              [
+                0.0,
+                30.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.13073370000347495,
+          "readings": [
+            {
+              "text": "80",
+              "score": 0.99818,
+              "integerReading": 80,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                30.75,
+                0.0
+              ],
+              [
+                30.75,
+                30.75
+              ],
+              [
+                0.0,
+                30.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "case-003",
+      "sessionId": "20261022_073907",
+      "time": 540.7817444444445,
+      "imageSha256": "32eda8c252eaa0f78dfd9e30b9c663e274b9468c017143893d4224e84bfc71e8",
+      "candidatePixels": [
+        637,
+        160,
+        670,
+        196
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        637,
+        160,
+        670,
+        196
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.2218216999899596,
+          "readings": [
+            {
+              "text": "80",
+              "score": 0.99805,
+              "integerReading": 80,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                32.0,
+                0.0
+              ],
+              [
+                32.0,
+                35.0
+              ],
+              [
+                0.0,
+                35.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.14422350001404993,
+          "readings": [
+            {
+              "text": "80",
+              "score": 0.99046,
+              "integerReading": 80,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                32.75,
+                0.0
+              ],
+              [
+                32.75,
+                35.75
+              ],
+              [
+                0.0,
+                35.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "case-004",
+      "sessionId": "20261022_073907",
+      "time": 541.0483666666667,
+      "imageSha256": "45f7ea653fefc6eef15fa3aa821bb466931d2f2d594e60c4ed6a31c93ecd2580",
+      "candidatePixels": [
+        1078,
+        89,
+        1122,
+        136
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        1078,
+        89,
+        1122,
+        136
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.1500250999815762,
+          "readings": [
+            {
+              "text": "40",
+              "score": 0.99964,
+              "integerReading": 40,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                43.0,
+                0.0
+              ],
+              [
+                43.0,
+                46.0
+              ],
+              [
+                0.0,
+                46.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.1545293999952264,
+          "readings": [
+            {
+              "text": "40",
+              "score": 0.99948,
+              "integerReading": 40,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                43.75,
+                0.0
+              ],
+              [
+                43.75,
+                46.75
+              ],
+              [
+                0.0,
+                46.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    }
+  ]
+}

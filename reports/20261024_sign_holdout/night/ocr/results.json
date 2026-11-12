@@ -1,0 +1,1433 @@
+{
+  "inputSha256": "38fd831dfaba63571de8fa5e33487698f5053be7f319a7dba3f66f060fa89986",
+  "scope": "OCR only; no sign semantics or effective speed limit",
+  "versions": {
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.31.0",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "modelHashes": {
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+  },
+  "rows": [
+    {
+      "caseId": "candidate-00",
+      "sessionId": "20261023_180335",
+      "time": 80.03327777777778,
+      "imageSha256": "aab57b663883653d42257dae222cccc6c56ac84f6945513de39a6b0320cf78e3",
+      "candidatePixels": [
+        664,
+        228,
+        710,
+        273
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        664,
+        228,
+        710,
+        273
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 1.0481769000034546,
+          "readings": [
+            {
+              "text": "0",
+              "score": 0.97231,
+              "integerReading": 0,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                45.0,
+                0.0
+              ],
+              [
+                45.0,
+                44.0
+              ],
+              [
+                0.0,
+                44.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.27222270000493154,
+          "readings": [
+            {
+              "text": "0",
+              "score": 0.96421,
+              "integerReading": 0,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                45.75,
+                0.0
+              ],
+              [
+                45.75,
+                44.75
+              ],
+              [
+                0.0,
+                44.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-01",
+      "sessionId": "20261023_180335",
+      "time": 110.0281,
+      "imageSha256": "ea9a81ca3cb0044b6dbbc857731052ae6fb84bac4ed3f59790606c7621efe58f",
+      "candidatePixels": [
+        588,
+        184,
+        646,
+        243
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        588,
+        184,
+        646,
+        243
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.32092489999195095,
+          "readings": [
+            {
+              "text": "0",
+              "score": 0.97783,
+              "integerReading": 0,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                57.0,
+                0.0
+              ],
+              [
+                57.0,
+                58.0
+              ],
+              [
+                0.0,
+                58.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.3478400000021793,
+          "readings": [
+            {
+              "text": "0",
+              "score": 0.96723,
+              "integerReading": 0,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                57.75,
+                0.0
+              ],
+              [
+                57.75,
+                58.75
+              ],
+              [
+                0.0,
+                58.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-02",
+      "sessionId": "20261023_180335",
+      "time": 360.05162222222225,
+      "imageSha256": "53d69f0a4fb561b5ce9f322b8236352a867878b1b9f2ae07113baff9544991d2",
+      "candidatePixels": [
+        322,
+        352,
+        364,
+        391
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        322,
+        352,
+        364,
+        391
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.3074784000054933,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.293814000004204,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-03",
+      "sessionId": "20261023_180335",
+      "time": 380.04816666666665,
+      "imageSha256": "953a726e287b375a044c673b7c8b4065596e682f95a66ef46f33d31b2de92548",
+      "candidatePixels": [
+        330,
+        352,
+        364,
+        389
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        330,
+        352,
+        364,
+        389
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.28002819999528583,
+          "readings": [
+            {
+              "text": "P",
+              "score": 0.5911,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                33.0,
+                0.0
+              ],
+              [
+                33.0,
+                36.0
+              ],
+              [
+                0.0,
+                36.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.3511501000029966,
+          "readings": [
+            {
+              "text": "P",
+              "score": 0.73321,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                33.75,
+                0.0
+              ],
+              [
+                33.75,
+                36.75
+              ],
+              [
+                0.0,
+                36.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-04",
+      "sessionId": "20261023_180335",
+      "time": 670.0648,
+      "imageSha256": "b37b231f4d443c8aea2b54fa4f44aff72104894f451d0aa7636dff4911716ff0",
+      "candidatePixels": [
+        504,
+        282,
+        545,
+        311
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        504,
+        282,
+        545,
+        311
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.27266339999914635,
+          "readings": [
+            {
+              "text": "三",
+              "score": 0.5236,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                39.71875,
+                0.0
+              ],
+              [
+                39.71875,
+                28.09375
+              ],
+              [
+                0.0,
+                28.09375
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.5101298000081442,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-05",
+      "sessionId": "20261023_180335",
+      "time": 710.0478888888889,
+      "imageSha256": "4c2e48fb9f28c820c74d9d366f2df826bbd0d2ae27c4681c59f685034a949fbb",
+      "candidatePixels": [
+        479,
+        366,
+        520,
+        398
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        479,
+        366,
+        520,
+        398
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.6282619999983581,
+          "readings": [
+            {
+              "text": "2",
+              "score": 0.51381,
+              "integerReading": 2,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                31.0
+              ],
+              [
+                0.0,
+                31.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.30032239999854937,
+          "readings": [
+            {
+              "text": "2",
+              "score": 0.54362,
+              "integerReading": 2,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                40.75,
+                0.0
+              ],
+              [
+                40.75,
+                31.75
+              ],
+              [
+                0.0,
+                31.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-06",
+      "sessionId": "20261023_180335",
+      "time": 750.0409777777778,
+      "imageSha256": "963589b6fe6c12f925c4616177e40f6c03037c21d8ccbc5e6aa9bd41b663ac78",
+      "candidatePixels": [
+        724,
+        450,
+        784,
+        505
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        724,
+        450,
+        784,
+        505
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.2019923000043491,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.19697509999969043,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-07",
+      "sessionId": "20261023_180335",
+      "time": 760.0392555555555,
+      "imageSha256": "f485042a30166f30bf4628a8678de0c0b1c8b7b597f2c46223608dce4e43754c",
+      "candidatePixels": [
+        830,
+        450,
+        900,
+        505
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        830,
+        450,
+        900,
+        505
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.1770202000043355,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.165153999987524,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-08",
+      "sessionId": "20261023_180335",
+      "time": 790.0340777777777,
+      "imageSha256": "4d391f2d7a30ba3b26385e7ff6092fc128b13eb8532171e753a4c327a59455c6",
+      "candidatePixels": [
+        1010,
+        360,
+        1081,
+        414
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        1010,
+        360,
+        1081,
+        414
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.5291746000002604,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.29073439999774564,
+          "readings": [
+            {
+              "text": "2",
+              "score": 0.53479,
+              "integerReading": 2,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                70.75,
+                2.0
+              ],
+              [
+                70.75,
+                53.75
+              ],
+              [
+                0.0,
+                53.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-09",
+      "sessionId": "20261023_180335",
+      "time": 790.0340777777777,
+      "imageSha256": "4d391f2d7a30ba3b26385e7ff6092fc128b13eb8532171e753a4c327a59455c6",
+      "candidatePixels": [
+        1116,
+        370,
+        1166,
+        406
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        1116,
+        370,
+        1166,
+        406
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.35313599999062717,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.1956443999952171,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-10",
+      "sessionId": "20261023_180335",
+      "time": 940.0082,
+      "imageSha256": "06292eb155cd57aa4b25f4783aaf0de89a48b75784095d9dd83df2450a72ab91",
+      "candidatePixels": [
+        675,
+        352,
+        712,
+        388
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        675,
+        352,
+        712,
+        388
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.2943156999972416,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.4509514999954263,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-11",
+      "sessionId": "20261023_180335",
+      "time": 960.0047555555556,
+      "imageSha256": "819ad4809720d36d180ad88f2188a9abae219d08edd5e5c76688a63d374e946a",
+      "candidatePixels": [
+        303,
+        354,
+        346,
+        388
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        303,
+        354,
+        346,
+        388
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.31220549999852665,
+          "readings": [
+            {
+              "text": "1",
+              "score": 0.97467,
+              "integerReading": 1,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                42.0,
+                0.0
+              ],
+              [
+                42.0,
+                33.0
+              ],
+              [
+                0.0,
+                33.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.5781099000014365,
+          "readings": [
+            {
+              "text": "1",
+              "score": 0.94286,
+              "integerReading": 1,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                42.75,
+                0.0
+              ],
+              [
+                42.75,
+                33.75
+              ],
+              [
+                0.0,
+                33.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-12",
+      "sessionId": "20261023_180335",
+      "time": 1360.0024,
+      "imageSha256": "2f1ff4ce04f3a54624982ceddf78a2b65d6a8079d91e33b1cc565e37188a27dd",
+      "candidatePixels": [
+        368,
+        352,
+        432,
+        401
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        368,
+        352,
+        432,
+        401
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.5444550999964122,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.4818539999978384,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-13",
+      "sessionId": "20261023_180335",
+      "time": 1370.0006777777778,
+      "imageSha256": "3c91916dc5e7d83b4272d0ba39dc3b1f45d203f758305b74e0fe103fd093a079",
+      "candidatePixels": [
+        88,
+        348,
+        138,
+        384
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        88,
+        348,
+        138,
+        384
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.4475010000023758,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.5013515000027837,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-14",
+      "sessionId": "20261023_180335",
+      "time": 1720.0069444444443,
+      "imageSha256": "cc6e663391223f31e201ab7570bfc54477526a917fdf0be72ec56969150544f0",
+      "candidatePixels": [
+        978,
+        300,
+        1038,
+        342
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        978,
+        300,
+        1038,
+        342
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.6582265000033658,
+          "readings": [
+            {
+              "text": "国",
+              "score": 0.54312,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                59.0,
+                0.0
+              ],
+              [
+                59.0,
+                41.0
+              ],
+              [
+                0.0,
+                41.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.3642025000008289,
+          "readings": [
+            {
+              "text": "国",
+              "score": 0.76532,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                59.75,
+                0.0
+              ],
+              [
+                59.75,
+                41.75
+              ],
+              [
+                0.0,
+                41.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-15",
+      "sessionId": "20261023_180335",
+      "time": 1920.0391,
+      "imageSha256": "ff80d7b96dc5893736ff39f022c812ea1974a227d20381a8dc3d0555fd7f42cb",
+      "candidatePixels": [
+        530,
+        450,
+        608,
+        505
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        530,
+        450,
+        608,
+        505
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.30753530000220053,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.38055010000243783,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-16",
+      "sessionId": "20261023_180335",
+      "time": 1970.0404888888888,
+      "imageSha256": "ae04f05bf7e09c6c316cbf31657e8f16a06e38148162363d33a387a2952bfcda",
+      "candidatePixels": [
+        1032,
+        236,
+        1076,
+        267
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        1032,
+        236,
+        1076,
+        267
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.38333460000285413,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.32573060000140686,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-17",
+      "sessionId": "20261023_180335",
+      "time": 2000.0253,
+      "imageSha256": "4dadcc65014042ad127b5da7d171ec71103b1ae9a3d69cc9748ca0e746152061",
+      "candidatePixels": [
+        1206,
+        246,
+        1254,
+        288
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        1206,
+        246,
+        1254,
+        288
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.388478099994245,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.2893975000042701,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-18",
+      "sessionId": "20261023_180335",
+      "time": 2070.0132222222223,
+      "imageSha256": "9ddfb4b62815bf27c7d4e3d14274eb5734969e260a7fc5da062ed62c18f4e592",
+      "candidatePixels": [
+        630,
+        462,
+        670,
+        504
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        630,
+        462,
+        670,
+        504
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.2074484000040684,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.18714550000731833,
+          "readings": [
+            {
+              "text": "日",
+              "score": 0.71568,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.25,
+                0.0
+              ],
+              [
+                37.25,
+                0.0
+              ],
+              [
+                36.5,
+                41.75
+              ],
+              [
+                0.0,
+                41.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-19",
+      "sessionId": "20261023_180335",
+      "time": 2230.052277777778,
+      "imageSha256": "30bc53df645f555f9745bd5c835e4387d568c84af2eb92a19ce0533a77764913",
+      "candidatePixels": [
+        1106,
+        296,
+        1173,
+        362
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        1106,
+        296,
+        1173,
+        362
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.3737243000068702,
+          "readings": [
+            {
+              "text": "1",
+              "score": 0.59387,
+              "integerReading": 1,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                33.0,
+                45.0
+              ],
+              [
+                66.0,
+                45.0
+              ],
+              [
+                66.0,
+                65.0
+              ],
+              [
+                33.0,
+                65.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.3928312000061851,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-20",
+      "sessionId": "20261023_180335",
+      "time": 2230.052277777778,
+      "imageSha256": "30bc53df645f555f9745bd5c835e4387d568c84af2eb92a19ce0533a77764913",
+      "candidatePixels": [
+        1109,
+        246,
+        1166,
+        298
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        1109,
+        246,
+        1166,
+        298
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.22199960000580177,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.10213630000362173,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-21",
+      "sessionId": "20261023_180335",
+      "time": 2550.063722222222,
+      "imageSha256": "4893d01f35e0b8dc13e6cff7686222ef81903bd7a28e980d04beb24528eb7701",
+      "candidatePixels": [
+        478,
+        472,
+        528,
+        505
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        478,
+        472,
+        528,
+        505
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.21473989999503829,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.116605500006699,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-22",
+      "sessionId": "20261023_180335",
+      "time": 2710.0361222222223,
+      "imageSha256": "d13bdf065e2174f9956eb69000de4353d641c222fcfd8e90b6b6224a0cb923df",
+      "candidatePixels": [
+        456,
+        302,
+        510,
+        348
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        456,
+        302,
+        510,
+        348
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.20734239999728743,
+          "readings": [
+            {
+              "text": "O",
+              "score": 0.69848,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                53.0,
+                0.0
+              ],
+              [
+                53.0,
+                45.0
+              ],
+              [
+                0.0,
+                45.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.21367260000261012,
+          "readings": [
+            {
+              "text": "O",
+              "score": 0.80145,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                53.75,
+                0.0
+              ],
+              [
+                53.75,
+                45.75
+              ],
+              [
+                0.0,
+                45.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-23",
+      "sessionId": "20261023_180335",
+      "time": 2730.0326666666665,
+      "imageSha256": "26ce8752e42c360e40f56adaed237d49c9e1be50147bbce4ca0384d88b2ec7bd",
+      "candidatePixels": [
+        1213,
+        129,
+        1241,
+        159
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        1213,
+        129,
+        1241,
+        159
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.09216220000234898,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.10245450001093559,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    }
+  ]
+}

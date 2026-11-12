@@ -1,0 +1,12 @@
+{
+  "window": [
+    1080.0,
+    1110.0
+  ],
+  "hz": 10.0,
+  "samples": 281,
+  "ttcSamples": 262,
+  "minTtcS": 3.96,
+  "events": [],
+  "eventCount": 0
+}

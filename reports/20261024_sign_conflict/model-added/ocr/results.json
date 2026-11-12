@@ -1,0 +1,111 @@
+{
+  "inputSha256": "5ea87089efc2e8652d5d85dee8cb810965fb655e702867691f0995f81002ae4d",
+  "scope": "OCR only; no sign semantics or effective speed limit",
+  "versions": {
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.31.0",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "modelHashes": {
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+  },
+  "rows": [
+    {
+      "caseId": "model-candidate-00",
+      "sessionId": "20261022_073907",
+      "time": 2131.0406444444443,
+      "imageSha256": "b3aca870f8581f63b2982e21f9da8de0b1df19a8eac1589a1ee3b5b7ef36d05c",
+      "candidatePixels": [
+        959,
+        244,
+        1028,
+        308
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        959,
+        244,
+        1028,
+        308
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.5307210999890231,
+          "readings": [
+            {
+              "text": "60",
+              "score": 0.99578,
+              "integerReading": 60,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                68.0,
+                0.0
+              ],
+              [
+                68.0,
+                63.0
+              ],
+              [
+                0.0,
+                63.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.14009849999274593,
+          "readings": [
+            {
+              "text": "60",
+              "score": 0.9968,
+              "integerReading": 60,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                68.75,
+                0.0
+              ],
+              [
+                68.75,
+                63.75
+              ],
+              [
+                0.0,
+                63.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    }
+  ]
+}

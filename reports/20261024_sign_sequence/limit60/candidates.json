@@ -1,0 +1,151 @@
+{
+  "inputSha256": "5787a59957f09e8010e6356a3df56c2e5106b6fe7a9ee64bae69e3bfbcdb7f62",
+  "sourceSignature": {
+    "videoBytes": 1220245907,
+    "videoMtimeNs": 1792715589000000000,
+    "metadataSha256": "636e35a07916d0df6d17f68a0a450371c8603dac1e9a094d6284b93038d5f7dc"
+  },
+  "scope": "Red-shape candidates in selected window only",
+  "cases": [
+    {
+      "id": "frame-00-candidate-00",
+      "sessionId": "20261023_073854",
+      "time": 2029.0619555555556,
+      "box": [
+        0.4953125,
+        0.4861111111111111,
+        0.5140625,
+        0.5194444444444445
+      ],
+      "frame": {
+        "index": 0,
+        "requestedTime": 2029.0,
+        "actualTime": 2029.0619555555556,
+        "image": "frame-00.png",
+        "imageSha256": "541e53e9ab9fe7f8f05d437499c2fdf4978a1c9b0864ea26d505e3afbcbac52a"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "frame-01-candidate-01",
+      "sessionId": "20261023_073854",
+      "time": 2029.5285444444444,
+      "box": [
+        0.5140625,
+        0.475,
+        0.534375,
+        0.5152777777777777
+      ],
+      "frame": {
+        "index": 1,
+        "requestedTime": 2029.5,
+        "actualTime": 2029.5285444444444,
+        "image": "frame-01.png",
+        "imageSha256": "dee8efa43ced7eedd2f119d894ae2acc664c8b83e22c60af9bcd4641070b7bf0"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "frame-02-candidate-02",
+      "sessionId": "20261023_073854",
+      "time": 2030.0617777777777,
+      "box": [
+        0.546875,
+        0.44722222222222224,
+        0.5734375,
+        0.4986111111111111
+      ],
+      "frame": {
+        "index": 2,
+        "requestedTime": 2030.0,
+        "actualTime": 2030.0617777777777,
+        "image": "frame-02.png",
+        "imageSha256": "0b7c832a1567973d8e1786c2192cb1bc385b25786321da80d4312af63f9e3c72"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "frame-03-candidate-03",
+      "sessionId": "20261023_073854",
+      "time": 2030.5283666666667,
+      "box": [
+        0.6,
+        0.4083333333333333,
+        0.6375,
+        0.475
+      ],
+      "frame": {
+        "index": 3,
+        "requestedTime": 2030.5,
+        "actualTime": 2030.5283666666667,
+        "image": "frame-03.png",
+        "imageSha256": "7ac48919e88e1f730e239e5f03bbef9b6082ef9be89257d1397cc7d9535ce2a7"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "frame-04-candidate-04",
+      "sessionId": "20261023_073854",
+      "time": 2031.061611111111,
+      "box": [
+        0.7625,
+        0.2833333333333333,
+        0.8390625,
+        0.40555555555555556
+      ],
+      "frame": {
+        "index": 4,
+        "requestedTime": 2031.0,
+        "actualTime": 2031.061611111111,
+        "image": "frame-04.png",
+        "imageSha256": "2e6155dbca4c9799a65221777d6cf84fda19cfaa44cff43e4e8c01059421e0e7"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "frame-05-candidate-05",
+      "sessionId": "20261023_073854",
+      "time": 2031.5282,
+      "box": [
+        0.5109375,
+        0.48055555555555557,
+        0.5296875,
+        0.5166666666666667
+      ],
+      "frame": {
+        "index": 5,
+        "requestedTime": 2031.5,
+        "actualTime": 2031.5282,
+        "image": "frame-05.png",
+        "imageSha256": "df13a7593c1a451cfcaaee2a63a443d8404c02326712d7eb405dd45199de2a85"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "frame-06-candidate-06",
+      "sessionId": "20261023_073854",
+      "time": 2032.0614333333333,
+      "box": [
+        0.5390625,
+        0.4583333333333333,
+        0.5640625,
+        0.5083333333333333
+      ],
+      "frame": {
+        "index": 6,
+        "requestedTime": 2032.0,
+        "actualTime": 2032.0614333333333,
+        "image": "frame-06.png",
+        "imageSha256": "6a8907cfa52b05b8a6ec0cbc31c8e2d5ef637d0bd38e058b59f19c9dcea3f97a"
+      },
+      "signType": "unknown",
+      "groundTruth": false
+    }
+  ]
+}

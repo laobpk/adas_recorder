@@ -1,0 +1,9 @@
+{
+  "sha256": "d23a393cc3eed178531b9c64be91ff16c1cd37fb7b946b896460678e8a00c306",
+  "features": [
+    "preview toggle",
+    "500ms experimental cadence"
+  ],
+  "defaultIntervalMs": 1000,
+  "modelsIncluded": false
+}

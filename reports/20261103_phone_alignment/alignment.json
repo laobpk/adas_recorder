@@ -1,0 +1,171 @@
+{
+  "observations": 3879,
+  "nonempty": 3776,
+  "sensorTimestampExactCallbackMatches": 3879,
+  "isolatedEmptyCandidates": 20,
+  "sampled": [
+    {
+      "row": 1,
+      "sourceSeconds": 1.075163541,
+      "decodedPtsSeconds": 1.0751666666666666,
+      "matchErrorMs": 0.0031256666666035215,
+      "boxCount": 1
+    },
+    {
+      "row": 8,
+      "sourceSeconds": 8.34057651,
+      "decodedPtsSeconds": 8.340577777777778,
+      "matchErrorMs": 0.001267777777869128,
+      "boxCount": 1
+    },
+    {
+      "row": 9,
+      "sourceSeconds": 9.34040401,
+      "decodedPtsSeconds": 9.3404,
+      "matchErrorMs": 0.004009999999610159,
+      "boxCount": 0
+    },
+    {
+      "row": 10,
+      "sourceSeconds": 10.34023151,
+      "decodedPtsSeconds": 10.340233333333334,
+      "matchErrorMs": 0.0018233333332062784,
+      "boxCount": 1
+    },
+    {
+      "row": 381,
+      "sourceSeconds": 396.606914323,
+      "decodedPtsSeconds": 396.6069111111111,
+      "matchErrorMs": 0.0032118888952936686,
+      "boxCount": 5
+    },
+    {
+      "row": 724,
+      "sourceSeconds": 753.360082219,
+      "decodedPtsSeconds": 753.3600777777777,
+      "matchErrorMs": 0.00444122224507737,
+      "boxCount": 4
+    },
+    {
+      "row": 744,
+      "sourceSeconds": 774.219658407,
+      "decodedPtsSeconds": 774.2196555555555,
+      "matchErrorMs": 0.0028514444920801907,
+      "boxCount": 2
+    },
+    {
+      "row": 745,
+      "sourceSeconds": 775.286141063,
+      "decodedPtsSeconds": 775.2861444444444,
+      "matchErrorMs": 0.0033814444577728864,
+      "boxCount": 0
+    },
+    {
+      "row": 746,
+      "sourceSeconds": 776.285968563,
+      "decodedPtsSeconds": 776.2859666666667,
+      "matchErrorMs": 0.0018963332877319772,
+      "boxCount": 1
+    },
+    {
+      "row": 747,
+      "sourceSeconds": 777.352451219,
+      "decodedPtsSeconds": 777.3524555555556,
+      "matchErrorMs": 0.004336555548434262,
+      "boxCount": 0
+    },
+    {
+      "row": 748,
+      "sourceSeconds": 778.417880002,
+      "decodedPtsSeconds": 778.4178777777778,
+      "matchErrorMs": 0.0022242221575652366,
+      "boxCount": 1
+    },
+    {
+      "row": 967,
+      "sourceSeconds": 1006.251228055,
+      "decodedPtsSeconds": 1006.2512333333333,
+      "matchErrorMs": 0.005278333333080809,
+      "boxCount": 2
+    },
+    {
+      "row": 968,
+      "sourceSeconds": 1007.31771066,
+      "decodedPtsSeconds": 1007.3177111111111,
+      "matchErrorMs": 0.00045111107738193823,
+      "boxCount": 0
+    },
+    {
+      "row": 969,
+      "sourceSeconds": 1008.31753816,
+      "decodedPtsSeconds": 1008.3175444444445,
+      "matchErrorMs": 0.0062844444528309396,
+      "boxCount": 2
+    },
+    {
+      "row": 1091,
+      "sourceSeconds": 1135.096251429,
+      "decodedPtsSeconds": 1135.0962555555554,
+      "matchErrorMs": 0.0041265554955316475,
+      "boxCount": 3
+    },
+    {
+      "row": 1434,
+      "sourceSeconds": 1491.367893606,
+      "decodedPtsSeconds": 1491.367888888889,
+      "matchErrorMs": 0.004717111096397275,
+      "boxCount": 3
+    },
+    {
+      "row": 1777,
+      "sourceSeconds": 1847.704412279,
+      "decodedPtsSeconds": 1847.704411111111,
+      "matchErrorMs": 0.0011678889677568804,
+      "boxCount": 6
+    },
+    {
+      "row": 2120,
+      "sourceSeconds": 2204.045057684,
+      "decodedPtsSeconds": 2204.0450555555553,
+      "matchErrorMs": 0.0021284445210767444,
+      "boxCount": 6
+    },
+    {
+      "row": 2466,
+      "sourceSeconds": 2564.114918384,
+      "decodedPtsSeconds": 2564.114922222222,
+      "matchErrorMs": 0.0038382222555810586,
+      "boxCount": 4
+    },
+    {
+      "row": 2812,
+      "sourceSeconds": 2923.788050192,
+      "decodedPtsSeconds": 2923.7880555555557,
+      "matchErrorMs": 0.0053635558288078755,
+      "boxCount": 8
+    },
+    {
+      "row": 3162,
+      "sourceSeconds": 3287.593020784,
+      "decodedPtsSeconds": 3287.5930222222223,
+      "matchErrorMs": 0.0014382221706910059,
+      "boxCount": 8
+    },
+    {
+      "row": 3505,
+      "sourceSeconds": 3644.065304349,
+      "decodedPtsSeconds": 3644.0653,
+      "matchErrorMs": 0.004348999937064946,
+      "boxCount": 8
+    },
+    {
+      "row": 3867,
+      "sourceSeconds": 4019.915044271,
+      "decodedPtsSeconds": 4019.9150444444444,
+      "matchErrorMs": 0.0001734442776069045,
+      "boxCount": 2
+    }
+  ],
+  "method": "Nearest decoded MP4 PTS to sensor timestamp minus first callback timestamp; source-frame audit, not completion-time display. No model rerun.",
+  "limitations": "Count changes do not prove missed cars; candidates need visual review. Not full accuracy evaluation."
+}

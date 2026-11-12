@@ -1,0 +1,40 @@
+[
+  {
+    "name": "real",
+    "boxes": 4,
+    "maxAbsDifference": 5.3668975819043396e-08
+  },
+  {
+    "name": "random-wide",
+    "boxes": 104,
+    "maxAbsDifference": 1.2066726684523132e-07
+  },
+  {
+    "name": "random-tall",
+    "boxes": 104,
+    "maxAbsDifference": 8.663864137226085e-08
+  },
+  {
+    "name": "random-square",
+    "boxes": 139,
+    "maxAbsDifference": 8.827514652587354e-08
+  },
+  {
+    "name": "boundary",
+    "boxes": 1,
+    "maxAbsDifference": 1.1920928910669204e-08
+  },
+  {
+    "name": "empty",
+    "boxes": 0,
+    "maxAbsDifference": 0
+  },
+  {
+    "name": "nan",
+    "rejected": true
+  },
+  {
+    "name": "shape",
+    "rejected": true
+  }
+]

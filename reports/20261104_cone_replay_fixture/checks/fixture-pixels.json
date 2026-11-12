@@ -1,0 +1,245 @@
+{
+  "fixture": "reports\\20261104_cone_replay_fixture\\fixture_construction_2204",
+  "samples": [
+    {
+      "index": 0,
+      "source": 1.0,
+      "boxes": 4,
+      "frameConeFraction": 0.0928,
+      "threshold": 0.1857,
+      "boxesDetail": [
+        {
+          "score": 0.834893,
+          "pixels": 1250,
+          "coneFraction": 0.2848,
+          "lift": 0.192,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.795438,
+          "pixels": 14525,
+          "coneFraction": 0.395,
+          "lift": 0.3021,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.774161,
+          "pixels": 2144,
+          "coneFraction": 0.3204,
+          "lift": 0.2276,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.734802,
+          "pixels": 5564,
+          "coneFraction": 0.2529,
+          "lift": 0.16,
+          "overlapsConeColour": true
+        }
+      ],
+      "overlappingBoxes": 4,
+      "screenshotVsFrameMeanAbsDiff": 3.031,
+      "pixelsDifferingOver40": 0.0088
+    },
+    {
+      "index": 1,
+      "source": 4.2,
+      "boxes": 5,
+      "frameConeFraction": 0.0678,
+      "threshold": 0.1357,
+      "boxesDetail": [
+        {
+          "score": 0.820289,
+          "pixels": 17020,
+          "coneFraction": 0.0116,
+          "lift": -0.0562,
+          "overlapsConeColour": false
+        },
+        {
+          "score": 0.813996,
+          "pixels": 5247,
+          "coneFraction": 0.2508,
+          "lift": 0.183,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.801767,
+          "pixels": 840,
+          "coneFraction": 0.3012,
+          "lift": 0.2333,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.766768,
+          "pixels": 3240,
+          "coneFraction": 0.2886,
+          "lift": 0.2207,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.597477,
+          "pixels": 1540,
+          "coneFraction": 0.2747,
+          "lift": 0.2068,
+          "overlapsConeColour": true
+        }
+      ],
+      "overlappingBoxes": 4,
+      "screenshotVsFrameMeanAbsDiff": 3.011,
+      "pixelsDifferingOver40": 0.0102
+    },
+    {
+      "index": 2,
+      "source": 7.4,
+      "boxes": 4,
+      "frameConeFraction": 0.0769,
+      "threshold": 0.1538,
+      "boxesDetail": [
+        {
+          "score": 0.834591,
+          "pixels": 3740,
+          "coneFraction": 0.3142,
+          "lift": 0.2373,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.821216,
+          "pixels": 15750,
+          "coneFraction": 0.2893,
+          "lift": 0.2124,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.761237,
+          "pixels": 1512,
+          "coneFraction": 0.3644,
+          "lift": 0.2875,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.724522,
+          "pixels": 840,
+          "coneFraction": 0.3155,
+          "lift": 0.2386,
+          "overlapsConeColour": true
+        }
+      ],
+      "overlappingBoxes": 4,
+      "screenshotVsFrameMeanAbsDiff": 2.86,
+      "pixelsDifferingOver40": 0.0092
+    },
+    {
+      "index": 3,
+      "source": 10.6,
+      "boxes": 4,
+      "frameConeFraction": 0.0751,
+      "threshold": 0.1501,
+      "boxesDetail": [
+        {
+          "score": 0.849553,
+          "pixels": 16461,
+          "coneFraction": 0.2384,
+          "lift": 0.1633,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.771454,
+          "pixels": 1770,
+          "coneFraction": 0.3096,
+          "lift": 0.2345,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.72848,
+          "pixels": 3828,
+          "coneFraction": 0.2534,
+          "lift": 0.1783,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.587845,
+          "pixels": 860,
+          "coneFraction": 0.2767,
+          "lift": 0.2017,
+          "overlapsConeColour": true
+        }
+      ],
+      "overlappingBoxes": 4,
+      "screenshotVsFrameMeanAbsDiff": 2.901,
+      "pixelsDifferingOver40": 0.0092
+    },
+    {
+      "index": 4,
+      "source": 13.8,
+      "boxes": 6,
+      "frameConeFraction": 0.0741,
+      "threshold": 0.1483,
+      "boxesDetail": [
+        {
+          "score": 0.858633,
+          "pixels": 2886,
+          "coneFraction": 0.211,
+          "lift": 0.1369,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.803568,
+          "pixels": 1377,
+          "coneFraction": 0.2723,
+          "lift": 0.1982,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.752811,
+          "pixels": 882,
+          "coneFraction": 0.2778,
+          "lift": 0.2036,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.727706,
+          "pixels": 392,
+          "coneFraction": 0.227,
+          "lift": 0.1529,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.632452,
+          "pixels": 595,
+          "coneFraction": 0.1681,
+          "lift": 0.0939,
+          "overlapsConeColour": true
+        },
+        {
+          "score": 0.56417,
+          "pixels": 312,
+          "coneFraction": 0.3141,
+          "lift": 0.24,
+          "overlapsConeColour": true
+        }
+      ],
+      "overlappingBoxes": 6,
+      "screenshotVsFrameMeanAbsDiff": 2.776,
+      "pixelsDifferingOver40": 0.0085
+    }
+  ],
+  "boxes": 23,
+  "boxesOverlappingConeColour": 22,
+  "outliers": [
+    {
+      "source": 4.2,
+      "score": 0.820289,
+      "coneFraction": 0.0116,
+      "pixels": 17020
+    }
+  ],
+  "maxScreenshotVsFrameMeanAbsDiff": 3.031,
+  "rule": {
+    "minRed": 110,
+    "minRedMinusGreen": 30,
+    "minRedMinusBlue": 20,
+    "minInsideFraction": 0.12,
+    "minBackgroundFactor": 2.0
+  },
+  "scope": "boxes are real model output on real construction frames; overlap with cone-coloured pixels is a consistency check, not recall, precision or a phone timing result"
+}

@@ -1,0 +1,46 @@
+{
+  "enabled-60s": {
+    "present": true,
+    "configured": true,
+    "invalidConfiguration": false,
+    "status": "sampled",
+    "errors": 0,
+    "invalid": 0,
+    "scope": "orange cone candidates only; no clearance inference",
+    "totalMedianMs": 536.577447,
+    "records": 20
+  },
+  "disabled-60s": {
+    "present": false,
+    "configured": false,
+    "invalidConfiguration": false,
+    "status": "disabled",
+    "errors": 0,
+    "invalid": 0,
+    "scope": "orange cone candidates only; no clearance inference",
+    "totalMedianMs": null,
+    "records": 0
+  },
+  "failures/missing": {
+    "present": true,
+    "configured": null,
+    "invalidConfiguration": false,
+    "status": "failed",
+    "errors": 1,
+    "invalid": 0,
+    "scope": "orange cone candidates only; no clearance inference",
+    "totalMedianMs": null,
+    "records": 0
+  },
+  "failures/invalid-input": {
+    "present": true,
+    "configured": null,
+    "invalidConfiguration": false,
+    "status": "failed",
+    "errors": 1,
+    "invalid": 0,
+    "scope": "orange cone candidates only; no clearance inference",
+    "totalMedianMs": null,
+    "records": 0
+  }
+}

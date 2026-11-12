@@ -1,0 +1,2144 @@
+{
+  "vehicleModelSha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+  "coneModelSha256": "67c8dd8922fa793a0577297c8936de1fc5decaebfb7c79c1f9a7aa1542f93faf",
+  "vehicleThreshold": 0.35,
+  "frames": [
+    {
+      "time": 1725.060411111111,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9365,
+          "box": [
+            0.17594,
+            0.40648,
+            0.291665,
+            0.53607
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9264,
+          "box": [
+            0.361522,
+            0.414735,
+            0.425558,
+            0.517207
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9238,
+          "box": [
+            0.643796,
+            0.420252,
+            0.790433,
+            0.54236
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9203,
+          "box": [
+            0.542887,
+            0.352232,
+            0.643373,
+            0.506278
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.913,
+          "box": [
+            0.864374,
+            0.394075,
+            0.998131,
+            0.655966
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8704,
+          "box": [
+            0.333855,
+            0.436576,
+            0.362391,
+            0.477669
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8272,
+          "box": [
+            0.501635,
+            0.438622,
+            0.530566,
+            0.473717
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7555,
+          "box": [
+            0.484229,
+            0.439017,
+            0.504234,
+            0.467022
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7251,
+          "box": [
+            0.420971,
+            0.439585,
+            0.437219,
+            0.46433
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.6033,
+          "box": [
+            0.473778,
+            0.44078,
+            0.487159,
+            0.460749
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.445,
+          "box": [
+            0.463044,
+            0.442202,
+            0.474232,
+            0.456317
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6349800229072571,
+            0.4385416805744171,
+            0.6450795531272888,
+            0.4752421975135803
+          ],
+          "score": 0.7400020360946655,
+          "vehicleEvidence": {
+            "status": "vehicle_overlap",
+            "maxConeCoverage": 0.8310264843899361,
+            "vehicleIndex": 3,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5753757953643799,
+            0.4353828728199005,
+            0.5866622924804688,
+            0.47499197721481323
+          ],
+          "score": 0.6619702577590942,
+          "vehicleEvidence": {
+            "status": "vehicle_overlap",
+            "maxConeCoverage": 1.0,
+            "vehicleIndex": 3,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 1770.0528333333334,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9183,
+          "box": [
+            0.37219,
+            0.408636,
+            0.458494,
+            0.537334
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8668,
+          "box": [
+            0.635907,
+            0.370088,
+            0.753534,
+            0.488547
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8524,
+          "box": [
+            0.509646,
+            0.415684,
+            0.548114,
+            0.481144
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7555,
+          "box": [
+            0.495647,
+            0.445087,
+            0.513039,
+            0.470901
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.4965,
+          "box": [
+            0.454402,
+            0.445962,
+            0.468403,
+            0.468925
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.4892,
+          "box": [
+            0.485322,
+            0.44663,
+            0.499002,
+            0.467929
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.819562554359436,
+            0.4652799069881439,
+            0.8307482004165649,
+            0.5050456523895264
+          ],
+          "score": 0.7908207774162292,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7599883079528809,
+            0.4642825126647949,
+            0.7692023515701294,
+            0.4970223009586334
+          ],
+          "score": 0.7633381485939026,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.9483281970024109,
+            0.4707348346710205,
+            0.9612849950790405,
+            0.5173934102058411
+          ],
+          "score": 0.7522720694541931,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2025.0088333333333,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9259,
+          "box": [
+            0.142794,
+            0.407849,
+            0.305781,
+            0.568675
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9118,
+          "box": [
+            0.314616,
+            0.430462,
+            0.373859,
+            0.503805
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9021,
+          "box": [
+            0.381536,
+            0.340706,
+            0.621721,
+            0.676733
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8956,
+          "box": [
+            0.0,
+            0.426274,
+            0.069627,
+            0.697159
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7499,
+          "box": [
+            0.359328,
+            0.430386,
+            0.39043,
+            0.489274
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.3858,
+          "box": [
+            0.384605,
+            0.420733,
+            0.404779,
+            0.455942
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7673196196556091,
+            0.4727111756801605,
+            0.7830878496170044,
+            0.529638946056366
+          ],
+          "score": 0.7609739899635315,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.8239067792892456,
+            0.47156113386154175,
+            0.8417088389396667,
+            0.5377963185310364
+          ],
+          "score": 0.7485571503639221,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6944841146469116,
+            0.4711717367172241,
+            0.7059829831123352,
+            0.5146719217300415
+          ],
+          "score": 0.7034814357757568,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2040.0062444444445,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9345,
+          "box": [
+            0.081245,
+            0.370765,
+            0.306228,
+            0.608371
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9307,
+          "box": [
+            0.510027,
+            0.188944,
+            0.707689,
+            0.534663
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9048,
+          "box": [
+            0.292511,
+            0.428995,
+            0.347978,
+            0.510986
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8704,
+          "box": [
+            0.357989,
+            0.36751,
+            0.540069,
+            0.638698
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7596,
+          "box": [
+            0.356517,
+            0.432955,
+            0.377201,
+            0.480779
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.9549859166145325,
+            0.47628334164619446,
+            0.9899374842643738,
+            0.5949405431747437
+          ],
+          "score": 0.8660122752189636,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7793928980827332,
+            0.47515517473220825,
+            0.8017702102661133,
+            0.5464401841163635
+          ],
+          "score": 0.8618116974830627,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2070.0007444444445,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9266,
+          "box": [
+            0.013204,
+            0.369011,
+            0.271667,
+            0.627708
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9204,
+          "box": [
+            0.730392,
+            0.262894,
+            0.998198,
+            0.710994
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9192,
+          "box": [
+            0.338769,
+            0.337449,
+            0.586956,
+            0.689208
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9106,
+          "box": [
+            0.250167,
+            0.420002,
+            0.337967,
+            0.523731
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.858,
+          "box": [
+            0.551353,
+            0.398712,
+            0.594531,
+            0.515105
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.719,
+          "box": [
+            0.329393,
+            0.430751,
+            0.356869,
+            0.488179
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6564794778823853,
+            0.4688054025173187,
+            0.6687164902687073,
+            0.5141549706459045
+          ],
+          "score": 0.7808257937431335,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6103978157043457,
+            0.4623755216598511,
+            0.6220273375511169,
+            0.503727376461029
+          ],
+          "score": 0.6345949172973633,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2085.0648666666666,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9265,
+          "box": [
+            0.000677,
+            0.380459,
+            0.250462,
+            0.662583
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9169,
+          "box": [
+            0.303584,
+            0.304254,
+            0.630621,
+            0.709485
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9032,
+          "box": [
+            0.218818,
+            0.403442,
+            0.322119,
+            0.541753
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8977,
+          "box": [
+            0.580544,
+            0.382291,
+            0.679435,
+            0.558652
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7006,
+          "box": [
+            0.31249,
+            0.423407,
+            0.335199,
+            0.455818
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.951862633228302,
+            0.48586031794548035,
+            0.986661434173584,
+            0.6040076613426208
+          ],
+          "score": 0.8600063920021057,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7706598043441772,
+            0.4744724631309509,
+            0.7923682928085327,
+            0.5523916482925415
+          ],
+          "score": 0.8334946036338806,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6801308989524841,
+            0.47011443972587585,
+            0.6965108513832092,
+            0.527633547782898
+          ],
+          "score": 0.6795576214790344,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2100.0622777777776,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9332,
+          "box": [
+            0.000147,
+            0.400454,
+            0.225777,
+            0.643935
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9303,
+          "box": [
+            0.349639,
+            0.396475,
+            0.491445,
+            0.600898
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9287,
+          "box": [
+            0.503733,
+            0.422869,
+            0.620569,
+            0.559742
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9057,
+          "box": [
+            0.261343,
+            0.424404,
+            0.34017,
+            0.526184
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8498,
+          "box": [
+            0.471869,
+            0.433619,
+            0.514689,
+            0.510757
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7261,
+          "box": [
+            0.332428,
+            0.447508,
+            0.357556,
+            0.496079
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7467519640922546,
+            0.47478583455085754,
+            0.7721476554870605,
+            0.5658457279205322
+          ],
+          "score": 0.8665875196456909,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.9049903750419617,
+            0.49615731835365295,
+            0.9437869787216187,
+            0.6137900948524475
+          ],
+          "score": 0.8347020149230957,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6581526398658752,
+            0.47321829199790955,
+            0.6766290068626404,
+            0.5393145084381104
+          ],
+          "score": 0.7788136005401611,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2115.060288888889,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9328,
+          "box": [
+            0.001174,
+            0.361779,
+            0.238533,
+            0.642849
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9213,
+          "box": [
+            0.312584,
+            0.349698,
+            0.531804,
+            0.675716
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9014,
+          "box": [
+            0.249394,
+            0.362329,
+            0.343088,
+            0.521526
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.8643776178359985,
+            0.4765891134738922,
+            0.9002293348312378,
+            0.6084839105606079
+          ],
+          "score": 0.8657956719398499,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7166271805763245,
+            0.47168752551078796,
+            0.7389177083969116,
+            0.5524581074714661
+          ],
+          "score": 0.8623682856559753,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6396352648735046,
+            0.47085869312286377,
+            0.6573271751403809,
+            0.5249135494232178
+          ],
+          "score": 0.8236192464828491,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5724658966064453,
+            0.46241867542266846,
+            0.5837095379829407,
+            0.5008761286735535
+          ],
+          "score": 0.7254930734634399,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5976962447166443,
+            0.46482720971107483,
+            0.6106297969818115,
+            0.5090487003326416
+          ],
+          "score": 0.7053161859512329,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2130.057588888889,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9382,
+          "box": [
+            0.358759,
+            0.396144,
+            0.508852,
+            0.607683
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.936,
+          "box": [
+            0.001422,
+            0.317069,
+            0.169496,
+            0.701082
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9285,
+          "box": [
+            0.192613,
+            0.333158,
+            0.320313,
+            0.532853
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8781,
+          "box": [
+            0.331767,
+            0.423209,
+            0.374692,
+            0.490305
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.9245569109916687,
+            0.4812920093536377,
+            0.985808253288269,
+            0.6792474985122681
+          ],
+          "score": 0.9189056158065796,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7348247766494751,
+            0.46955612301826477,
+            0.7657952308654785,
+            0.5872271656990051
+          ],
+          "score": 0.8698012232780457,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5656111240386963,
+            0.46246761083602905,
+            0.5794002413749695,
+            0.5075163245201111
+          ],
+          "score": 0.8352740406990051,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6484371423721313,
+            0.4693782329559326,
+            0.6710734963417053,
+            0.5467982888221741
+          ],
+          "score": 0.8334375619888306,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5983544588088989,
+            0.470112144947052,
+            0.615567684173584,
+            0.5249293446540833
+          ],
+          "score": 0.8005557060241699,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5453224182128906,
+            0.45982804894447327,
+            0.5573188066482544,
+            0.4981362223625183
+          ],
+          "score": 0.6980482339859009,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2145.055511111111,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9353,
+          "box": [
+            0.373372,
+            0.404514,
+            0.491347,
+            0.572569
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.874,
+          "box": [
+            0.309019,
+            0.424383,
+            0.360489,
+            0.493709
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7731,
+          "box": [
+            0.357061,
+            0.414769,
+            0.386164,
+            0.471753
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7903148531913757,
+            0.47279098629951477,
+            0.8348559141159058,
+            0.6392096877098083
+          ],
+          "score": 0.8869170546531677,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6485126614570618,
+            0.46713119745254517,
+            0.6767256259918213,
+            0.5712845921516418
+          ],
+          "score": 0.8786141872406006,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5340465307235718,
+            0.46405884623527527,
+            0.546857476234436,
+            0.5056120157241821
+          ],
+          "score": 0.7876986861228943,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5923179388046265,
+            0.47037723660469055,
+            0.6126346588134766,
+            0.5388885736465454
+          ],
+          "score": 0.7780809998512268,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5574713945388794,
+            0.4685017466545105,
+            0.5742051005363464,
+            0.5204787254333496
+          ],
+          "score": 0.743398904800415,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2160.052922222222,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9276,
+          "box": [
+            0.206648,
+            0.42446,
+            0.304441,
+            0.531778
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8911,
+          "box": [
+            0.39436,
+            0.430433,
+            0.447813,
+            0.50668
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8618,
+          "box": [
+            0.319745,
+            0.432678,
+            0.364657,
+            0.492743
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7864,
+          "box": [
+            0.342886,
+            0.414643,
+            0.378232,
+            0.479098
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7745,
+          "box": [
+            0.375298,
+            0.442528,
+            0.394782,
+            0.468609
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6034002900123596,
+            0.4777127206325531,
+            0.6347651481628418,
+            0.5940831303596497
+          ],
+          "score": 0.8589975237846375,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7445433139801025,
+            0.48867225646972656,
+            0.808282732963562,
+            0.7431132197380066
+          ],
+          "score": 0.8569740653038025,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5554526448249817,
+            0.4795975983142853,
+            0.5771369934082031,
+            0.5530073642730713
+          ],
+          "score": 0.8013632297515869,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5261391401290894,
+            0.4748936593532562,
+            0.5424715280532837,
+            0.5319947600364685
+          ],
+          "score": 0.7125869989395142,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5051460862159729,
+            0.4711988568305969,
+            0.5183162093162537,
+            0.5182499289512634
+          ],
+          "score": 0.6076946258544922,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2175.050333333333,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9038,
+          "box": [
+            0.27932,
+            0.425398,
+            0.346714,
+            0.510961
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9034,
+          "box": [
+            0.378639,
+            0.423296,
+            0.451669,
+            0.529186
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.838,
+          "box": [
+            0.335943,
+            0.409924,
+            0.373502,
+            0.481392
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.4286,
+          "box": [
+            0.372853,
+            0.443335,
+            0.386419,
+            0.468785
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6033803820610046,
+            0.4738299548625946,
+            0.6328191161155701,
+            0.5955290198326111
+          ],
+          "score": 0.8230192065238953,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7319382429122925,
+            0.48232302069664,
+            0.7801765203475952,
+            0.6841388940811157
+          ],
+          "score": 0.8154876828193665,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5475281476974487,
+            0.47833579778671265,
+            0.5667473673820496,
+            0.5510063171386719
+          ],
+          "score": 0.7431864142417908,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5173508524894714,
+            0.47050026059150696,
+            0.5338435173034668,
+            0.532820999622345
+          ],
+          "score": 0.6541789174079895,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2190.0477444444446,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9043,
+          "box": [
+            0.000773,
+            0.375402,
+            0.109961,
+            0.666417
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8976,
+          "box": [
+            0.380066,
+            0.428187,
+            0.442659,
+            0.516834
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.8718,
+          "box": [
+            0.323586,
+            0.430657,
+            0.367071,
+            0.494898
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7409,
+          "box": [
+            0.352043,
+            0.418153,
+            0.38437,
+            0.476655
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.6464,
+          "box": [
+            0.46685,
+            0.340128,
+            0.549685,
+            0.528039
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.4062,
+          "box": [
+            0.398611,
+            0.405054,
+            0.429786,
+            0.440961
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6070687174797058,
+            0.47369223833084106,
+            0.6438056230545044,
+            0.613126814365387
+          ],
+          "score": 0.8614441156387329,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7766624093055725,
+            0.49357491731643677,
+            0.8436400294303894,
+            0.7232357263565063
+          ],
+          "score": 0.8366949558258057,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5452357530593872,
+            0.4855009615421295,
+            0.5683413147926331,
+            0.5659738779067993
+          ],
+          "score": 0.7922114133834839,
+          "vehicleEvidence": {
+            "status": "partial_overlap",
+            "maxConeCoverage": 0.10178826178372848,
+            "vehicleIndex": 4,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5144640207290649,
+            0.47828271985054016,
+            0.5303330421447754,
+            0.5369354486465454
+          ],
+          "score": 0.6462985873222351,
+          "vehicleEvidence": {
+            "status": "vehicle_overlap",
+            "maxConeCoverage": 0.8483199532371749,
+            "vehicleIndex": 4,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 2205.044888888889,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9215,
+          "box": [
+            0.313175,
+            0.431094,
+            0.367351,
+            0.503435
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9098,
+          "box": [
+            0.377108,
+            0.426655,
+            0.452005,
+            0.533062
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7763,
+          "box": [
+            0.532622,
+            0.342158,
+            0.629409,
+            0.51401
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7063,
+          "box": [
+            0.501484,
+            0.417065,
+            0.534572,
+            0.483399
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.5415,
+          "box": [
+            0.362465,
+            0.422186,
+            0.389415,
+            0.475904
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6571317315101624,
+            0.4886152148246765,
+            0.6998373866081238,
+            0.6541157960891724
+          ],
+          "score": 0.8257573246955872,
+          "vehicleEvidence": {
+            "status": "no_detected_overlap",
+            "maxConeCoverage": 0.0,
+            "vehicleIndex": null,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5753282308578491,
+            0.49401938915252686,
+            0.5993945598602295,
+            0.578401505947113
+          ],
+          "score": 0.8037847876548767,
+          "vehicleEvidence": {
+            "status": "partial_overlap",
+            "maxConeCoverage": 0.23690577585457864,
+            "vehicleIndex": 2,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5347510576248169,
+            0.4850456118583679,
+            0.5523585081100464,
+            0.5453097224235535
+          ],
+          "score": 0.7096216082572937,
+          "vehicleEvidence": {
+            "status": "partial_overlap",
+            "maxConeCoverage": 0.4806241703393647,
+            "vehicleIndex": 2,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5132820010185242,
+            0.47529152035713196,
+            0.527625560760498,
+            0.5304788947105408
+          ],
+          "score": 0.5412735939025879,
+          "vehicleEvidence": {
+            "status": "partial_overlap",
+            "maxConeCoverage": 0.14690823286770993,
+            "vehicleIndex": 3,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    },
+    {
+      "time": 3150.014288888889,
+      "vehicles": [
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9218,
+          "box": [
+            0.567577,
+            0.38966,
+            0.785918,
+            0.602503
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.9083,
+          "box": [
+            0.729997,
+            0.170561,
+            0.998707,
+            0.729874
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7311,
+          "box": [
+            0.225648,
+            0.331418,
+            0.572649,
+            0.691136
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7278,
+          "box": [
+            0.114886,
+            0.410944,
+            0.195437,
+            0.459821
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.7044,
+          "box": [
+            0.516681,
+            0.362121,
+            0.606053,
+            0.503992
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.5914,
+          "box": [
+            0.17871,
+            0.42219,
+            0.22486,
+            0.463128
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        },
+        {
+          "classId": 2,
+          "label": "机动车",
+          "score": 0.5249,
+          "box": [
+            0.230616,
+            0.429951,
+            0.268954,
+            0.463101
+          ],
+          "displayLabel": "机动车",
+          "modelClassId": 0,
+          "classMapping": "YOLOP car/bus/truck/train group mapped to vehicle evaluation slot 2; subtype unknown"
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7361229658126831,
+            0.5119014978408813,
+            0.7456313967704773,
+            0.5394549369812012
+          ],
+          "score": 0.5531202554702759,
+          "vehicleEvidence": {
+            "status": "vehicle_overlap",
+            "maxConeCoverage": 1.0,
+            "vehicleIndex": 0,
+            "decision": "retain_candidate",
+            "meaning": "Image overlap cannot distinguish tail lamp false positive from real foreground cone; no overlap does not confirm cone"
+          }
+        }
+      ]
+    }
+  ]
+}

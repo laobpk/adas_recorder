@@ -1,0 +1,205 @@
+{
+  "inputSha256": "5fbea4cb0cd83a84fc47bc7dcc0ee7867d81291d6e14b5f873193aa6acff9b01",
+  "scope": "OCR only; no sign semantics or effective speed limit",
+  "versions": {
+    "rapidocr": "3.10.0",
+    "onnxruntime": "1.31.0",
+    "numpy": "2.4.6",
+    "opencv-python-headless": "5.0.0.93"
+  },
+  "modelHashes": {
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+  },
+  "rows": [
+    {
+      "caseId": "candidate-12",
+      "sessionId": "20261023_073854",
+      "time": 2330.0096444444443,
+      "imageSha256": "83659742ff41eedbe9a80348507dc9b0ac6bd4ef6040be461f2abd75fd4c5310",
+      "candidatePixels": [
+        372,
+        413,
+        415,
+        454
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        372,
+        413,
+        415,
+        454
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.5352253000019118,
+          "readings": [
+            {
+              "text": "O",
+              "score": 0.68317,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                42.0,
+                0.0
+              ],
+              [
+                42.0,
+                40.0
+              ],
+              [
+                0.0,
+                40.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.13216920000559185,
+          "readings": [
+            {
+              "text": "O",
+              "score": 0.70042,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                42.75,
+                0.0
+              ],
+              [
+                42.75,
+                40.75
+              ],
+              [
+                0.0,
+                40.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    },
+    {
+      "caseId": "candidate-13",
+      "sessionId": "20261023_073854",
+      "time": 2330.0096444444443,
+      "imageSha256": "83659742ff41eedbe9a80348507dc9b0ac6bd4ef6040be461f2abd75fd4c5310",
+      "candidatePixels": [
+        668,
+        422,
+        706,
+        463
+      ],
+      "insetFraction": 0,
+      "cropPixels": [
+        668,
+        422,
+        706,
+        463
+      ],
+      "variants": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.2541791000039666,
+          "readings": [
+            {
+              "text": "O",
+              "score": 0.83659,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                37.0,
+                0.0
+              ],
+              [
+                37.0,
+                40.0
+              ],
+              [
+                0.0,
+                40.0
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.1131461999975727,
+          "readings": [
+            {
+              "text": "O",
+              "score": 0.87037,
+              "integerReading": null,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                37.75,
+                0.0
+              ],
+              [
+                37.75,
+                40.75
+              ],
+              [
+                0.0,
+                40.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "bottomExtension": 0,
+      "speedLimitKmh": null,
+      "signType": "unknown"
+    }
+  ]
+}

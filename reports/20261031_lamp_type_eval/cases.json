@@ -1,0 +1,1020 @@
+{
+  "modelSource": {
+    "revision": "527c4905afd8f1bfcc03253529a105f7fa5a6d36",
+    "license": "Apache-2.0 per upstream model card",
+    "files": [
+      {
+        "file": "README.md",
+        "url": "https://huggingface.co/AutowareFoundation/traffic_light_classifier/resolve/527c4905afd8f1bfcc03253529a105f7fa5a6d36/README.md",
+        "bytes": 9236,
+        "sha256": "e41763226dfce2d03c33f1efa28657e10ad8278d778fc6b71edf1d7a3c3dece1"
+      },
+      {
+        "file": "lamp_labels.txt",
+        "url": "https://huggingface.co/AutowareFoundation/traffic_light_classifier/resolve/527c4905afd8f1bfcc03253529a105f7fa5a6d36/lamp_labels.txt",
+        "bytes": 118,
+        "sha256": "1a5a49eeec5593963eab8d70f48b8a01bfb07e753e9688eb1510ad26e803579d"
+      },
+      {
+        "file": "traffic_light_classifier_mobilenetv2_batch_1.onnx",
+        "url": "https://huggingface.co/AutowareFoundation/traffic_light_classifier/resolve/527c4905afd8f1bfcc03253529a105f7fa5a6d36/traffic_light_classifier_mobilenetv2_batch_1.onnx",
+        "bytes": 8926508,
+        "sha256": "455b71b3b20d3a96aa0e49f32714ba50421f668a2f9b9907c30b1346ac8a3703"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": 0,
+      "session": "20261031_175639",
+      "time": 200.05655555555555,
+      "box": [
+        0.4236746,
+        0.09120586666666666,
+        0.44475224999999996,
+        0.17832346666666668
+      ],
+      "crop": "../20261031_signal_merge/crop-00.png",
+      "cropSha256": "84219d1bb91dd5acfa497594516b8f62597a5f036ba50b129e03793dc1b84098",
+      "reviewCategory": "housing_unknown",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.9999954700469971,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 1,
+      "session": "20261031_175639",
+      "time": 208.05517777777777,
+      "box": [
+        0.364183,
+        0.28675,
+        0.383895,
+        0.32346
+      ],
+      "crop": "../20261031_signal_merge/crop-01.png",
+      "cropSha256": "c65528857182aef8d9fe7027b117a499d09e899d15ff8a846e859d12cafbc500",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.9379943013191223,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 2,
+      "session": "20261031_175639",
+      "time": 210.05483333333333,
+      "box": [
+        0.361606,
+        0.290861,
+        0.381967,
+        0.330272
+      ],
+      "crop": "../20261031_signal_merge/crop-02.png",
+      "cropSha256": "9feba7aa1d4b0ce9ab611f6198e4d46c7cfe8d0284d15a2cdf171c0a43916f39",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.9965314269065857,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 3,
+      "session": "20261031_175639",
+      "time": 212.05447777777778,
+      "box": [
+        0.359749,
+        0.294613,
+        0.381635,
+        0.331775
+      ],
+      "crop": "../20261031_signal_merge/crop-03.png",
+      "cropSha256": "ac3deb21d2e2f14ae3140947ac03ecccde8ee8609cd65905fb66c6581cfbd9b7",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.8593254685401917,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 4,
+      "session": "20261031_175639",
+      "time": 214.05413333333334,
+      "box": [
+        0.360483,
+        0.293528,
+        0.381444,
+        0.33073
+      ],
+      "crop": "../20261031_signal_merge/crop-04.png",
+      "cropSha256": "93747050cc731028b04d796cc35e8224e6824ae1fccca69528e602c8fdfffd8c",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.9579679369926453,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 5,
+      "session": "20261031_175639",
+      "time": 216.0537888888889,
+      "box": [
+        0.360621,
+        0.292112,
+        0.38113,
+        0.330706
+      ],
+      "crop": "../20261031_signal_merge/crop-05.png",
+      "cropSha256": "6c426852b61c2951cbfee7fb45391c262ab13a59bca2c2b2fca034766cdaf563",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.713221549987793,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 6,
+      "session": "20261031_175639",
+      "time": 218.05344444444444,
+      "box": [
+        0.360922,
+        0.292374,
+        0.381385,
+        0.330531
+      ],
+      "crop": "../20261031_signal_merge/crop-06.png",
+      "cropSha256": "e7c476ea41f627c70e408a3b9c6d2cf23cc6200f0f418f8a1f6961e797295416",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.8918219208717346,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 7,
+      "session": "20261031_175639",
+      "time": 220.0531,
+      "box": [
+        0.36081,
+        0.29478,
+        0.381955,
+        0.331714
+      ],
+      "crop": "../20261031_signal_merge/crop-07.png",
+      "cropSha256": "9e95ad84dfd3cff34df26e7a669f3cf73ef311df32d1e2701050d3a6137ea24a",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.6343029141426086,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 8,
+      "session": "20261031_175639",
+      "time": 222.05275555555556,
+      "box": [
+        0.361387,
+        0.292764,
+        0.380879,
+        0.330613
+      ],
+      "crop": "../20261031_signal_merge/crop-08.png",
+      "cropSha256": "1dcceb7a64bd9694f463150ac1d08f8545f2852855ba496a35d54d0d303071b0",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.6192420125007629,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 9,
+      "session": "20261031_175639",
+      "time": 224.0524111111111,
+      "box": [
+        0.360261,
+        0.292507,
+        0.381932,
+        0.331965
+      ],
+      "crop": "../20261031_signal_merge/crop-09.png",
+      "cropSha256": "c0a044579fe854c0f0e45def4ef2fd4e8b10af1e2c558c411313e26869e9725d",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.8217233419418335,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 10,
+      "session": "20261031_175639",
+      "time": 226.05206666666666,
+      "box": [
+        0.361645,
+        0.292007,
+        0.38221,
+        0.330625
+      ],
+      "crop": "../20261031_signal_merge/crop-10.png",
+      "cropSha256": "89e8e190dd789828e74a82e0b2055a5318e46fdf2dbbfb8ec30b73d706f8be2b",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.9003819823265076,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 11,
+      "session": "20261031_175639",
+      "time": 228.05172222222222,
+      "box": [
+        0.362226,
+        0.292724,
+        0.381503,
+        0.330133
+      ],
+      "crop": "../20261031_signal_merge/crop-11.png",
+      "cropSha256": "1f2020ef7926559980c7351eabe425b1b5c82aecd2bc7b3b4d6978d1a6e026f4",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.5697305798530579,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 12,
+      "session": "20261031_175639",
+      "time": 230.0513777777778,
+      "box": [
+        0.359927,
+        0.292027,
+        0.380526,
+        0.33058
+      ],
+      "crop": "../20261031_signal_merge/crop-12.png",
+      "cropSha256": "c2e30328ceb7e74192a39114842cc500db6dac32871b67a4f85cc6aeb5f8e50c",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.9114404320716858,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 13,
+      "session": "20261031_175639",
+      "time": 232.05103333333332,
+      "box": [
+        0.360641,
+        0.294219,
+        0.380797,
+        0.332032
+      ],
+      "crop": "../20261031_signal_merge/crop-13.png",
+      "cropSha256": "ed9f525215b838eda6cd8b04d476d41aa0972e52fd68bef8ae317e9df1b88f28",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.9868956208229065,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 14,
+      "session": "20261031_175639",
+      "time": 234.05068888888889,
+      "box": [
+        0.360328,
+        0.295005,
+        0.381044,
+        0.330819
+      ],
+      "crop": "../20261031_signal_merge/crop-14.png",
+      "cropSha256": "83ab310068d269a0ff599b39a9ec3f43d5316fc934d4b8b68ce912ff44772e6f",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.7342633605003357,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 15,
+      "session": "20261031_175639",
+      "time": 236.05034444444445,
+      "box": [
+        0.360367,
+        0.293895,
+        0.380989,
+        0.332153
+      ],
+      "crop": "../20261031_signal_merge/crop-15.png",
+      "cropSha256": "078f4d3e304a17ceb2bfd5b5f3e1d5adf838f9ef71988fce92fc3958ff02d05a",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.6310626864433289,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 16,
+      "session": "20261031_175639",
+      "time": 238.05,
+      "box": [
+        0.361381,
+        0.295954,
+        0.381341,
+        0.331827
+      ],
+      "crop": "../20261031_signal_merge/crop-16.png",
+      "cropSha256": "a533713d6c545642b0a85ae675d9fa004feabd41ead994f3a37e0c58eb0b6bab",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.8268619775772095,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 17,
+      "session": "20261031_175639",
+      "time": 240.04965555555555,
+      "box": [
+        0.360837,
+        0.294619,
+        0.381049,
+        0.331144
+      ],
+      "crop": "../20261031_signal_merge/crop-17.png",
+      "cropSha256": "bab7170e382fc7f0306cd73a35e0b1a4868c96a83b9f1ddbed1fc1e882edfebc",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.6610015630722046,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 18,
+      "session": "20261031_175639",
+      "time": 240.04965555555555,
+      "box": [
+        0.41202835000000004,
+        0.2697962666666667,
+        0.42121005,
+        0.29203106666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-18.png",
+      "cropSha256": "deb763f421357dbef19239b8c72030067851854bf490fe914e923eb0fb86088e",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "green",
+      "rawScore": 0.9541290402412415,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 19,
+      "session": "20261031_175639",
+      "time": 242.0493111111111,
+      "box": [
+        0.360755,
+        0.292316,
+        0.381486,
+        0.3325
+      ],
+      "crop": "../20261031_signal_merge/crop-19.png",
+      "cropSha256": "b9e9a4e1714283453786bcf6abb7004d71dcb4181de0388e73a92444483a835d",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.8000020384788513,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 20,
+      "session": "20261031_175639",
+      "time": 242.0493111111111,
+      "box": [
+        0.5563412,
+        0.31347306666666663,
+        0.5659926000000001,
+        0.34017746666666665
+      ],
+      "crop": "../20261031_signal_merge/crop-20.png",
+      "cropSha256": "845b8d79aea78c7f969e8f364f4c697635751272e88cc98521398508f2aff1f7",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "green",
+      "rawScore": 0.9999949932098389,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 21,
+      "session": "20261031_175639",
+      "time": 244.05897777777778,
+      "box": [
+        0.360203,
+        0.293054,
+        0.380686,
+        0.331935
+      ],
+      "crop": "../20261031_signal_merge/crop-21.png",
+      "cropSha256": "7d540fccc7556fee3d41ea2cd6a11e83f2277b1e77283dcb2f07b1f9d5e62276",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.9278833270072937,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 22,
+      "session": "20261031_175639",
+      "time": 246.05863333333335,
+      "box": [
+        0.360118,
+        0.294517,
+        0.379945,
+        0.331089
+      ],
+      "crop": "../20261031_signal_merge/crop-22.png",
+      "cropSha256": "5bfc8e990efcd15bdd581909c58d1468e3b33811cda237f4194d7fe25a28162e",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.9570145606994629,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 23,
+      "session": "20261031_175639",
+      "time": 248.05828888888888,
+      "box": [
+        0.361542,
+        0.29179,
+        0.38082,
+        0.329742
+      ],
+      "crop": "../20261031_signal_merge/crop-23.png",
+      "cropSha256": "be8ba3d03c37b16fdcd0cdbb3423bfb34513f67140dce0467926f5cee1b3db34",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "yellow",
+      "rawScore": 0.9735106825828552,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 24,
+      "session": "20261031_175639",
+      "time": 250.05794444444444,
+      "box": [
+        0.361009,
+        0.291624,
+        0.380983,
+        0.330154
+      ],
+      "crop": "../20261031_signal_merge/crop-24.png",
+      "cropSha256": "4c820296cd7d2954f000f0ce05891dc340bab173c9a37317e1355bd1e289adf5",
+      "reviewCategory": "illumination",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.9598674774169922,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 25,
+      "session": "20261031_175639",
+      "time": 250.05794444444444,
+      "box": [
+        0.55521645,
+        0.31647346666666665,
+        0.5659458500000001,
+        0.34180346666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-25.png",
+      "cropSha256": "d11a98165758c3f83ad5452f53cbedf587e33789f4a9642d60ac8e4b25733745",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "green",
+      "rawScore": 0.9999985694885254,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 26,
+      "session": "20261031_175639",
+      "time": 396.0194,
+      "box": [
+        0.7200245,
+        0.27552866666666664,
+        0.7343662999999999,
+        0.3193034666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-26.png",
+      "cropSha256": "cd10f714ce353fa2a91dbf6dc1629f14dc140be18ae8765e6a9827eae07decfd",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9210659265518188,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 27,
+      "session": "20261031_175639",
+      "time": 398.01905555555555,
+      "box": [
+        0.57124125,
+        0.2633370666666667,
+        0.5827709,
+        0.30607866666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-27.png",
+      "cropSha256": "6aae6adb024b2970f8224118f32c5a5ca7b9f840519772d3669e0cae449405d6",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9999974966049194,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 28,
+      "session": "20261031_175639",
+      "time": 398.01905555555555,
+      "box": [
+        0.45591725,
+        0.30078226666666663,
+        0.46646515,
+        0.32221146666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-28.png",
+      "cropSha256": "c9ca5a69ca900e6444b86c826288a68d01613e0b7478a336fc821e46806d92fb",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "green",
+      "rawScore": 0.999872088432312,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 29,
+      "session": "20261031_175639",
+      "time": 400.02702222222223,
+      "box": [
+        0.5887846,
+        0.20627906666666668,
+        0.6111250500000001,
+        0.2649850666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-29.png",
+      "cropSha256": "8cbe4e41ef0fe4d215c1c41133093baf54310d622e3989625a926f7d04cf86be",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9999006986618042,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 30,
+      "session": "20261031_175639",
+      "time": 400.02702222222223,
+      "box": [
+        0.4414176,
+        0.24457506666666667,
+        0.46427065,
+        0.2959134666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-30.png",
+      "cropSha256": "41aba29660eed51a92e4d88bc95dab7396e28f4c222e1bfcbe0002c1f29cc850",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "green",
+      "rawScore": 0.9998461008071899,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 31,
+      "session": "20261031_175639",
+      "time": 442.0248111111111,
+      "box": [
+        0.56249075,
+        0.40210266666666666,
+        0.5711945,
+        0.45372866666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-31.png",
+      "cropSha256": "bdfa0226d5ddc57c9830dd9a110b26bc9217b20133235a48b3d1e65166258ed7",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.85648512840271,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 32,
+      "session": "20261031_175639",
+      "time": 456.0224,
+      "box": [
+        0.64245525,
+        0.25355346666666667,
+        0.66113765,
+        0.31836106666666664
+      ],
+      "crop": "../20261031_signal_merge/crop-32.png",
+      "cropSha256": "4463bb15295878d8faa21356ada776b267b75015a8cd51e6c026342ae9ef94ff",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.8698642253875732,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 33,
+      "session": "20261031_175639",
+      "time": 456.0224,
+      "box": [
+        0.437961,
+        0.220639,
+        0.462514,
+        0.270063
+      ],
+      "crop": "../20261031_signal_merge/crop-33.png",
+      "cropSha256": "1293fccd4e6391cf9eff50490647d3ebed4fbcc103513f09fe60c503bb4c98d9",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.8970675468444824,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 34,
+      "session": "20261031_175639",
+      "time": 458.02205555555554,
+      "box": [
+        0.40223945,
+        0.10127746666666666,
+        0.42463875,
+        0.14554066666666665
+      ],
+      "crop": "../20261031_signal_merge/crop-34.png",
+      "cropSha256": "6a3c6805b7ebd5171287ff03a0f2b4992b89ff1710f98b41fc3d32bf2c956d04",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9576160311698914,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 35,
+      "session": "20261031_175639",
+      "time": 460.02171111111113,
+      "box": [
+        0.654481,
+        0.307475,
+        0.676178,
+        0.377117
+      ],
+      "crop": "../20261031_signal_merge/crop-35.png",
+      "cropSha256": "78a4d285c7e77a7486a10fc76d60bc082125491876ea6adbb215c86b9aec3503",
+      "reviewCategory": "road_sign",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.8019228577613831,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 36,
+      "session": "20261031_175639",
+      "time": 460.02171111111113,
+      "box": [
+        0.667719,
+        0.225295,
+        0.689624,
+        0.296393
+      ],
+      "crop": "../20261031_signal_merge/crop-36.png",
+      "cropSha256": "0d1fc261e2ce07d93283162c5d5e7d99c776c3229b4eef9302ad867c10a52915",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "unknown",
+      "rawScore": 0.5678609609603882,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 37,
+      "session": "20261031_175639",
+      "time": 460.02171111111113,
+      "box": [
+        0.058334,
+        0.244832,
+        0.079232,
+        0.301332
+      ],
+      "crop": "../20261031_signal_merge/crop-37.png",
+      "cropSha256": "1d379b713af8540c95e80b8748d6b5ae504c43b529345ede1eeeb2ffa0181055",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9999994039535522,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 38,
+      "session": "20261031_175639",
+      "time": 478.0085888888889,
+      "box": [
+        0.609144,
+        0.341152,
+        0.624971,
+        0.397434
+      ],
+      "crop": "../20261031_signal_merge/crop-38.png",
+      "cropSha256": "484a2b5ad0aacee977a8b67b73aaf0d75b415ac4f61f6a33cd7c1ac23945e806",
+      "reviewCategory": "uncertain",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "green",
+      "rawScore": 0.9997366070747375,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 39,
+      "session": "20261031_175639",
+      "time": 480.0182555555556,
+      "box": [
+        0.48855645000000003,
+        0.2559830666666667,
+        0.5001279000000001,
+        0.30352866666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-39.png",
+      "cropSha256": "e382ed1161aab648322656f442ec14f2dcf2c4d3535dcc5025f1f9c393c5231c",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9998788833618164,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 40,
+      "session": "20261031_175639",
+      "time": 480.0182555555556,
+      "box": [
+        0.51773615,
+        0.2657578666666667,
+        0.5327720499999999,
+        0.2955182666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-40.png",
+      "cropSha256": "10688bf21c672804b90f87f74e4cff492310dbcca864229e01badf12dc389f34",
+      "reviewCategory": "countdown",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.92719566822052,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 41,
+      "session": "20261031_175639",
+      "time": 482.0079,
+      "box": [
+        0.4785855,
+        0.19184626666666665,
+        0.49430725,
+        0.25523746666666663
+      ],
+      "crop": "../20261031_signal_merge/crop-41.png",
+      "cropSha256": "4485b4b7a6093dad29a0a8c88d2a1232f404c8524170abd148d63c7c711f64c9",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9997833371162415,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 42,
+      "session": "20261031_175639",
+      "time": 482.0079,
+      "box": [
+        0.52530415,
+        0.20736026666666668,
+        0.53706535,
+        0.2457386666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-42.png",
+      "cropSha256": "83951f299b233f408a79872b78f2bb23d3629b671ad5b67c3d49143569e4dc53",
+      "reviewCategory": "countdown",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9997995495796204,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 43,
+      "session": "20261031_175639",
+      "time": 482.0079,
+      "box": [
+        0.5113853,
+        0.20761746666666667,
+        0.52391815,
+        0.24511146666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-43.png",
+      "cropSha256": "241c7e08a86d37b511b79a402dee7b7f20ada5b343d27fae92ac4f1ae43db08d",
+      "reviewCategory": "countdown",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9999805688858032,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 44,
+      "session": "20261031_175639",
+      "time": 484.01756666666665,
+      "box": [
+        0.46655535,
+        0.11942706666666666,
+        0.48553035,
+        0.19881226666666668
+      ],
+      "crop": "../20261031_signal_merge/crop-44.png",
+      "cropSha256": "b2ab9409a573825d30545463aaa0e416d4d746ba4041a2c38108c09f65d71406",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9999878406524658,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 45,
+      "session": "20261031_175639",
+      "time": 484.01756666666665,
+      "box": [
+        0.5244362499999999,
+        0.13488426666666667,
+        0.5435064000000001,
+        0.1867714666666667
+      ],
+      "crop": "../20261031_signal_merge/crop-45.png",
+      "cropSha256": "99e215c75cf0bed9bc20237bc92d76671360018709a2fa28de94aabff24a23c6",
+      "reviewCategory": "countdown",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9237709641456604,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 46,
+      "session": "20261031_175639",
+      "time": 486.01722222222224,
+      "box": [
+        0.454961,
+        0.052954,
+        0.479075,
+        0.151453
+      ],
+      "crop": "../20261031_signal_merge/crop-46.png",
+      "cropSha256": "71dab70ad9cdec70c112783b83500ca58bc5e14cb04125605fc2179d60848822",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9999837875366211,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 47,
+      "session": "20261031_175639",
+      "time": 486.01722222222224,
+      "box": [
+        0.521398,
+        0.076916,
+        0.546717,
+        0.140384
+      ],
+      "crop": "../20261031_signal_merge/crop-47.png",
+      "cropSha256": "ece2960ceeb9fb2d552935d1b8350c730f6057b7714186a955d683273658a05b",
+      "reviewCategory": "countdown",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9943397641181946,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 48,
+      "session": "20261031_175639",
+      "time": 488.0168777777778,
+      "box": [
+        0.451858,
+        0.040114,
+        0.476357,
+        0.139406
+      ],
+      "crop": "../20261031_signal_merge/crop-48.png",
+      "cropSha256": "fd68a53153da80e488f5ca46276470ff8745c67db0d4a5573d645db60783b96a",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9999957084655762,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    },
+    {
+      "id": 49,
+      "session": "20261031_175639",
+      "time": 490.0165333333333,
+      "box": [
+        0.451818,
+        0.04171,
+        0.476779,
+        0.142178
+      ],
+      "crop": "../20261031_signal_merge/crop-49.png",
+      "cropSha256": "11f14449e94ee8512ee8b04280025bbecd92db81ca38bba961c00dc7327942dd",
+      "reviewCategory": "signal_body",
+      "reviewStatus": "assistant-development-label-not-independent-ground-truth",
+      "modelLabel": "red",
+      "rawScore": 0.9999936819076538,
+      "signalState": "unknown",
+      "applicability": "unknown"
+    }
+  ],
+  "summary": {
+    "countdown": {
+      "count": 5,
+      "labels": {
+        "red": 5
+      }
+    },
+    "housing_unknown": {
+      "count": 1,
+      "labels": {
+        "unknown": 1
+      }
+    },
+    "illumination": {
+      "count": 23,
+      "labels": {
+        "unknown": 11,
+        "yellow": 11,
+        "green": 1
+      }
+    },
+    "road_sign": {
+      "count": 1,
+      "labels": {
+        "unknown": 1
+      }
+    },
+    "signal_body": {
+      "count": 19,
+      "labels": {
+        "green": 4,
+        "red": 13,
+        "unknown": 2
+      }
+    },
+    "uncertain": {
+      "count": 1,
+      "labels": {
+        "green": 1
+      }
+    }
+  }
+}

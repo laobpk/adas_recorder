@@ -1,0 +1,5 @@
+﻿{
+    "sha256":  "42120DAED04AC370181B4FC3F0470E87427980EE2F5987A7AA0D13D0A82C8F2C",
+    "modelsIncluded":  false,
+    "feature":  "LaneRowsDecoder class; laneRows in perception.jsonl"
+}

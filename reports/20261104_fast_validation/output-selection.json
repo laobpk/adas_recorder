@@ -1,0 +1,156 @@
+{
+  "samples": [
+    {
+      "pair": 0,
+      "selected": false,
+      "ms": 288.54474
+    },
+    {
+      "pair": 0,
+      "selected": true,
+      "ms": 285.662396
+    },
+    {
+      "pair": 1,
+      "selected": true,
+      "ms": 286.596615
+    },
+    {
+      "pair": 1,
+      "selected": false,
+      "ms": 285.767031
+    },
+    {
+      "pair": 2,
+      "selected": false,
+      "ms": 286.726771
+    },
+    {
+      "pair": 2,
+      "selected": true,
+      "ms": 288.806302
+    },
+    {
+      "pair": 3,
+      "selected": true,
+      "ms": 285.151771
+    },
+    {
+      "pair": 3,
+      "selected": false,
+      "ms": 287.458489
+    },
+    {
+      "pair": 4,
+      "selected": false,
+      "ms": 285.658177
+    },
+    {
+      "pair": 4,
+      "selected": true,
+      "ms": 287.262604
+    },
+    {
+      "pair": 5,
+      "selected": true,
+      "ms": 286.058594
+    },
+    {
+      "pair": 5,
+      "selected": false,
+      "ms": 285.837188
+    },
+    {
+      "pair": 6,
+      "selected": false,
+      "ms": 288.222448
+    },
+    {
+      "pair": 6,
+      "selected": true,
+      "ms": 289.832604
+    },
+    {
+      "pair": 7,
+      "selected": true,
+      "ms": 285.802031
+    },
+    {
+      "pair": 7,
+      "selected": false,
+      "ms": 286.074062
+    },
+    {
+      "pair": 8,
+      "selected": false,
+      "ms": 287.487969
+    },
+    {
+      "pair": 8,
+      "selected": true,
+      "ms": 291.524166
+    },
+    {
+      "pair": 9,
+      "selected": true,
+      "ms": 285.262343
+    },
+    {
+      "pair": 9,
+      "selected": false,
+      "ms": 289.703698
+    },
+    {
+      "pair": 10,
+      "selected": false,
+      "ms": 288.147136
+    },
+    {
+      "pair": 10,
+      "selected": true,
+      "ms": 292.342239
+    },
+    {
+      "pair": 11,
+      "selected": true,
+      "ms": 287.364374
+    },
+    {
+      "pair": 11,
+      "selected": false,
+      "ms": 289.088386
+    },
+    {
+      "pair": 12,
+      "selected": false,
+      "ms": 291.304948
+    },
+    {
+      "pair": 12,
+      "selected": true,
+      "ms": 290.863906
+    },
+    {
+      "pair": 13,
+      "selected": true,
+      "ms": 290.354584
+    },
+    {
+      "pair": 13,
+      "selected": false,
+      "ms": 290.688333
+    },
+    {
+      "pair": 14,
+      "selected": false,
+      "ms": 291.553073
+    },
+    {
+      "pair": 14,
+      "selected": true,
+      "ms": 291.188854
+    }
+  ],
+  "maxAbsDetectionDifference": 0,
+  "scope": "One fixed input, alternating all outputs versus det_out only, 3 warmup and 15 measured pairs; no camera\/preprocessing\/decode"
+}

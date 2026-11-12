@@ -1,0 +1,28 @@
+{
+  "width": 640,
+  "height": 360,
+  "planes": [
+    {
+      "rowStride": 640,
+      "pixelStride": 1,
+      "position": 0,
+      "bytes": 230400
+    },
+    {
+      "rowStride": 640,
+      "pixelStride": 2,
+      "position": 0,
+      "bytes": 115199
+    },
+    {
+      "rowStride": 640,
+      "pixelStride": 2,
+      "position": 0,
+      "bytes": 115199
+    }
+  ],
+  "maxChannelError": 5,
+  "meanChannelError": 0.498828125,
+  "p99ChannelError": 1.0,
+  "receivedMinusSensorMs": 58.459098
+}

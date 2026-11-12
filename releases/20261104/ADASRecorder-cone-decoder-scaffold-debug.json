@@ -1,0 +1,5 @@
+{
+  "sha256": "3882db848c63bf65fc6c76870c65dccf1359b73052205851dab7236e1891ac61",
+  "scope": "Adds unused experimental decoder for instrumentation; live cone analysis not enabled",
+  "modelsIncluded": false
+}

@@ -1,0 +1,40 @@
+{
+  "folder": "reports\\20261104_fast_validation\\optimized-half-second",
+  "records": 113,
+  "errors": 0,
+  "inputAllocationMs": {
+    "median": 0.191667,
+    "max": 1.209011
+  },
+  "colorConversionMs": {
+    "median": 32.851458,
+    "max": 42.498541
+  },
+  "previewPreparationMs": {
+    "median": 0.060469,
+    "max": 0.123281
+  },
+  "prepareThreadCpuMs": {
+    "median": 32.832081,
+    "max": 42.43521
+  },
+  "preprocessMs": {
+    "median": 33.040729,
+    "max": 42.863958
+  },
+  "inferenceAndDecodeMs": {
+    "median": 453.241614,
+    "max": 609.962031
+  },
+  "pipelineMs": {
+    "median": 485.684583,
+    "max": 642.708646
+  },
+  "completionHz": 1.858492088317929,
+  "video": {
+    "frames": 837,
+    "spanSeconds": 59.58972222222222,
+    "maxGapSeconds": 0.26662222222222454,
+    "gapsOver200ms": 2
+  }
+}

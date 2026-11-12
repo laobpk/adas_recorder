@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADAS HUD 回放</title>
+<style>
+body{max-width:1280px;margin:20px auto;padding:0 14px;background:#0b1016;color:#e8f0f7;font:15px/1.5 system-ui}
+h1{font-size:20px;margin:8px 0}
+#wrap{position:relative;background:#000;border-radius:10px;overflow:hidden}
+video{display:block;width:100%;height:auto}
+canvas{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+#bar{display:flex;gap:10px;align-items:center;margin:10px 0;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:240px}
+button{padding:6px 12px;background:#1d3550;color:#fff;border:1px solid #3b6a94;border-radius:6px;cursor:pointer}
+.small{color:#8fa6b8;font-size:13px}
+</style>
+<h1>ADAS HUD 回放 <span id="title" class="small"></span></h1>
+<div id="bar">
+  <button id="play">播放/暂停</button>
+  <input id="seek" type="range" min="0" max="1000" value="0">
+  <span id="clock" class="small">0.0s</span>
+</div>
+<div id="wrap"><video id="video" preload="auto" src="/video/SESSION_ID" muted></video><canvas id="hud"></canvas></div>
+<p class="small">绿框=手机车辆，橙框=行人，品红=自行车/摩托车，青线=手机车道行段，绿/品红细线=固定走廊，右上角=红绿灯与限速，左上角=LDW 状态。</p>
+<script>
+const video=document.getElementById('video');
+const canvas=document.getElementById('hud');
+const ctx=canvas.getContext('2d');
+const seek=document.getElementById('seek');
+const clock=document.getElementById('clock');
+const playButton=document.getElementById('play');
+let data=null;
+let lastLight=null,lastLightTime=-99;
+fetch('hud.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{data=d;document.getElementById('title').textContent=d.session+' · '+d.calibration+' 标定';if(video.readyState>=1&&d.start!=null)video.currentTime=d.start;});
+video.addEventListener('loadedmetadata',()=>{if(data&&data.start!=null&&!video.currentTime)video.currentTime=data.start;});
+function nearestFrame(t){
+  if(!data||!data.frames.length) return null;
+  let best=data.frames[0],bestDelta=Math.abs(best.t-t);
+  for(const f of data.frames){const delta=Math.abs(f.t-t);if(delta<bestDelta){best=f;bestDelta=delta;}}
+  return bestDelta<=1.2?best:null;
+}
+function sizeCanvas(){
+  if(!video.videoWidth) return;
+  if(canvas.width!==video.videoWidth||canvas.height!==video.videoHeight){
+    canvas.width=video.videoWidth;canvas.height=video.videoHeight;
+  }
+}
+function box(c,x1,y1,x2,y2,color,label){
+  const w=canvas.width,h=canvas.height;
+  c.strokeStyle=color;c.lineWidth=Math.max(2,w/640);c.strokeRect(x1*w,y1*h,(x2-x1)*w,(y2-y1)*h);
+  if(label){c.font=`${Math.max(12,w/70)}px system-ui`;c.fillStyle=color;c.fillText(label,x1*w+2,y1*h-4);}
+}
+function draw(){
+  requestAnimationFrame(draw);
+  sizeCanvas();
+  const w=canvas.width,h=canvas.height;
+  ctx.clearRect(0,0,w,h);
+  if(!data||!w) return;
+  const f=nearestFrame(video.currentTime);
+  seek.value=video.duration?Math.round(video.currentTime/video.duration*1000):0;
+  clock.textContent=video.currentTime.toFixed(1)+'s';
+  if(!f) return;
+  // corridor
+  ctx.lineWidth=Math.max(1,w/900);
+  for(const [side,color] of [['left','#39ff6a'],['right','#ff4fd8']]){
+    const line=f.corridor[side];ctx.strokeStyle=color;ctx.beginPath();
+    for(let y=0.58;y<=0.84;y+=0.01){const x=line.slope*y+line.intercept;if(y===0.58)ctx.moveTo(x*w,y*h);else ctx.lineTo(x*w,y*h);}
+    ctx.stroke();
+  }
+  // lane runs
+  ctx.strokeStyle='#35e0ff';ctx.lineWidth=Math.max(2,w/640);
+  for(const row of f.lanes){for(const [x1,x2] of row.runs){ctx.beginPath();ctx.moveTo(x1*w,row.y*h);ctx.lineTo(x2*w,row.y*h);ctx.stroke();}}
+  // vehicles
+  for(const b of f.vehicles){box(ctx,b[0],b[1],b[2],b[3],'#5dff8a','机动车 '+(b[4]*100).toFixed(0)+'%');}
+  // pedestrians / bicycles
+  for(const p of f.people){const color=p.label==='行人'?'#ffa53d':'#ff5df0';box(ctx,p.box[0],p.box[1],p.box[2],p.box[3],color,`${p.label} ${(p.score*100).toFixed(0)}%`);}
+  // lights
+  for(const l of f.lights){const map={red:'#ff3b3b',green:'#2bff88',yellow:'#ffd53d'};const color=map[l.colour]||'#ffffff';box(ctx,l.box[0],l.box[1],l.box[2],l.box[3],color,'红绿灯');lastLight=l;lastLightTime=f.t;}
+  // traffic cones (experimental Coneslayer)
+  for(const c of f.cones||[]){box(ctx,c.box[0],c.box[1],c.box[2],c.box[3],'#ffd23f','锥桶 '+(c.score*100).toFixed(0)+'%');}
+  // HUD panels
+  drawLdw(ctx,f);
+  drawChips(ctx,f);
+}
+function drawLdw(c,f){
+  const w=canvas.width,h=canvas.height;
+  c.fillStyle='rgba(8,14,20,0.72)';c.fillRect(10,10,Math.min(430,w*0.4),92);
+  c.font=`${Math.max(14,w/60)}px system-ui`;c.fillStyle='#e8f0f7';
+  c.fillText('LDW',20,34);
+  let idx=0;
+  for(const side of ['left','right']){
+    const s=f.ldw[side];if(!s) continue;
+    const label={clear:'正常',near:'紧贴',crossed:'越界',unknown:'未知'}[s.status]||s.status;
+    const color=s.status==='crossed'?'#ff4d4d':s.status==='near'?'#ffb347':s.status==='clear'?'#57e389':'#8fa6b8';
+    const text=`${side==='left'?'左':'右'}：${label}${s.distancePx!==null?' '+s.distancePx.toFixed(0)+'px':''}`;
+    c.fillStyle=color;c.fillText(text,20,62+idx*26);idx++;
+  }
+  const preview=new URLSearchParams(location.search).get('warn');
+  const near=preview==='near'||preview==='both'||['left','right'].some(side=>f.ldw[side]&&f.ldw[side].status==='near');
+  const crossed=preview==='crossed'||preview==='both'||['left','right'].some(side=>f.ldw[side]&&f.ldw[side].crossedSustained);
+  c.font=`${Math.max(16,w/55)}px system-ui`;
+  let bannerY=12;
+  if(near){c.fillStyle='rgba(255,150,40,0.9)';c.fillRect(w/2-170,bannerY,340,38);c.fillStyle='#1a1205';c.fillText('车道紧贴：偏离预警',w/2-150,bannerY+26);bannerY+=46;}
+  if(crossed){c.fillStyle='rgba(230,30,30,0.92)';c.fillRect(w/2-150,bannerY,300,38);c.fillStyle='#fff';c.fillText('车道偏离提示',w/2-78,bannerY+26);}
+}
+function drawChips(c,f){
+  const w=canvas.width;
+  const x=w-230,y=12;
+  c.fillStyle='rgba(8,14,20,0.72)';c.fillRect(x,y,220,78);
+  c.font=`${Math.max(13,w/75)}px system-ui`;
+  const limit=f.limit;
+  let speedText='限速：—',speedColor='#e8f0f7';
+  if(limit){if(limit.stale){speedText=`限速：—（上次 ${limit.value}）`;speedColor='#ffb347';}else{speedText='限速：'+limit.value;}}
+  c.fillStyle=speedColor;c.fillText(speedText,x+12,y+28);
+  let text='红绿灯：—',color='#8fa6b8';
+  if(lastLight&&f.t-lastLightTime<=5){const name={red:'红灯',green:'绿灯',yellow:'黄灯'}[lastLight.colour]||'未知';text='红绿灯：'+name;color={red:'#ff3b3b',green:'#2bff88',yellow:'#ffd53d'}[lastLight.colour]||'#ffffff';}
+  c.fillStyle=color;c.fillText(text,x+12,y+56);
+}
+video.addEventListener('loadedmetadata',()=>{canvas.width=video.videoWidth;canvas.height=video.videoHeight;});
+playButton.onclick=()=>{if(video.paused)video.play();else video.pause();};
+seek.oninput=()=>{if(video.duration)video.currentTime=seek.value/1000*video.duration;};
+requestAnimationFrame(draw);
+</script>
+</html>

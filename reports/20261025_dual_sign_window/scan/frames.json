@@ -1,0 +1,191 @@
+{
+  "sessionId": "20261022_073907",
+  "sourceSignature": {
+    "videoBytes": 1335779855,
+    "videoMtimeNs": 1792629321000000000,
+    "metadataSha256": "4a8e071b8d5579703e7b5c16cc1f199eacf0e56a305f0f0c06fb38ac903133b2"
+  },
+  "modelSha256": "08586b55e8761ba257035a4c1fcd12aeec5ae5206eb737f4fe16029e64c01854",
+  "scope": "Fixed 13-frame development window; not accuracy truth",
+  "frames": [
+    {
+      "index": 0,
+      "requestedTime": 539.0,
+      "actualTime": 539.0487111111111,
+      "image": "frame-00.png",
+      "imageSha256": "6c5db7dd8ef9a1936aee1394c702c31d4f802c2e607e05c5bb63f05680d057e4",
+      "predictions": []
+    },
+    {
+      "index": 1,
+      "requestedTime": 539.25,
+      "actualTime": 539.3153333333333,
+      "image": "frame-01.png",
+      "imageSha256": "5e965d4f897d53c3394250ea4e37dc61b8209a88956a34aa9111066ca73c49d0",
+      "predictions": []
+    },
+    {
+      "index": 2,
+      "requestedTime": 539.5,
+      "actualTime": 539.5153,
+      "image": "frame-02.png",
+      "imageSha256": "7fc91038a9402334610144b111a23e97878e839470d4767c9fa98831f42bea9a",
+      "predictions": []
+    },
+    {
+      "index": 3,
+      "requestedTime": 539.75,
+      "actualTime": 539.7819222222222,
+      "image": "frame-03.png",
+      "imageSha256": "417c3b14a6b57fd8a85198443cba26c7d06787930fff9388af796a68026b5cbc",
+      "predictions": []
+    },
+    {
+      "index": 4,
+      "requestedTime": 540.0,
+      "actualTime": 540.0485333333334,
+      "image": "frame-04.png",
+      "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6",
+      "predictions": [
+        {
+          "box": [
+            0.48021966218948364,
+            0.348251074552536,
+            0.4965348243713379,
+            0.38135451078414917
+          ],
+          "score": 0.5693808197975159,
+          "modelClass": "P-127"
+        },
+        {
+          "box": [
+            0.5577191114425659,
+            0.48108723759651184,
+            0.5689326524734497,
+            0.504694938659668
+          ],
+          "score": 0.290729284286499,
+          "modelClass": "P-130"
+        },
+        {
+          "box": [
+            0.6295608282089233,
+            0.35052362084388733,
+            0.6444779634475708,
+            0.38133418560028076
+          ],
+          "score": 0.2835261821746826,
+          "modelClass": "P-127"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "requestedTime": 540.25,
+      "actualTime": 540.3151555555555,
+      "image": "frame-05.png",
+      "imageSha256": "6e6518024d1052deae2abeadabb108c815fe2ccc71480dfdf706d947f9ebb9f9",
+      "predictions": []
+    },
+    {
+      "index": 6,
+      "requestedTime": 540.5,
+      "actualTime": 540.5151222222222,
+      "image": "frame-06.png",
+      "imageSha256": "5c0516ad305fd8cc81197354f3735e010de4cd39613cd65b8b75922661cefac2",
+      "predictions": [
+        {
+          "box": [
+            0.48873472213745117,
+            0.2820933759212494,
+            0.5117651224136353,
+            0.32416093349456787
+          ],
+          "score": 0.37017738819122314,
+          "modelClass": "P-127"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "requestedTime": 540.75,
+      "actualTime": 540.7817444444445,
+      "image": "frame-07.png",
+      "imageSha256": "32eda8c252eaa0f78dfd9e30b9c663e274b9468c017143893d4224e84bfc71e8",
+      "predictions": [
+        {
+          "box": [
+            0.4979040026664734,
+            0.22360652685165405,
+            0.5232645273208618,
+            0.2709624469280243
+          ],
+          "score": 0.4299573302268982,
+          "modelClass": "P-127"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "requestedTime": 541.0,
+      "actualTime": 541.0483666666667,
+      "image": "frame-08.png",
+      "imageSha256": "45f7ea653fefc6eef15fa3aa821bb466931d2f2d594e60c4ed6a31c93ecd2580",
+      "predictions": [
+        {
+          "box": [
+            0.8424720764160156,
+            0.12479104101657867,
+            0.8759878277778625,
+            0.18849393725395203
+          ],
+          "score": 0.47566288709640503,
+          "modelClass": "P-127"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "requestedTime": 541.25,
+      "actualTime": 541.3149888888889,
+      "image": "frame-09.png",
+      "imageSha256": "3654848c213df1ba49d74d37f4f7dc4c6fd4d6ffe5c8700f9a70f46b34c5e3e3",
+      "predictions": [
+        {
+          "box": [
+            0.79781574010849,
+            0.35219794511795044,
+            0.8328304290771484,
+            0.475180059671402
+          ],
+          "score": 0.46254584193229675,
+          "modelClass": "P-130"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "requestedTime": 541.5,
+      "actualTime": 541.5149555555555,
+      "image": "frame-10.png",
+      "imageSha256": "d0a8c0a9c85bd35fe6a9c16a84a73291399f3de98f2b3565b8683c4dc284570e",
+      "predictions": []
+    },
+    {
+      "index": 11,
+      "requestedTime": 541.75,
+      "actualTime": 541.7815777777778,
+      "image": "frame-11.png",
+      "imageSha256": "a610706c1ee1ff68583675bb655a64cdcea36d0969ae0b9687bc0e629e6fc280",
+      "predictions": []
+    },
+    {
+      "index": 12,
+      "requestedTime": 542.0,
+      "actualTime": 542.0481555555556,
+      "image": "frame-12.png",
+      "imageSha256": "451b2a7f122d9b79c71bceabab7e0c39f0d8fffa049fb3601a43ab3cae899c8d",
+      "predictions": []
+    }
+  ]
+}

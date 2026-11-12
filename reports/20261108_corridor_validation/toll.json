@@ -1,0 +1,17 @@
+{
+  "label": "toll",
+  "window": [
+    2850.0,
+    2910.0
+  ],
+  "frames": 60,
+  "status": {
+    "unknown": 60
+  },
+  "reasons": {
+    "left:low_speed": 60,
+    "right:low_speed": 60
+  },
+  "events": [],
+  "eventCount": 0
+}

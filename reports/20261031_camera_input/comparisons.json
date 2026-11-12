@@ -1,0 +1,14 @@
+[
+  {
+    "case": "phone-smoke-true-1793406216900",
+    "maxError": 5,
+    "meanError": 0.498828125,
+    "p99": 1.0
+  },
+  {
+    "case": "phone-smoke-true-1793406257468",
+    "maxError": 1,
+    "meanError": 0.04476707175925926,
+    "p99": 1.0
+  }
+]

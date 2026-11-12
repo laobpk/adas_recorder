@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-31",
+  "files": [
+    {
+      "sha256": "0927054898c1f0c8c85759ee79528326b94e865c4e0584e4b426f4f9231205da",
+      "name": "ADASRecorder.apk",
+      "bytes": 97226057
+    },
+    {
+      "sha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696",
+      "name": "yolop-640.onnx",
+      "bytes": 35902568
+    }
+  ],
+  "versionName": "0.3",
+  "runtime": "onnxruntime-android 1.23.2",
+  "versionCode": 3,
+  "package": "com.example.adasrecorder",
+  "featureRevision": "phone-box-v2-stop-trace"
+}

@@ -1,0 +1,1065 @@
+[
+  {
+    "session": "20261016_073745",
+    "time": 750.8601111111111,
+    "box": [
+      0.286288,
+      0.151857,
+      0.310377,
+      0.259436
+    ],
+    "score": 0.8437,
+    "run": "3b693d61-36b1-4582-bea6-97df80ea0dba",
+    "index": 0,
+    "crop": "candidate-000.png",
+    "decodedTime": 750.8601111111111,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_073745",
+    "time": 750.6601444444444,
+    "box": [
+      0.193012,
+      0.195411,
+      0.215939,
+      0.290851
+    ],
+    "score": 0.8132,
+    "run": "3b693d61-36b1-4582-bea6-97df80ea0dba",
+    "index": 1,
+    "crop": "candidate-001.png",
+    "decodedTime": 750.6601444444444,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_073745",
+    "time": 750.8601111111111,
+    "box": [
+      0.02325,
+      0.109618,
+      0.05204,
+      0.224567
+    ],
+    "score": 0.8009,
+    "run": "3b693d61-36b1-4582-bea6-97df80ea0dba",
+    "index": 2,
+    "crop": "candidate-002.png",
+    "decodedTime": 750.8601111111111,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_073745",
+    "time": 769.4563444444444,
+    "box": [
+      0.248404,
+      0.341847,
+      0.27937,
+      0.433374
+    ],
+    "score": 0.6345,
+    "run": "3b693d61-36b1-4582-bea6-97df80ea0dba",
+    "index": 3,
+    "crop": "candidate-003.png",
+    "decodedTime": 769.4563444444444,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_073745",
+    "time": 768.4565111111111,
+    "box": [
+      0.334763,
+      0.452353,
+      0.351629,
+      0.503781
+    ],
+    "score": 0.4483,
+    "run": "3b693d61-36b1-4582-bea6-97df80ea0dba",
+    "index": 4,
+    "crop": "candidate-004.png",
+    "decodedTime": 768.4565111111111,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_073745",
+    "time": 762.6579777777778,
+    "box": [
+      0.412329,
+      0.351048,
+      0.482592,
+      0.419039
+    ],
+    "score": 0.3525,
+    "run": "3b693d61-36b1-4582-bea6-97df80ea0dba",
+    "index": 5,
+    "crop": "candidate-005.png",
+    "decodedTime": 762.6579777777778,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 755.7795,
+    "box": [
+      0.825054,
+      0.377402,
+      0.851493,
+      0.419193
+    ],
+    "score": 0.5006,
+    "run": "dc7a93e6-8e90-4eae-b18d-6bdff1526c01",
+    "index": 6,
+    "crop": "candidate-006.png",
+    "decodedTime": 755.7795,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 758.3123888888889,
+    "box": [
+      0.246657,
+      0.49213,
+      0.26754,
+      0.536166
+    ],
+    "score": 0.2275,
+    "run": "dc7a93e6-8e90-4eae-b18d-6bdff1526c01",
+    "index": 7,
+    "crop": "candidate-007.png",
+    "decodedTime": 758.3123888888889,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 758.8456333333334,
+    "box": [
+      0.878938,
+      0.363323,
+      0.909894,
+      0.401222
+    ],
+    "score": 0.1975,
+    "run": "dc7a93e6-8e90-4eae-b18d-6bdff1526c01",
+    "index": 8,
+    "crop": "candidate-008.png",
+    "decodedTime": 758.8456333333334,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 760.1120777777778,
+    "box": [
+      0.887311,
+      0.361464,
+      0.909642,
+      0.403267
+    ],
+    "score": 0.5379,
+    "run": "dc7a93e6-8e90-4eae-b18d-6bdff1526c01",
+    "index": 9,
+    "crop": "candidate-009.png",
+    "decodedTime": 760.1120777777778,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 760.5786666666667,
+    "box": [
+      0.727655,
+      0.466656,
+      0.747738,
+      0.524734
+    ],
+    "score": 0.5,
+    "run": "dc7a93e6-8e90-4eae-b18d-6bdff1526c01",
+    "index": 10,
+    "crop": "candidate-010.png",
+    "decodedTime": 760.5786666666667,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 766.0543666666666,
+    "box": [
+      0.262335,
+      0.406745,
+      0.309141,
+      0.462132
+    ],
+    "score": 0.4246,
+    "run": "da6818af-918f-4703-aafc-028a66df564a",
+    "index": 11,
+    "crop": "candidate-011.png",
+    "decodedTime": 766.0543666666666,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 773.4431111111111,
+    "box": [
+      0.342705,
+      0.429102,
+      0.358553,
+      0.458986
+    ],
+    "score": 0.3984,
+    "run": "da6818af-918f-4703-aafc-028a66df564a",
+    "index": 12,
+    "crop": "candidate-012.png",
+    "decodedTime": 773.4431111111111,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 775.6527111111111,
+    "box": [
+      0.579047,
+      0.35671,
+      0.613407,
+      0.417385
+    ],
+    "score": 0.31,
+    "run": "752cf019-163b-477a-a238-4bf31f7cc722",
+    "index": 13,
+    "crop": "candidate-013.png",
+    "decodedTime": 775.6527111111111,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 774.0430111111111,
+    "box": [
+      0.277146,
+      0.518633,
+      0.295326,
+      0.543387
+    ],
+    "score": 0.2993,
+    "run": "752cf019-163b-477a-a238-4bf31f7cc722",
+    "index": 14,
+    "crop": "candidate-014.png",
+    "decodedTime": 774.0430111111111,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 1740.2196,
+    "box": [
+      0.31679,
+      0.449078,
+      0.332982,
+      0.509198
+    ],
+    "score": 0.5584,
+    "run": "61dcfb24-db5e-4f7b-93ac-76eb18ff4929",
+    "index": 15,
+    "crop": "candidate-015.png",
+    "decodedTime": 1740.2196,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 1747.818288888889,
+    "box": [
+      0.478639,
+      0.3523,
+      0.507279,
+      0.427811
+    ],
+    "score": 0.5231,
+    "run": "61dcfb24-db5e-4f7b-93ac-76eb18ff4929",
+    "index": 16,
+    "crop": "candidate-016.png",
+    "decodedTime": 1747.818288888889,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 1749.8179444444445,
+    "box": [
+      0.552195,
+      0.162161,
+      0.585311,
+      0.214189
+    ],
+    "score": 0.4996,
+    "run": "61dcfb24-db5e-4f7b-93ac-76eb18ff4929",
+    "index": 17,
+    "crop": "candidate-017.png",
+    "decodedTime": 1749.8179444444445,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 1755.4169777777777,
+    "box": [
+      0.54151,
+      0.261466,
+      0.585358,
+      0.4004
+    ],
+    "score": 0.5826,
+    "run": "61dcfb24-db5e-4f7b-93ac-76eb18ff4929",
+    "index": 18,
+    "crop": "candidate-018.png",
+    "decodedTime": 1755.4169777777777,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 1757.4166333333333,
+    "box": [
+      0.12847,
+      0.192436,
+      0.160235,
+      0.255597
+    ],
+    "score": 0.5732,
+    "run": "61dcfb24-db5e-4f7b-93ac-76eb18ff4929",
+    "index": 19,
+    "crop": "candidate-019.png",
+    "decodedTime": 1757.4166333333333,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 1756.8167444444443,
+    "box": [
+      0.589025,
+      0.216816,
+      0.637515,
+      0.303288
+    ],
+    "score": 0.4798,
+    "run": "61dcfb24-db5e-4f7b-93ac-76eb18ff4929",
+    "index": 20,
+    "crop": "candidate-020.png",
+    "decodedTime": 1756.8167444444443,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 1769.2146,
+    "box": [
+      0.567434,
+      0.225457,
+      0.597396,
+      0.27729
+    ],
+    "score": 0.5025,
+    "run": "61dcfb24-db5e-4f7b-93ac-76eb18ff4929",
+    "index": 21,
+    "crop": "candidate-021.png",
+    "decodedTime": 1769.2146,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 1760.8160555555555,
+    "box": [
+      0.496198,
+      0.374764,
+      0.514248,
+      0.429203
+    ],
+    "score": 0.4329,
+    "run": "61dcfb24-db5e-4f7b-93ac-76eb18ff4929",
+    "index": 22,
+    "crop": "candidate-022.png",
+    "decodedTime": 1760.8160555555555,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261016_181748",
+    "time": 1760.8160555555555,
+    "box": [
+      0.211997,
+      0.286864,
+      0.231577,
+      0.329984
+    ],
+    "score": 0.4049,
+    "run": "61dcfb24-db5e-4f7b-93ac-76eb18ff4929",
+    "index": 23,
+    "crop": "candidate-023.png",
+    "decodedTime": 1760.8160555555555,
+    "visualReview": {
+      "label": "excluded_old_defocused_night",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261020_202922",
+    "time": 1802.265111111111,
+    "box": [
+      0.661267,
+      0.489397,
+      0.683153,
+      0.549712
+    ],
+    "score": 0.6689,
+    "run": "a6caad0a-d43c-4adc-b7c8-9d4dbf01b8ad",
+    "index": 24,
+    "crop": "candidate-024.png",
+    "decodedTime": 1802.265111111111,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261020_202922",
+    "time": 1802.6650444444444,
+    "box": [
+      0.716988,
+      0.466128,
+      0.746279,
+      0.543971
+    ],
+    "score": 0.5399,
+    "run": "a6caad0a-d43c-4adc-b7c8-9d4dbf01b8ad",
+    "index": 25,
+    "crop": "candidate-025.png",
+    "decodedTime": 1802.6650444444444,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261020_202922",
+    "time": 1817.8624222222222,
+    "box": [
+      0.742805,
+      0.473839,
+      0.771948,
+      0.519613
+    ],
+    "score": 0.5574,
+    "run": "a6caad0a-d43c-4adc-b7c8-9d4dbf01b8ad",
+    "index": 26,
+    "crop": "candidate-026.png",
+    "decodedTime": 1817.8624222222222,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261020_202922",
+    "time": 1810.6636666666666,
+    "box": [
+      0.599931,
+      0.496526,
+      0.613913,
+      0.53497
+    ],
+    "score": 0.4541,
+    "run": "a6caad0a-d43c-4adc-b7c8-9d4dbf01b8ad",
+    "index": 27,
+    "crop": "candidate-027.png",
+    "decodedTime": 1810.6636666666666,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261020_202922",
+    "time": 1817.4624888888889,
+    "box": [
+      0.676324,
+      0.492001,
+      0.697815,
+      0.52732
+    ],
+    "score": 0.4142,
+    "run": "a6caad0a-d43c-4adc-b7c8-9d4dbf01b8ad",
+    "index": 28,
+    "crop": "candidate-028.png",
+    "decodedTime": 1817.4624888888889,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261021_073437",
+    "time": 2112.8628444444444,
+    "box": [
+      0.55421,
+      0.39148,
+      0.572494,
+      0.469637
+    ],
+    "score": 0.53,
+    "run": "bbbf233a-7d48-4cd9-af59-65d118eb4d5c",
+    "index": 29,
+    "crop": "candidate-029.png",
+    "decodedTime": 2112.8628444444444,
+    "visualReview": {
+      "label": "vehicle_mirror",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261021_073437",
+    "time": 2123.0610888888887,
+    "box": [
+      0.705817,
+      0.379862,
+      0.732745,
+      0.519017
+    ],
+    "score": 0.6614,
+    "run": "28c52911-0e81-476a-9ce0-88c446e8090a",
+    "index": 30,
+    "crop": "candidate-030.png",
+    "decodedTime": 2123.0610888888887,
+    "visualReview": {
+      "label": "vehicle_mirror",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261021_073437",
+    "time": 2123.660988888889,
+    "box": [
+      0.662934,
+      0.454883,
+      0.68293,
+      0.538943
+    ],
+    "score": 0.5698,
+    "run": "bbbf233a-7d48-4cd9-af59-65d118eb4d5c",
+    "index": 31,
+    "crop": "candidate-031.png",
+    "decodedTime": 2123.660988888889,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261021_073437",
+    "time": 2123.660988888889,
+    "box": [
+      0.598154,
+      0.470234,
+      0.61704,
+      0.534459
+    ],
+    "score": 0.4105,
+    "run": "bbbf233a-7d48-4cd9-af59-65d118eb4d5c",
+    "index": 32,
+    "crop": "candidate-032.png",
+    "decodedTime": 2123.660988888889,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261022_073907",
+    "time": 540.0485333333334,
+    "box": [
+      0.555547,
+      0.431206,
+      0.571614,
+      0.492334
+    ],
+    "score": 0.426,
+    "run": "b544315a-b026-4ef6-9bca-59dbc8e21e49",
+    "index": 33,
+    "crop": "candidate-033.png",
+    "decodedTime": 540.0485333333334,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261022_073907",
+    "time": 540.3151555555555,
+    "box": [
+      0.658933,
+      0.31661,
+      0.681964,
+      0.359712
+    ],
+    "score": 0.3701,
+    "run": "b544315a-b026-4ef6-9bca-59dbc8e21e49",
+    "index": 34,
+    "crop": "candidate-034.png",
+    "decodedTime": 540.3151555555555,
+    "visualReview": {
+      "label": "sign_or_display",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    }
+  },
+  {
+    "session": "20261022_073907",
+    "time": 3003.423388888889,
+    "box": [
+      0.335269,
+      0.264055,
+      0.36244,
+      0.356273
+    ],
+    "score": 0.8319,
+    "run": "7f0e5c91-ec26-47f0-b761-a69cc69f5fd2",
+    "index": 35,
+    "crop": "candidate-035.png",
+    "decodedTime": 3003.423388888889,
+    "visualReview": {
+      "label": "signal_housing_side_or_distant_state_unknown",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    },
+    "colorEvidence": {
+      "colorCue": "green",
+      "reason": "color_evidence",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 677
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.10142322097378277
+      },
+      "minimumPixels": 534,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null
+    }
+  },
+  {
+    "session": "20261022_073907",
+    "time": 3001.4237444444443,
+    "box": [
+      0.384955,
+      0.372888,
+      0.401559,
+      0.427052
+    ],
+    "score": 0.5868,
+    "run": "7f0e5c91-ec26-47f0-b761-a69cc69f5fd2",
+    "index": 36,
+    "crop": "candidate-036.png",
+    "decodedTime": 3001.4237444444443,
+    "visualReview": {
+      "label": "signal_housing_side_or_distant_state_unknown",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    },
+    "colorEvidence": {
+      "colorCue": "unknown",
+      "reason": "insufficient_color",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 19
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.005023796932839768
+      },
+      "minimumPixels": 303,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null
+    }
+  },
+  {
+    "session": "20261022_073907",
+    "time": 3006.822811111111,
+    "box": [
+      0.745203,
+      0.432963,
+      0.759889,
+      0.481165
+    ],
+    "score": 0.4418,
+    "run": "7f0e5c91-ec26-47f0-b761-a69cc69f5fd2",
+    "index": 37,
+    "crop": "candidate-037.png",
+    "decodedTime": 3006.822811111111,
+    "visualReview": {
+      "label": "signal_housing_side_or_distant_state_unknown",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    },
+    "colorEvidence": {
+      "colorCue": "unknown",
+      "reason": "insufficient_color",
+      "pixelCounts": {
+        "red": 2,
+        "yellow": 0,
+        "green": 0
+      },
+      "pixelFractions": {
+        "red": 0.0005945303210463733,
+        "yellow": 0.0,
+        "green": 0.0
+      },
+      "minimumPixels": 270,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null
+    }
+  },
+  {
+    "session": "20261022_073907",
+    "time": 3017.6209444444444,
+    "box": [
+      0.318799,
+      0.230517,
+      0.350383,
+      0.334737
+    ],
+    "score": 0.7907,
+    "run": "7f0e5c91-ec26-47f0-b761-a69cc69f5fd2",
+    "index": 38,
+    "crop": "candidate-038.png",
+    "decodedTime": 3017.6209444444444,
+    "visualReview": {
+      "label": "signal_housing_side_or_distant_state_unknown",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    },
+    "colorEvidence": {
+      "colorCue": "green",
+      "reason": "color_evidence",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 1450
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.18685567010309279
+      },
+      "minimumPixels": 621,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null
+    }
+  },
+  {
+    "session": "20261022_073907",
+    "time": 3020.2205,
+    "box": [
+      0.318936,
+      0.231396,
+      0.350062,
+      0.335261
+    ],
+    "score": 0.7884,
+    "run": "7f0e5c91-ec26-47f0-b761-a69cc69f5fd2",
+    "index": 39,
+    "crop": "candidate-039.png",
+    "decodedTime": 3020.2205,
+    "visualReview": {
+      "label": "signal_housing_side_or_distant_state_unknown",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    },
+    "colorEvidence": {
+      "colorCue": "green",
+      "reason": "color_evidence",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 1246
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.1609403254972875
+      },
+      "minimumPixels": 620,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null
+    }
+  },
+  {
+    "session": "20261022_180717",
+    "time": 302.3254777777778,
+    "box": [
+      0.415194,
+      0.102642,
+      0.437306,
+      0.210152
+    ],
+    "score": 0.7799,
+    "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+    "index": 40,
+    "crop": "candidate-040.png",
+    "decodedTime": 302.3254777777778,
+    "visualReview": {
+      "label": "signal_housing_green_visible",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    },
+    "colorEvidence": {
+      "colorCue": "green",
+      "reason": "color_evidence",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 1004
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.14985074626865671
+      },
+      "minimumPixels": 536,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null
+    }
+  },
+  {
+    "session": "20261022_180717",
+    "time": 303.0586777777778,
+    "box": [
+      0.233546,
+      0.386665,
+      0.254329,
+      0.446309
+    ],
+    "score": 0.5965,
+    "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+    "index": 41,
+    "crop": "candidate-041.png",
+    "decodedTime": 303.0586777777778,
+    "visualReview": {
+      "label": "red_light_candidate_context_needed",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    },
+    "colorEvidence": {
+      "colorCue": "unknown",
+      "reason": "insufficient_color",
+      "pixelCounts": {
+        "red": 119,
+        "yellow": 0,
+        "green": 0
+      },
+      "pixelFractions": {
+        "red": 0.02731864095500459,
+        "yellow": 0.0,
+        "green": 0.0
+      },
+      "minimumPixels": 349,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null
+    }
+  },
+  {
+    "session": "20261022_180717",
+    "time": 302.39213333333333,
+    "box": [
+      0.911379,
+      0.158183,
+      0.928363,
+      0.221774
+    ],
+    "score": 0.5794,
+    "run": "d4ee7543-f509-4aab-87c8-2a6eac5c9fec",
+    "index": 42,
+    "crop": "candidate-042.png",
+    "decodedTime": 302.39213333333333,
+    "visualReview": {
+      "label": "green_display_or_signal_unresolved",
+      "reviewer": "assistant_crop_review",
+      "groundTruth": false,
+      "applicability": "unknown"
+    },
+    "colorEvidence": {
+      "colorCue": "green",
+      "reason": "color_evidence",
+      "pixelCounts": {
+        "red": 0,
+        "yellow": 0,
+        "green": 347
+      },
+      "pixelFractions": {
+        "red": 0.0,
+        "yellow": 0.0,
+        "green": 0.08365477338476374
+      },
+      "minimumPixels": 332,
+      "trafficLightType": "unverified",
+      "signalState": "unknown",
+      "direction": "unknown",
+      "applicability": "unknown",
+      "speedLimitKmh": null
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "reviewedRun":"../20261024_tracking_replay/city-hybrid.json",
+  "review":"source-01/review.json",
+  "thresholds":[0.35,0.4,0.5,0.6,0.7],
+  "labels":[
+    {"frameIndex":306,"objectIndex":6,"label":"not_motor_vehicle","reviewer":"assistant_visual_review","note":"Right roadside small upright shape, not a visible motor vehicle; exact person/object category uncertain. Not an empty-space label."},
+    {"frameIndex":321,"objectIndex":2,"label":"not_motor_vehicle","reviewer":"assistant_visual_review","note":"Right roadside upright figure-like shape, not a visible motor vehicle; may be a person. Do not suppress all obstacle categories here."}
+  ],
+  "cases":[
+    {"name":"city-night","dataset":"../20261024_selected_comparison_details/dataset.json","run":"../20261024_tracking_replay/city-hybrid.json"},
+    {"name":"highway-day","dataset":"../20261024_expanded_visible/day-results/dataset.json","run":"../20261022_yolop_audit/road-day.json"},
+    {"name":"highway-night","dataset":"../20261024_expanded_visible/night-results/dataset.json","run":"../20261022_yolop_audit/road-night.json"}
+  ]
+}

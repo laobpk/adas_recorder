@@ -1,0 +1,12 @@
+{
+  "records": 3385,
+  "laneRowsTotal": 15854,
+  "laneRunsTotal": 49881,
+  "recordsWithLaneRuns": 3252,
+  "invalidLines": 0,
+  "recordsMissingLaneRows": 0,
+  "recordsWithEmptyLaneRows": 133,
+  "invalidLaneRecords": 0,
+  "issues": [],
+  "scope": "Log structure and presence only; not lane accuracy or ego-lane validity"
+}

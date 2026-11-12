@@ -1,0 +1,88 @@
+{
+  "nearHeightPx": 40,
+  "matchingRule": "IoU>=0.25 or bottom-centre inside the other box; unmatched with IoU>=0.10 counts as duplicate, else phantom",
+  "tally": {
+    "all": {
+      "truth": 96,
+      "hit": 95,
+      "miss": 1,
+      "predicted": 144,
+      "duplicate": 13,
+      "phantom": 36,
+      "recall": 0.99,
+      "phantomRate": 0.25,
+      "duplicateRate": 0.09
+    },
+    "near": {
+      "truth": 67,
+      "hit": 66,
+      "miss": 1,
+      "predicted": 66,
+      "duplicate": 3,
+      "phantom": 5,
+      "recall": 0.985,
+      "phantomRate": 0.076,
+      "duplicateRate": 0.045
+    }
+  },
+  "localizationErrorPx": {
+    "medianX": 2.0,
+    "medianY": 3.6,
+    "pairs": 66
+  },
+  "problemFrames": [
+    {
+      "sample": "1104am-01",
+      "nearMiss": [],
+      "nearPhantom": [
+        {
+          "score": 0.83,
+          "heightPx": 82,
+          "bottom": 0.539
+        }
+      ]
+    },
+    {
+      "sample": "1104am-06",
+      "nearMiss": [
+        {
+          "heightPx": 61,
+          "bottom": 0.507
+        }
+      ],
+      "nearPhantom": []
+    },
+    {
+      "sample": "1104am-08",
+      "nearMiss": [],
+      "nearPhantom": [
+        {
+          "score": 0.67,
+          "heightPx": 40,
+          "bottom": 0.528
+        },
+        {
+          "score": 0.4,
+          "heightPx": 54,
+          "bottom": 0.538
+        }
+      ]
+    },
+    {
+      "sample": "1103pm-12",
+      "nearMiss": [],
+      "nearPhantom": [
+        {
+          "score": 0.52,
+          "heightPx": 143,
+          "bottom": 0.633
+        },
+        {
+          "score": 0.45,
+          "heightPx": 183,
+          "bottom": 0.621
+        }
+      ]
+    }
+  ]
+}

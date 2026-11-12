@@ -1,0 +1,9 @@
+{
+  "passed": [
+    "empty sample inspectable",
+    "expiry",
+    "session reset",
+    "no script errors"
+  ],
+  "scope": "synthetic DOM state test; actual video fetch/draw and live service still pending"
+}

@@ -1,0 +1,1977 @@
+{
+  "session": "20261025_175657",
+  "role": "development_only",
+  "videoSha256": "eb519cc1dc043ae89078f8f81dec644979a86d6241fa340aa6ef17e7b092506f",
+  "gate": {
+    "everySeconds": 0.5,
+    "binSeconds": 2,
+    "maxBlurPx": 0.5,
+    "minTracked": 49,
+    "maxForwardBackwardPx": 1,
+    "maxTimestampDeltaUs": 20
+  },
+  "sampled": 247,
+  "lowMotion": 52,
+  "selected": [
+    {
+      "time": 15.530655555555555,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.5555555541068316,
+      "blurPx": 0.07729998230934143
+    },
+    {
+      "time": 17.53031111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.1111111119389534,
+      "blurPx": 0.0890788808465004
+    },
+    {
+      "time": 19.529966666666667,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.66666666790843,
+      "blurPx": 0.04514387995004654
+    },
+    {
+      "time": 24.5291,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.0,
+      "blurPx": 0.0833757296204567
+    },
+    {
+      "time": 27.062,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.0,
+      "blurPx": 0.040205925703048706
+    },
+    {
+      "time": 41.059577777777776,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.222222223877907,
+      "blurPx": 0.07350636273622513
+    },
+    {
+      "time": 43.05923333333333,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.6666666716337204,
+      "blurPx": 0.15854401886463165
+    },
+    {
+      "time": 46.05872222222222,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.222222223877907,
+      "blurPx": 0.05191393569111824
+    },
+    {
+      "time": 49.52478888888889,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.8888888955116272,
+      "blurPx": 0.04283120483160019
+    },
+    {
+      "time": 62.52254444444444,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.555555559694767,
+      "blurPx": 0.08473432809114456
+    },
+    {
+      "time": 65.05544444444445,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.4444444477558136,
+      "blurPx": 0.11633405834436417
+    },
+    {
+      "time": 67.52167777777778,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.222222223877907,
+      "blurPx": 0.06743771582841873
+    },
+    {
+      "time": 70.52116666666667,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.6666666716337204,
+      "blurPx": 0.13165371119976044
+    },
+    {
+      "time": 72.52082222222222,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.222222223877907,
+      "blurPx": 0.05598282814025879
+    },
+    {
+      "time": 74.05388888888889,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.8888888955116272,
+      "blurPx": 0.19862884283065796
+    },
+    {
+      "time": 96.0500888888889,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.111111104488373,
+      "blurPx": 0.12735646963119507
+    },
+    {
+      "time": 111.0475111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 6.111111104488373,
+      "blurPx": 0.46824488043785095
+    },
+    {
+      "time": 113.51374444444444,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.5555555522441864,
+      "blurPx": 0.29159843921661377
+    }
+  ],
+  "frames": [
+    {
+      "time": 0.0,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 0.5332444444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 1.0664777777777779,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 1.5330666666666666,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 2.066311111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 2.5329,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 3.066133333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 3.532722222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 4.065966666666666,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 4.532555555555556,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 5.065788888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 5.532377777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 6.065622222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 6.532211111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 7.065444444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 7.532033333333334,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 8.065277777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 8.531866666666666,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 9.0651,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 9.531688888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 10.064933333333334,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 10.531522222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 11.064755555555555,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 11.531344444444445,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 12.064588888888888,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 12.531166666666667,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 13.064411111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 13.531,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 14.064244444444444,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 5.444444444030523,
+      "blurPx": 6.59208869934082
+    },
+    {
+      "time": 14.530822222222222,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.7777777779847383,
+      "blurPx": 1.9349644184112549
+    },
+    {
+      "time": 15.064066666666667,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.3333333320915699,
+      "blurPx": 0.17265862226486206
+    },
+    {
+      "time": 15.530655555555555,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.5555555541068316,
+      "blurPx": 0.07729998230934143
+    },
+    {
+      "time": 16.0639,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 6.0,
+      "blurPx": 0.23958590626716614
+    },
+    {
+      "time": 16.53047777777778,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.2222222201526165,
+      "blurPx": 0.9016507863998413
+    },
+    {
+      "time": 17.06372222222222,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.2222222201526165,
+      "blurPx": 0.36894041299819946
+    },
+    {
+      "time": 17.53031111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.1111111119389534,
+      "blurPx": 0.0890788808465004
+    },
+    {
+      "time": 18.063555555555556,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 6.555555555969477,
+      "blurPx": 1.173317551612854
+    },
+    {
+      "time": 18.530133333333332,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.66666666790843,
+      "blurPx": 1.231731653213501
+    },
+    {
+      "time": 19.063377777777777,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.7777777761220932,
+      "blurPx": 0.11423651874065399
+    },
+    {
+      "time": 19.529966666666667,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.66666666790843,
+      "blurPx": 0.04514387995004654
+    },
+    {
+      "time": 20.0632,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.0,
+      "blurPx": 0.2985756993293762
+    },
+    {
+      "time": 20.529788888888888,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 21.063033333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 21.529622222222223,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 22.062855555555554,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 22.529444444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 23.06268888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 23.52927777777778,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.7777777798473835,
+      "blurPx": 5.308475971221924
+    },
+    {
+      "time": 24.06251111111111,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.8888888880610466,
+      "blurPx": 2.6421608924865723
+    },
+    {
+      "time": 24.5291,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.0,
+      "blurPx": 0.0833757296204567
+    },
+    {
+      "time": 25.062344444444445,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.4444444440305233,
+      "blurPx": 0.21752136945724487
+    },
+    {
+      "time": 25.528933333333335,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 5.33333333581686,
+      "blurPx": 0.14349979162216187
+    },
+    {
+      "time": 26.062166666666666,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.33333333209157,
+      "blurPx": 0.053516291081905365
+    },
+    {
+      "time": 26.528755555555556,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.5555555559694767,
+      "blurPx": 0.7889701724052429
+    },
+    {
+      "time": 27.062,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.0,
+      "blurPx": 0.040205925703048706
+    },
+    {
+      "time": 27.52858888888889,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 5.888888891786337,
+      "blurPx": 0.10082557052373886
+    },
+    {
+      "time": 28.061822222222222,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.7777777761220932,
+      "blurPx": 0.03941357135772705
+    },
+    {
+      "time": 28.52841111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.1111111119389534,
+      "blurPx": 0.4995840787887573
+    },
+    {
+      "time": 29.061655555555557,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.5555555559694767,
+      "blurPx": 0.27607083320617676
+    },
+    {
+      "time": 29.528244444444443,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 6.444444444030523,
+      "blurPx": 0.04815918207168579
+    },
+    {
+      "time": 30.061477777777778,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.2222222201526165,
+      "blurPx": 0.5369517803192139
+    },
+    {
+      "time": 30.528066666666668,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.66666666790843,
+      "blurPx": 7.610591888427734
+    },
+    {
+      "time": 31.06131111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 31.52788888888889,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.111111111938953,
+      "blurPx": 6.875713348388672
+    },
+    {
+      "time": 32.06113333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 32.52772222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 33.060966666666666,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 33.527544444444445,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 34.06078888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 34.52737777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 35.06062222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 35.5272,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 36.06044444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 36.527033333333335,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 37.060266666666664,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 37.52685555555556,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 38.0601,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.0,
+      "blurPx": 3.0968751907348633
+    },
+    {
+      "time": 38.52668888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 39.05992222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 39.52651111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 40.059755555555554,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.5555555522441864,
+      "blurPx": 0.594247043132782
+    },
+    {
+      "time": 40.52634444444445,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.444444447755814,
+      "blurPx": 0.1866575926542282
+    },
+    {
+      "time": 41.059577777777776,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.222222223877907,
+      "blurPx": 0.07350636273622513
+    },
+    {
+      "time": 41.52616666666667,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.3333333283662796,
+      "blurPx": 0.5893842577934265
+    },
+    {
+      "time": 42.05941111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.1111111119389534,
+      "blurPx": 0.30833369493484497
+    },
+    {
+      "time": 42.526,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 5.0,
+      "blurPx": 0.1775192767381668
+    },
+    {
+      "time": 43.05923333333333,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.6666666716337204,
+      "blurPx": 0.15854401886463165
+    },
+    {
+      "time": 43.525822222222224,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.2222222238779068,
+      "blurPx": 0.7587959170341492
+    },
+    {
+      "time": 44.059066666666666,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.66666666418314,
+      "blurPx": 7.132511615753174
+    },
+    {
+      "time": 44.52565555555555,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 5.555555552244186,
+      "blurPx": 5.433778762817383
+    },
+    {
+      "time": 45.05888888888889,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.1111111119389534,
+      "blurPx": 3.581293821334839
+    },
+    {
+      "time": 45.52547777777778,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.7777777835726738,
+      "blurPx": 1.190409541130066
+    },
+    {
+      "time": 46.05872222222222,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.222222223877907,
+      "blurPx": 0.05191393569111824
+    },
+    {
+      "time": 46.52531111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 6.111111104488373,
+      "blurPx": 0.2011483758687973
+    },
+    {
+      "time": 47.05854444444444,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.555555559694767,
+      "blurPx": 0.9422251582145691
+    },
+    {
+      "time": 47.525133333333336,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.3333333358168602,
+      "blurPx": 0.1988254338502884
+    },
+    {
+      "time": 48.05837777777778,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.777777776122093,
+      "blurPx": 0.12814044952392578
+    },
+    {
+      "time": 48.52495555555556,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.444444440305233,
+      "blurPx": 0.05601062253117561
+    },
+    {
+      "time": 49.0582,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.0,
+      "blurPx": 0.9839910864830017
+    },
+    {
+      "time": 49.52478888888889,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.8888888955116272,
+      "blurPx": 0.04283120483160019
+    },
+    {
+      "time": 50.058033333333334,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.33333333581686,
+      "blurPx": 0.20968542993068695
+    },
+    {
+      "time": 50.52461111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.8888888880610466,
+      "blurPx": 0.14388655126094818
+    },
+    {
+      "time": 51.057855555555555,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.4444444477558136,
+      "blurPx": 7.9511847496032715
+    },
+    {
+      "time": 51.52444444444444,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.444444440305233,
+      "blurPx": 5.317020893096924
+    },
+    {
+      "time": 52.05768888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 52.52426666666667,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 53.05751111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 53.5241,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 54.057344444444446,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 50,
+      "exposureDeltaUs": 5.444444447755814,
+      "blurPx": 5.275717258453369
+    },
+    {
+      "time": 54.523922222222225,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.777777776122093,
+      "blurPx": 7.583291530609131
+    },
+    {
+      "time": 55.05716666666667,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 55.52375555555555,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 56.05698888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 56.52357777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 57.05682222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 57.52341111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 58.056644444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 58.52323333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 59.05647777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 59.523066666666665,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 60.0563,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 60.522888888888886,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 61.056133333333335,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 61.52272222222222,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 5.222222223877907,
+      "blurPx": 3.212033271789551
+    },
+    {
+      "time": 62.055955555555556,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.444444440305233,
+      "blurPx": 2.9149866104125977
+    },
+    {
+      "time": 62.52254444444444,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.555555559694767,
+      "blurPx": 0.08473432809114456
+    },
+    {
+      "time": 63.05578888888889,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.8888888880610466,
+      "blurPx": 0.18440474569797516
+    },
+    {
+      "time": 63.52237777777778,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 5.777777776122093,
+      "blurPx": 0.23181571066379547
+    },
+    {
+      "time": 64.0556111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.8888888955116272,
+      "blurPx": 0.423837274312973
+    },
+    {
+      "time": 64.5222,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.0,
+      "blurPx": 0.5333108305931091
+    },
+    {
+      "time": 65.05544444444445,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.4444444477558136,
+      "blurPx": 0.11633405834436417
+    },
+    {
+      "time": 65.52203333333334,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 6.333333343267441,
+      "blurPx": 0.3216961622238159
+    },
+    {
+      "time": 66.05526666666667,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.3333333283662796,
+      "blurPx": 0.4998576045036316
+    },
+    {
+      "time": 66.52185555555556,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.555555559694767,
+      "blurPx": 0.4329353868961334
+    },
+    {
+      "time": 67.0551,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.9999999925494194,
+      "blurPx": 0.19385261833667755
+    },
+    {
+      "time": 67.52167777777778,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.222222223877907,
+      "blurPx": 0.06743771582841873
+    },
+    {
+      "time": 68.05492222222222,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.7777777761220932,
+      "blurPx": 0.11304610222578049
+    },
+    {
+      "time": 68.52151111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.111111104488373,
+      "blurPx": 0.2232300341129303
+    },
+    {
+      "time": 69.05475555555556,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.555555552244186,
+      "blurPx": 7.752900123596191
+    },
+    {
+      "time": 69.52133333333333,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.6666666716337204,
+      "blurPx": 9.517742156982422
+    },
+    {
+      "time": 70.05457777777778,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.2222222238779068,
+      "blurPx": 0.6795825958251953
+    },
+    {
+      "time": 70.52116666666667,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.6666666716337204,
+      "blurPx": 0.13165371119976044
+    },
+    {
+      "time": 71.05441111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 5.111111104488373,
+      "blurPx": 0.43168905377388
+    },
+    {
+      "time": 71.5209888888889,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.111111104488373,
+      "blurPx": 0.5857492089271545
+    },
+    {
+      "time": 72.05423333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 72.52082222222222,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.222222223877907,
+      "blurPx": 0.05598282814025879
+    },
+    {
+      "time": 73.05406666666667,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 5.66666667163372,
+      "blurPx": 1.061605453491211
+    },
+    {
+      "time": 73.52064444444444,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.5555555522441864,
+      "blurPx": 0.14032849669456482
+    },
+    {
+      "time": 74.05388888888889,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 0.8888888955116272,
+      "blurPx": 0.19862884283065796
+    },
+    {
+      "time": 74.52047777777777,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.777777776122093,
+      "blurPx": 4.591183185577393
+    },
+    {
+      "time": 75.05372222222222,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 6.222222223877907,
+      "blurPx": 5.944069862365723
+    },
+    {
+      "time": 75.5203,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 38,
+      "exposureDeltaUs": 2.0
+    },
+    {
+      "time": 76.05354444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 76.52013333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 77.05336666666666,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 77.51995555555555,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 78.0532,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 78.51978888888888,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 79.05302222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 79.51961111111112,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 80.05285555555555,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 80.51944444444445,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 81.05267777777777,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 81.51926666666667,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 82.05251111111112,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 53,
+      "exposureDeltaUs": 3.111111119389534,
+      "blurPx": 7.517722129821777
+    },
+    {
+      "time": 82.5191,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 36,
+      "exposureDeltaUs": 6.0
+    },
+    {
+      "time": 83.05233333333334,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 42,
+      "exposureDeltaUs": 1.6666666567325592
+    },
+    {
+      "time": 83.51892222222222,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 36,
+      "exposureDeltaUs": 0.2222222089767456
+    },
+    {
+      "time": 84.05216666666666,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 84.51875555555556,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 85.05198888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 85.51857777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 86.05182222222223,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 86.5184,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 87.05164444444445,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 87.51823333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 88.05147777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 88.51805555555555,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 89.0513,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 89.51788888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 90.05113333333334,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 42,
+      "exposureDeltaUs": 5.333333343267441
+    },
+    {
+      "time": 90.51771111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 91.05095555555556,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 91.51754444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 92.05078888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 92.51736666666666,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 93.05061111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 93.5172,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 94.05044444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 94.51702222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 95.05026666666667,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 95.51685555555555,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.555555552244186,
+      "blurPx": 0.7694578170776367
+    },
+    {
+      "time": 96.0500888888889,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.111111104488373,
+      "blurPx": 0.12735646963119507
+    },
+    {
+      "time": 96.51667777777777,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.2222222238779068,
+      "blurPx": 0.3796185851097107
+    },
+    {
+      "time": 97.04992222222222,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 36,
+      "exposureDeltaUs": 2.222222223877907
+    },
+    {
+      "time": 97.51651111111111,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 36,
+      "exposureDeltaUs": 5.111111119389534
+    },
+    {
+      "time": 98.04974444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 98.51633333333334,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 99.04957777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 99.51616666666666,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 100.0494,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 100.51598888888888,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 101.04923333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 101.51582222222223,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 102.04905555555555,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 102.51564444444445,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 103.04888888888888,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 103.51546666666667,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 104.04871111111112,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 34,
+      "exposureDeltaUs": 0.888888880610466
+    },
+    {
+      "time": 104.5153,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 43,
+      "exposureDeltaUs": 1.0
+    },
+    {
+      "time": 105.04854444444445,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.444444447755814,
+      "blurPx": 6.740706443786621
+    },
+    {
+      "time": 105.51512222222222,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 37,
+      "exposureDeltaUs": 3.777777776122093
+    },
+    {
+      "time": 106.04836666666667,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 106.51495555555556,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 107.0482,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 107.51477777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 108.04802222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 108.51461111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 109.04785555555556,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 109.51443333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 110.04767777777778,
+      "accepted": false,
+      "reason": "flow_or_timestamp",
+      "tracked": 43,
+      "exposureDeltaUs": 0.7777777761220932
+    },
+    {
+      "time": 110.51426666666667,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.6666666716337204,
+      "blurPx": 1.576476812362671
+    },
+    {
+      "time": 111.0475111111111,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 6.111111104488373,
+      "blurPx": 0.46824488043785095
+    },
+    {
+      "time": 111.51408888888889,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 2.111111104488373,
+      "blurPx": 0.6012372374534607
+    },
+    {
+      "time": 112.04733333333333,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.3333333283662796,
+      "blurPx": 2.606074094772339
+    },
+    {
+      "time": 112.51392222222222,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 3.222222223877907,
+      "blurPx": 0.7105479836463928
+    },
+    {
+      "time": 113.04715555555556,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 4.444444432854652,
+      "blurPx": 0.5546735525131226
+    },
+    {
+      "time": 113.51374444444444,
+      "accepted": true,
+      "reason": "low_motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.5555555522441864,
+      "blurPx": 0.29159843921661377
+    },
+    {
+      "time": 114.04698888888889,
+      "accepted": false,
+      "reason": "motion",
+      "tracked": 54,
+      "exposureDeltaUs": 1.8888888955116272,
+      "blurPx": 0.8023489117622375
+    },
+    {
+      "time": 114.51357777777778,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 115.04681111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 115.5134,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 116.04664444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 116.51323333333333,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 117.04646666666666,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 117.51305555555555,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 118.0463,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 118.5128888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 119.04612222222222,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 119.51271111111112,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 120.04595555555555,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 120.51254444444444,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 121.04577777777777,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 121.51236666666667,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 122.04561111111111,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 122.51218888888889,
+      "accepted": false,
+      "reason": "board_missing"
+    },
+    {
+      "time": 123.04543333333334,
+      "accepted": false,
+      "reason": "board_missing"
+    }
+  ],
+  "published": false,
+  "fit": {
+    "status": "candidate",
+    "cameraMatrix": [
+      [
+        806.892849563741,
+        0.0,
+        647.4569337680814
+      ],
+      [
+        0.0,
+        810.0290274332444,
+        356.89808909385044
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortionCoefficients": [
+      0.0633740788908187,
+      -0.20108967312778678,
+      0.0006016693672422598,
+      0.002994868989886691,
+      0.09101699604615449
+    ],
+    "model": "opencv_pinhole_5",
+    "imageSize": [
+      1280,
+      720
+    ],
+    "rmsPx": 0.3923253343707845,
+    "trainingIndices": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17
+    ],
+    "holdoutIndices": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "trainingErrorsPx": [
+      0.382107187787738,
+      0.3895262104877287,
+      0.2281490805591131,
+      0.33398206761554894,
+      0.5378563355443519,
+      0.1877223565957418,
+      0.28375507334966965,
+      0.3413378331804443,
+      0.5154530619073332,
+      0.20959714768274468,
+      0.5412509282133562,
+      0.27073588550337285,
+      0.32682983342931277,
+      0.6239287832464302
+    ],
+    "holdoutErrorsPx": [
+      0.26166316866874695,
+      0.3505232632160187,
+      0.49122658371925354,
+      0.9911656975746155
+    ],
+    "intrinsicStdDeviations": [
+      13.232201834159365,
+      13.739752996411653,
+      9.340150038820175,
+      8.248914381097974,
+      0.022546943064841157,
+      0.06346056593747632,
+      0.0030411496759694687,
+      0.003301501378124057,
+      0.06160376508625559,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coverageFraction": 0.5287019824649936,
+    "centroidGridCells": 8,
+    "tiltSpanDegrees": 88.51552918786099,
+    "warnings": [],
+    "calibrationStatus": "uncalibrated",
+    "extrinsicsValidated": false
+  },
+  "sensitivity": [
+    {
+      "omitted": [
+        1,
+        2,
+        3
+      ],
+      "rms": 0.4050181016159128,
+      "K": [
+        [
+          813.0255579848199,
+          0.0,
+          647.5147904344095
+        ],
+        [
+          0.0,
+          816.3207480780644,
+          356.1994337611157
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.07811544046147859,
+        -0.23823749776770764,
+        -2.7734592657965793e-05,
+        0.002583534791005598,
+        0.12381821869354988
+      ]
+    },
+    {
+      "omitted": [
+        4,
+        6,
+        7
+      ],
+      "rms": 0.3942899772094992,
+      "K": [
+        [
+          824.054910203625,
+          0.0,
+          648.0758017626441
+        ],
+        [
+          0.0,
+          828.34799054033,
+          349.7446904668993
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.11969004586741806,
+        -0.35300113411560174,
+        -0.004345095286180976,
+        0.0021758237736961244,
+        0.2363183617274131
+      ]
+    },
+    {
+      "omitted": [
+        8,
+        9,
+        11
+      ],
+      "rms": 0.39065838003836595,
+      "K": [
+        [
+          792.247114493708,
+          0.0,
+          638.1391744340782
+        ],
+        [
+          0.0,
+          795.2528549842287,
+          332.247420096489
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.029463922328681336,
+        -0.09599121292591759,
+        -0.006485562460701186,
+        0.0004033646470367843,
+        0.022498892089945165
+      ]
+    },
+    {
+      "omitted": [
+        12,
+        13,
+        14
+      ],
+      "rms": 0.3976168111996027,
+      "K": [
+        [
+          810.391251893348,
+          0.0,
+          650.1395986137651
+        ],
+        [
+          0.0,
+          813.5347118823478,
+          358.90472078792436
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.051662979769233015,
+        -0.11902534600172315,
+        0.0015614563088303176,
+        0.004583088658772496,
+        -0.04397565606970871
+      ]
+    },
+    {
+      "omitted": [
+        16,
+        17
+      ],
+      "rms": 0.36740138221741775,
+      "K": [
+        [
+          814.4549336360719,
+          0.0,
+          663.4781337617036
+        ],
+        [
+          0.0,
+          818.2009537984416,
+          387.4137636740228
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        -0.03649485285512291,
+        0.11078891185602535,
+        0.012408938435731313,
+        0.007100122091557341,
+        -0.25507294975558353
+      ]
+    }
+  ],
+  "focalSpanPercent": [
+    3.9420098625380593,
+    4.0856727889086235
+  ]
+}

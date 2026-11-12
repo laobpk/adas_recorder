@@ -1,0 +1,1042 @@
+{
+  "scope": "Retained tracker state only; no proof of vehicle identity or true misses",
+  "framesUnchanged": true,
+  "summary": {
+    "awaiting_track_confirmation": 21
+  },
+  "records": [
+    {
+      "time": 302.85872222222224,
+      "objectIndex": 2,
+      "denseTrackId": null,
+      "sparseTrackId": "0:23",
+      "box": [
+        0.300133,
+        0.535266,
+        0.326581,
+        0.563136
+      ],
+      "score": 0.5609,
+      "widthPixels": 33.853440000000035,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 54,
+          "sourceFrame": 43,
+          "lastUpdateFrame": 43,
+          "sourceRow": 2,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 54,
+          "sourceFrame": 43,
+          "lastUpdateFrame": 43,
+          "sourceRow": 2,
+          "trackletLength": 0,
+          "iou": 1.0
+        }
+      ]
+    },
+    {
+      "time": 303.0586777777778,
+      "objectIndex": 3,
+      "denseTrackId": null,
+      "sparseTrackId": "0:23",
+      "box": [
+        0.30248,
+        0.533193,
+        0.327767,
+        0.56193
+      ],
+      "score": 0.4255,
+      "widthPixels": 32.367359999999934,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 58,
+          "sourceFrame": 46,
+          "lastUpdateFrame": 46,
+          "sourceRow": 3,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 58,
+          "sourceFrame": 46,
+          "lastUpdateFrame": 46,
+          "sourceRow": 3,
+          "trackletLength": 0,
+          "iou": 0.999997079372406
+        }
+      ]
+    },
+    {
+      "time": 303.6585777777778,
+      "objectIndex": 1,
+      "denseTrackId": null,
+      "sparseTrackId": "0:3",
+      "box": [
+        0.429231,
+        0.532228,
+        0.449117,
+        0.559704
+      ],
+      "score": 0.4582,
+      "widthPixels": 25.45408000000002,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 78,
+          "sourceFrame": 55,
+          "lastUpdateFrame": 55,
+          "sourceRow": 1,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 78,
+          "sourceFrame": 55,
+          "lastUpdateFrame": 55,
+          "sourceRow": 1,
+          "trackletLength": 0,
+          "iou": 1.0
+        },
+        {
+          "state": "removed",
+          "activated": false,
+          "id": 77,
+          "sourceFrame": 54,
+          "lastUpdateFrame": 54,
+          "sourceRow": 3,
+          "trackletLength": 0,
+          "iou": 0.5022015571594238
+        },
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 3,
+          "sourceFrame": 55,
+          "lastUpdateFrame": 55,
+          "sourceRow": 5,
+          "trackletLength": 54,
+          "iou": 0.45572721079828543
+        },
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 80,
+          "sourceFrame": 55,
+          "lastUpdateFrame": 55,
+          "sourceRow": 4,
+          "trackletLength": 0,
+          "iou": 0.14695100486278534
+        }
+      ]
+    },
+    {
+      "time": 303.6585777777778,
+      "objectIndex": 3,
+      "denseTrackId": null,
+      "sparseTrackId": "0:30",
+      "box": [
+        0.340803,
+        0.532513,
+        0.357236,
+        0.556346
+      ],
+      "score": 0.3946,
+      "widthPixels": 21.03423999999997,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 79,
+          "sourceFrame": 55,
+          "lastUpdateFrame": 55,
+          "sourceRow": 3,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 79,
+          "sourceFrame": 55,
+          "lastUpdateFrame": 55,
+          "sourceRow": 3,
+          "trackletLength": 0,
+          "iou": 1.0
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 57,
+          "sourceFrame": 54,
+          "lastUpdateFrame": 54,
+          "sourceRow": 4,
+          "trackletLength": 5,
+          "iou": 0.5066565644724276
+        }
+      ]
+    },
+    {
+      "time": 303.8585444444444,
+      "objectIndex": 1,
+      "denseTrackId": null,
+      "sparseTrackId": "0:23",
+      "box": [
+        0.313936,
+        0.532152,
+        0.332529,
+        0.557856
+      ],
+      "score": 0.6005,
+      "widthPixels": 23.799040000000034,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 83,
+          "sourceFrame": 58,
+          "lastUpdateFrame": 58,
+          "sourceRow": 1,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 83,
+          "sourceFrame": 58,
+          "lastUpdateFrame": 58,
+          "sourceRow": 1,
+          "trackletLength": 0,
+          "iou": 1.0
+        }
+      ]
+    },
+    {
+      "time": 303.8585444444444,
+      "objectIndex": 3,
+      "denseTrackId": null,
+      "sparseTrackId": "0:3",
+      "box": [
+        0.432194,
+        0.523607,
+        0.45014,
+        0.559933
+      ],
+      "score": 0.4212,
+      "widthPixels": 22.97087999999995,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 84,
+          "sourceFrame": 58,
+          "lastUpdateFrame": 58,
+          "sourceRow": 3,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 84,
+          "sourceFrame": 58,
+          "lastUpdateFrame": 58,
+          "sourceRow": 3,
+          "trackletLength": 0,
+          "iou": 0.999994695186615
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 3,
+          "sourceFrame": 57,
+          "lastUpdateFrame": 57,
+          "sourceRow": 1,
+          "trackletLength": 56,
+          "iou": 0.44555190116587556
+        }
+      ]
+    },
+    {
+      "time": 304.0585111111111,
+      "objectIndex": 2,
+      "denseTrackId": null,
+      "sparseTrackId": "0:23",
+      "box": [
+        0.314884,
+        0.534053,
+        0.332138,
+        0.556343
+      ],
+      "score": 0.4888,
+      "widthPixels": 22.08511999999999,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 85,
+          "sourceFrame": 61,
+          "lastUpdateFrame": 61,
+          "sourceRow": 2,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 85,
+          "sourceFrame": 61,
+          "lastUpdateFrame": 61,
+          "sourceRow": 2,
+          "trackletLength": 0,
+          "iou": 1.0
+        }
+      ]
+    },
+    {
+      "time": 307.45792222222224,
+      "objectIndex": 7,
+      "denseTrackId": null,
+      "sparseTrackId": "0:71",
+      "box": [
+        0.422601,
+        0.531242,
+        0.445874,
+        0.563544
+      ],
+      "score": 0.3706,
+      "widthPixels": 29.789439999999985,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 132,
+          "sourceFrame": 112,
+          "lastUpdateFrame": 112,
+          "sourceRow": 7,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 132,
+          "sourceFrame": 112,
+          "lastUpdateFrame": 112,
+          "sourceRow": 7,
+          "trackletLength": 0,
+          "iou": 1.0
+        },
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 124,
+          "sourceFrame": 112,
+          "lastUpdateFrame": 112,
+          "sourceRow": 4,
+          "trackletLength": 8,
+          "iou": 0.425295892968595
+        },
+        {
+          "state": "tracked",
+          "activated": true,
+          "id": 99,
+          "sourceFrame": 112,
+          "lastUpdateFrame": 112,
+          "sourceRow": 2,
+          "trackletLength": 4,
+          "iou": 0.40518094831447865
+        }
+      ]
+    },
+    {
+      "time": 308.45775555555554,
+      "objectIndex": 9,
+      "denseTrackId": null,
+      "sparseTrackId": "0:72",
+      "box": [
+        0.622572,
+        0.544146,
+        0.640901,
+        0.5627
+      ],
+      "score": 0.4241,
+      "widthPixels": 23.46112000000005,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 150,
+          "sourceFrame": 127,
+          "lastUpdateFrame": 127,
+          "sourceRow": 9,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 150,
+          "sourceFrame": 127,
+          "lastUpdateFrame": 127,
+          "sourceRow": 9,
+          "trackletLength": 0,
+          "iou": 0.9999955296516418
+        },
+        {
+          "state": "removed",
+          "activated": false,
+          "id": 148,
+          "sourceFrame": 126,
+          "lastUpdateFrame": 126,
+          "sourceRow": 5,
+          "trackletLength": 0,
+          "iou": 0.6236206293106079
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 146,
+          "sourceFrame": 125,
+          "lastUpdateFrame": 125,
+          "sourceRow": 4,
+          "trackletLength": 1,
+          "iou": 0.3382131305017147
+        }
+      ]
+    },
+    {
+      "time": 309.65754444444445,
+      "objectIndex": 10,
+      "denseTrackId": null,
+      "sparseTrackId": "0:101",
+      "box": [
+        0.716779,
+        0.551567,
+        0.734292,
+        0.571756
+      ],
+      "score": 0.3885,
+      "widthPixels": 22.41663999999986,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 179,
+          "sourceFrame": 145,
+          "lastUpdateFrame": 145,
+          "sourceRow": 10,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 179,
+          "sourceFrame": 145,
+          "lastUpdateFrame": 145,
+          "sourceRow": 10,
+          "trackletLength": 0,
+          "iou": 1.0
+        },
+        {
+          "state": "removed",
+          "activated": false,
+          "id": 175,
+          "sourceFrame": 144,
+          "lastUpdateFrame": 144,
+          "sourceRow": 11,
+          "trackletLength": 0,
+          "iou": 0.3406134247779846
+        }
+      ]
+    },
+    {
+      "time": 310.05747777777776,
+      "objectIndex": 3,
+      "denseTrackId": null,
+      "sparseTrackId": "0:72",
+      "box": [
+        0.613249,
+        0.542504,
+        0.633823,
+        0.559851
+      ],
+      "score": 0.6537,
+      "widthPixels": 26.334719999999976,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 189,
+          "sourceFrame": 151,
+          "lastUpdateFrame": 151,
+          "sourceRow": 3,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 189,
+          "sourceFrame": 151,
+          "lastUpdateFrame": 151,
+          "sourceRow": 3,
+          "trackletLength": 0,
+          "iou": 0.9999949932098389
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 149,
+          "sourceFrame": 148,
+          "lastUpdateFrame": 148,
+          "sourceRow": 5,
+          "trackletLength": 0,
+          "iou": 0.24274474939223453
+        }
+      ]
+    },
+    {
+      "time": 310.05747777777776,
+      "objectIndex": 6,
+      "denseTrackId": null,
+      "sparseTrackId": "0:117",
+      "box": [
+        0.797178,
+        0.537582,
+        0.86473,
+        0.58625
+      ],
+      "score": 0.5496,
+      "widthPixels": 86.46655999999993,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 190,
+          "sourceFrame": 151,
+          "lastUpdateFrame": 151,
+          "sourceRow": 6,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 190,
+          "sourceFrame": 151,
+          "lastUpdateFrame": 151,
+          "sourceRow": 6,
+          "trackletLength": 0,
+          "iou": 1.0
+        },
+        {
+          "state": "removed",
+          "activated": false,
+          "id": 188,
+          "sourceFrame": 150,
+          "lastUpdateFrame": 150,
+          "sourceRow": 6,
+          "trackletLength": 0,
+          "iou": 0.48340433835983276
+        }
+      ]
+    },
+    {
+      "time": 313.8568222222222,
+      "objectIndex": 5,
+      "denseTrackId": null,
+      "sparseTrackId": "0:166",
+      "box": [
+        0.772622,
+        0.530296,
+        0.908772,
+        0.598534
+      ],
+      "score": 0.553,
+      "widthPixels": 174.272,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 295,
+          "sourceFrame": 208,
+          "lastUpdateFrame": 208,
+          "sourceRow": 5,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 295,
+          "sourceFrame": 208,
+          "lastUpdateFrame": 208,
+          "sourceRow": 5,
+          "trackletLength": 0,
+          "iou": 0.9999986290931702
+        },
+        {
+          "state": "removed",
+          "activated": false,
+          "id": 294,
+          "sourceFrame": 207,
+          "lastUpdateFrame": 207,
+          "sourceRow": 6,
+          "trackletLength": 0,
+          "iou": 0.4127868413925171
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 289,
+          "sourceFrame": 206,
+          "lastUpdateFrame": 206,
+          "sourceRow": 4,
+          "trackletLength": 1,
+          "iou": 0.24709245580518605
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 234,
+          "sourceFrame": 206,
+          "lastUpdateFrame": 206,
+          "sourceRow": 3,
+          "trackletLength": 1,
+          "iou": 0.14174197846159348
+        }
+      ]
+    },
+    {
+      "time": 314.25675555555557,
+      "objectIndex": 5,
+      "denseTrackId": null,
+      "sparseTrackId": "0:211",
+      "box": [
+        0.413557,
+        0.542978,
+        0.430757,
+        0.563168
+      ],
+      "score": 0.5931,
+      "widthPixels": 22.01599999999999,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 300,
+          "sourceFrame": 214,
+          "lastUpdateFrame": 214,
+          "sourceRow": 5,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 300,
+          "sourceFrame": 214,
+          "lastUpdateFrame": 214,
+          "sourceRow": 5,
+          "trackletLength": 0,
+          "iou": 1.0
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 285,
+          "sourceFrame": 213,
+          "lastUpdateFrame": 213,
+          "sourceRow": 5,
+          "trackletLength": 1,
+          "iou": 0.31361301390864665
+        }
+      ]
+    },
+    {
+      "time": 315.0566111111111,
+      "objectIndex": 9,
+      "denseTrackId": null,
+      "sparseTrackId": "0:211",
+      "box": [
+        0.431676,
+        0.544793,
+        0.449326,
+        0.567825
+      ],
+      "score": 0.3507,
+      "widthPixels": 22.592,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 319,
+          "sourceFrame": 226,
+          "lastUpdateFrame": 226,
+          "sourceRow": 9,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 319,
+          "sourceFrame": 226,
+          "lastUpdateFrame": 226,
+          "sourceRow": 9,
+          "trackletLength": 0,
+          "iou": 1.0
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 300,
+          "sourceFrame": 225,
+          "lastUpdateFrame": 225,
+          "sourceRow": 3,
+          "trackletLength": 2,
+          "iou": 0.35705542616511626
+        }
+      ]
+    },
+    {
+      "time": 318.2560555555556,
+      "objectIndex": 2,
+      "denseTrackId": null,
+      "sparseTrackId": "0:268",
+      "box": [
+        0.399295,
+        0.540402,
+        0.418463,
+        0.562739
+      ],
+      "score": 0.5364,
+      "widthPixels": 24.535039999999952,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 352,
+          "sourceFrame": 274,
+          "lastUpdateFrame": 274,
+          "sourceRow": 2,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 352,
+          "sourceFrame": 274,
+          "lastUpdateFrame": 274,
+          "sourceRow": 2,
+          "trackletLength": 0,
+          "iou": 1.0
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 346,
+          "sourceFrame": 269,
+          "lastUpdateFrame": 269,
+          "sourceRow": 4,
+          "trackletLength": 1,
+          "iou": 0.31491237949435497
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 301,
+          "sourceFrame": 264,
+          "lastUpdateFrame": 264,
+          "sourceRow": 4,
+          "trackletLength": 12,
+          "iou": 0.31241197301310947
+        }
+      ]
+    },
+    {
+      "time": 320.6556444444444,
+      "objectIndex": 2,
+      "denseTrackId": null,
+      "sparseTrackId": "0:294",
+      "box": [
+        0.362034,
+        0.551296,
+        0.382568,
+        0.573417
+      ],
+      "score": 0.552,
+      "widthPixels": 26.283519999999996,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 387,
+          "sourceFrame": 310,
+          "lastUpdateFrame": 310,
+          "sourceRow": 2,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 387,
+          "sourceFrame": 310,
+          "lastUpdateFrame": 310,
+          "sourceRow": 2,
+          "trackletLength": 0,
+          "iou": 1.0
+        },
+        {
+          "state": "removed",
+          "activated": false,
+          "id": 385,
+          "sourceFrame": 309,
+          "lastUpdateFrame": 309,
+          "sourceRow": 6,
+          "trackletLength": 0,
+          "iou": 0.48570507764816284
+        },
+        {
+          "state": "lost",
+          "activated": true,
+          "id": 372,
+          "sourceFrame": 298,
+          "lastUpdateFrame": 298,
+          "sourceRow": 4,
+          "trackletLength": 2,
+          "iou": 0.1323841186144655
+        }
+      ]
+    },
+    {
+      "time": 326.45464444444445,
+      "objectIndex": 8,
+      "denseTrackId": null,
+      "sparseTrackId": "0:320",
+      "box": [
+        0.344663,
+        0.547669,
+        0.358723,
+        0.567245
+      ],
+      "score": 0.3908,
+      "widthPixels": 17.99680000000002,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 458,
+          "sourceFrame": 397,
+          "lastUpdateFrame": 397,
+          "sourceRow": 8,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 458,
+          "sourceFrame": 397,
+          "lastUpdateFrame": 397,
+          "sourceRow": 8,
+          "trackletLength": 0,
+          "iou": 1.0
+        }
+      ]
+    },
+    {
+      "time": 326.65461111111114,
+      "objectIndex": 6,
+      "denseTrackId": null,
+      "sparseTrackId": "0:360",
+      "box": [
+        0.369433,
+        0.548721,
+        0.392425,
+        0.571114
+      ],
+      "score": 0.3819,
+      "widthPixels": 29.429760000000016,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 465,
+          "sourceFrame": 400,
+          "lastUpdateFrame": 400,
+          "sourceRow": 6,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 465,
+          "sourceFrame": 400,
+          "lastUpdateFrame": 400,
+          "sourceRow": 6,
+          "trackletLength": 0,
+          "iou": 0.9999961256980896
+        },
+        {
+          "state": "removed",
+          "activated": false,
+          "id": 462,
+          "sourceFrame": 399,
+          "lastUpdateFrame": 399,
+          "sourceRow": 6,
+          "trackletLength": 0,
+          "iou": 0.7672948241233826
+        }
+      ]
+    },
+    {
+      "time": 327.2545111111111,
+      "objectIndex": 5,
+      "denseTrackId": null,
+      "sparseTrackId": "0:360",
+      "box": [
+        0.367356,
+        0.550977,
+        0.384158,
+        0.569039
+      ],
+      "score": 0.4625,
+      "widthPixels": 21.50655999999998,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 477,
+          "sourceFrame": 409,
+          "lastUpdateFrame": 409,
+          "sourceRow": 5,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 477,
+          "sourceFrame": 409,
+          "lastUpdateFrame": 409,
+          "sourceRow": 5,
+          "trackletLength": 0,
+          "iou": 1.0
+        }
+      ]
+    },
+    {
+      "time": 329.85405555555553,
+      "objectIndex": 2,
+      "denseTrackId": null,
+      "sparseTrackId": "0:403",
+      "box": [
+        0.381582,
+        0.536079,
+        0.404874,
+        0.562456
+      ],
+      "score": 0.6236,
+      "widthPixels": 29.813760000000045,
+      "category": "awaiting_track_confirmation",
+      "currentAssociations": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 514,
+          "sourceFrame": 448,
+          "lastUpdateFrame": 448,
+          "sourceRow": 2,
+          "trackletLength": 0
+        }
+      ],
+      "overlappingTracks": [
+        {
+          "state": "tracked",
+          "activated": false,
+          "id": 514,
+          "sourceFrame": 448,
+          "lastUpdateFrame": 448,
+          "sourceRow": 2,
+          "trackletLength": 0,
+          "iou": 0.9999969601631165
+        },
+        {
+          "state": "removed",
+          "activated": false,
+          "id": 513,
+          "sourceFrame": 447,
+          "lastUpdateFrame": 447,
+          "sourceRow": 5,
+          "trackletLength": 0,
+          "iou": 0.3371867537498474
+        }
+      ]
+    }
+  ],
+  "inputHashes": [
+    "cf66df3b600534f555d9fc4ef22ba39a43437038168c32ffcde7a0195e694bf3",
+    "4c140250d4ba8809c44424ab407f7446ab226ba0ccb950c8974b2c11673cd9a9",
+    "8086515a1bc42f84a0ce5ec4e9d06fe469542fa308ba82757e96159979350090"
+  ]
+}

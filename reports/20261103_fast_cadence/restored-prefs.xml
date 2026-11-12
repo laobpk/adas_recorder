@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+    <int name="displayTurn" value="0" />
+    <int name="intervalMs" value="1000" />
+    <boolean name="dumpInput" value="false" />
+    <boolean name="enabled" value="true" />
+</map>

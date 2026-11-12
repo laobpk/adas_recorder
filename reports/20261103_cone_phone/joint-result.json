@@ -1,0 +1,285 @@
+{
+  "samples": [
+    {
+      "pair": 0,
+      "combined": false,
+      "vehicleMs": 318.098281,
+      "coneMs": 8.86E-4,
+      "totalMs": 318.099167
+    },
+    {
+      "pair": 0,
+      "combined": true,
+      "vehicleMs": 322.562552,
+      "coneMs": 57.090938,
+      "totalMs": 379.65349
+    },
+    {
+      "pair": 1,
+      "combined": true,
+      "vehicleMs": 357.022135,
+      "coneMs": 61.359532,
+      "totalMs": 418.381667
+    },
+    {
+      "pair": 1,
+      "combined": false,
+      "vehicleMs": 402.002864,
+      "coneMs": 4.69E-4,
+      "totalMs": 402.003333
+    },
+    {
+      "pair": 2,
+      "combined": false,
+      "vehicleMs": 336.18599,
+      "coneMs": 8.33E-4,
+      "totalMs": 336.186823
+    },
+    {
+      "pair": 2,
+      "combined": true,
+      "vehicleMs": 359.405573,
+      "coneMs": 61.566198,
+      "totalMs": 420.971771
+    },
+    {
+      "pair": 3,
+      "combined": true,
+      "vehicleMs": 328.206771,
+      "coneMs": 54.508385,
+      "totalMs": 382.715156
+    },
+    {
+      "pair": 3,
+      "combined": false,
+      "vehicleMs": 286.46349,
+      "coneMs": 8.33E-4,
+      "totalMs": 286.464323
+    },
+    {
+      "pair": 4,
+      "combined": false,
+      "vehicleMs": 283.485573,
+      "coneMs": 9.37E-4,
+      "totalMs": 283.48651
+    },
+    {
+      "pair": 4,
+      "combined": true,
+      "vehicleMs": 284.205,
+      "coneMs": 48.530729,
+      "totalMs": 332.735729
+    },
+    {
+      "pair": 5,
+      "combined": true,
+      "vehicleMs": 284.065365,
+      "coneMs": 49.720052,
+      "totalMs": 333.785417
+    },
+    {
+      "pair": 5,
+      "combined": false,
+      "vehicleMs": 288.305261,
+      "coneMs": 7.81E-4,
+      "totalMs": 288.306042
+    },
+    {
+      "pair": 6,
+      "combined": false,
+      "vehicleMs": 284.913489,
+      "coneMs": 8.33E-4,
+      "totalMs": 284.914322
+    },
+    {
+      "pair": 6,
+      "combined": true,
+      "vehicleMs": 311.200677,
+      "coneMs": 53.80625,
+      "totalMs": 365.006927
+    },
+    {
+      "pair": 7,
+      "combined": true,
+      "vehicleMs": 298.640468,
+      "coneMs": 49.331719,
+      "totalMs": 347.972187
+    },
+    {
+      "pair": 7,
+      "combined": false,
+      "vehicleMs": 289.382447,
+      "coneMs": 7.82E-4,
+      "totalMs": 289.383229
+    },
+    {
+      "pair": 8,
+      "combined": false,
+      "vehicleMs": 284.930677,
+      "coneMs": 0.001146,
+      "totalMs": 284.931823
+    },
+    {
+      "pair": 8,
+      "combined": true,
+      "vehicleMs": 309.517552,
+      "coneMs": 48.907656,
+      "totalMs": 358.425208
+    },
+    {
+      "pair": 9,
+      "combined": true,
+      "vehicleMs": 313.570572,
+      "coneMs": 52.57823,
+      "totalMs": 366.148802
+    },
+    {
+      "pair": 9,
+      "combined": false,
+      "vehicleMs": 286.217552,
+      "coneMs": 7.82E-4,
+      "totalMs": 286.218334
+    },
+    {
+      "pair": 10,
+      "combined": false,
+      "vehicleMs": 287.323281,
+      "coneMs": 8.33E-4,
+      "totalMs": 287.324114
+    },
+    {
+      "pair": 10,
+      "combined": true,
+      "vehicleMs": 288.674584,
+      "coneMs": 49.277552,
+      "totalMs": 337.952136
+    },
+    {
+      "pair": 11,
+      "combined": true,
+      "vehicleMs": 287.551875,
+      "coneMs": 49.433958,
+      "totalMs": 336.985833
+    },
+    {
+      "pair": 11,
+      "combined": false,
+      "vehicleMs": 291.895729,
+      "coneMs": 6.25E-4,
+      "totalMs": 291.896354
+    },
+    {
+      "pair": 12,
+      "combined": false,
+      "vehicleMs": 288.661874,
+      "coneMs": 0.001094,
+      "totalMs": 288.662968
+    },
+    {
+      "pair": 12,
+      "combined": true,
+      "vehicleMs": 291.154011,
+      "coneMs": 49.69151,
+      "totalMs": 340.845521
+    },
+    {
+      "pair": 13,
+      "combined": true,
+      "vehicleMs": 290.957865,
+      "coneMs": 49.921302,
+      "totalMs": 340.879167
+    },
+    {
+      "pair": 13,
+      "combined": false,
+      "vehicleMs": 291.20849,
+      "coneMs": 8.85E-4,
+      "totalMs": 291.209375
+    },
+    {
+      "pair": 14,
+      "combined": false,
+      "vehicleMs": 291.038021,
+      "coneMs": 6.25E-4,
+      "totalMs": 291.038646
+    },
+    {
+      "pair": 14,
+      "combined": true,
+      "vehicleMs": 295.850989,
+      "coneMs": 50.221927,
+      "totalMs": 346.072916
+    },
+    {
+      "pair": 15,
+      "combined": true,
+      "vehicleMs": 292.398281,
+      "coneMs": 50.28,
+      "totalMs": 342.678281
+    },
+    {
+      "pair": 15,
+      "combined": false,
+      "vehicleMs": 296.824479,
+      "coneMs": 9.38E-4,
+      "totalMs": 296.825417
+    },
+    {
+      "pair": 16,
+      "combined": false,
+      "vehicleMs": 291.407396,
+      "coneMs": 7.81E-4,
+      "totalMs": 291.408177
+    },
+    {
+      "pair": 16,
+      "combined": true,
+      "vehicleMs": 301.723073,
+      "coneMs": 50.074322,
+      "totalMs": 351.797395
+    },
+    {
+      "pair": 17,
+      "combined": true,
+      "vehicleMs": 293.077552,
+      "coneMs": 50.193698,
+      "totalMs": 343.27125
+    },
+    {
+      "pair": 17,
+      "combined": false,
+      "vehicleMs": 293.42625,
+      "coneMs": 7.81E-4,
+      "totalMs": 293.427031
+    },
+    {
+      "pair": 18,
+      "combined": false,
+      "vehicleMs": 293.159948,
+      "coneMs": 8.85E-4,
+      "totalMs": 293.160833
+    },
+    {
+      "pair": 18,
+      "combined": true,
+      "vehicleMs": 326.477552,
+      "coneMs": 55.450521,
+      "totalMs": 381.928073
+    },
+    {
+      "pair": 19,
+      "combined": true,
+      "vehicleMs": 345.992447,
+      "coneMs": 79.436198,
+      "totalMs": 425.428645
+    },
+    {
+      "pair": 19,
+      "combined": false,
+      "vehicleMs": 417.160938,
+      "coneMs": 5.2E-4,
+      "totalMs": 417.161458
+    }
+  ],
+  "scope": "Both models resident, alternating YOLOP-only vs sequential YOLOP+cone, 5 warmup pairs\/20 measured pairs. Fixed input, no camera\/preprocessing\/NMS, no sampling interval."
+}

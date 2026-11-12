@@ -1,0 +1,114 @@
+{
+  "scope": "selected_visible_motor_vehicles",
+  "samples": [
+    {
+      "sessionId": "20261022_180717",
+      "sourceSignature": {
+        "videoBytes": 1011893911,
+        "videoMtimeNs": 1792666337000000000,
+        "metadataSha256": "4d315e5bc3d9e1322e5cf197068c728a0a12a5a964689be7929da1ef64ee0528"
+      },
+      "time": 325.78808888888886,
+      "imageSize": [
+        1280,
+        720
+      ],
+      "imageSha256": "53808369baff192e62304deb2d02087449bbcceaae3fcdfdf6284c329e0cbab6",
+      "reviewer": "assistant_visual_review",
+      "visibility": "visible",
+      "objects": [
+        {
+          "classId": 2,
+          "box": [
+            0.4140625,
+            0.5388888888888889,
+            0.44921875,
+            0.5805555555555556
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.471875,
+            0.5152777777777777,
+            0.4953125,
+            0.5638888888888889
+          ]
+        }
+      ]
+    },
+    {
+      "sessionId": "20261022_180717",
+      "sourceSignature": {
+        "videoBytes": 1011893911,
+        "videoMtimeNs": 1792666337000000000,
+        "metadataSha256": "4d315e5bc3d9e1322e5cf197068c728a0a12a5a964689be7929da1ef64ee0528"
+      },
+      "time": 326.2546777777778,
+      "imageSize": [
+        1280,
+        720
+      ],
+      "imageSha256": "08db6442691f307f0e7badfa7574707322ed3040b2c60b6d8250883b66d56c0b",
+      "reviewer": "assistant_visual_review",
+      "visibility": "visible",
+      "objects": [
+        {
+          "classId": 2,
+          "box": [
+            0.41640625,
+            0.5402777777777777,
+            0.45078125,
+            0.5819444444444445
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.4734375,
+            0.5152777777777777,
+            0.49765625,
+            0.5652777777777778
+          ]
+        }
+      ]
+    },
+    {
+      "sessionId": "20261022_180717",
+      "sourceSignature": {
+        "videoBytes": 1011893911,
+        "videoMtimeNs": 1792666337000000000,
+        "metadataSha256": "4d315e5bc3d9e1322e5cf197068c728a0a12a5a964689be7929da1ef64ee0528"
+      },
+      "time": 326.7212666666667,
+      "imageSize": [
+        1280,
+        720
+      ],
+      "imageSha256": "e48edf61c6b08fd456089bd7ead6cca2b7d8bf7e9bfb2446e3e2c8467c410e48",
+      "reviewer": "assistant_visual_review",
+      "visibility": "visible",
+      "objects": [
+        {
+          "classId": 2,
+          "box": [
+            0.41640625,
+            0.5388888888888889,
+            0.453125,
+            0.5819444444444445
+          ]
+        },
+        {
+          "classId": 2,
+          "box": [
+            0.47734375,
+            0.5138888888888888,
+            0.50234375,
+            0.5666666666666667
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": "Assistant-drawn on raw images; previously inspected model outputs; development only"
+}

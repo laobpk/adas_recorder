@@ -1,0 +1,13 @@
+{
+  "schemaVersion":1,
+  "reviewer":"assistant_visual_review",
+  "scope":"Selected development observations, not exhaustive independent test labels or automatic sign classification",
+  "records":[
+    {"caseId":"candidate-08","kind":"speed_limit_sign","visibleNumber":80,"supplementaryText":"unresolved","applicability":"unknown","note":"Full original image inspected. Red-ring 80 visible; supplementary plate present but not transcribed. Does not establish current effective vehicle speed limit."},
+    {"caseId":"candidate-10","kind":"speed_limit_sign","visibleNumber":60,"supplementaryText":"出口","applicability":"unknown","note":"Full original image inspected. Exit supplementary plate visible; do not generalize to every lane or main road."},
+    {"caseId":"candidate-11","kind":"vehicle_lamp","visibleNumber":null,"applicability":"unknown","note":"Circular red tail lamp in contact sheet, not evidence of a traffic signal."},
+    {"caseId":"candidate-14","kind":"other_road_sign","visibleNumber":null,"applicability":"unknown","note":"Turn-prohibition symbol in contact sheet, not a speed digit sign."},
+    {"caseId":"candidate-19","kind":"stop_sign_candidate","visibleText":"停","visibleNumber":null,"applicability":"unknown","note":"Octagonal sign with visible text; road applicability not assessed."},
+    {"caseId":"candidate-01","kind":"other_text_board","visibleNumber":null,"applicability":"unknown","note":"Red roadside notice board, not a speed sign."}
+  ]
+}

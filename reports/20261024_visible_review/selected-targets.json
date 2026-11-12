@@ -1,0 +1,10 @@
+{
+  "review": "city-night-03-context/review.json",
+  "reviewer": "assistant_visual_review",
+  "note": "Manual pixel boxes on raw images; not user labels, not exhaustive, not held-out. Two visible vehicles per frame: left white car, front box truck. No identity evaluation.",
+  "samples": [
+    {"frameIndex": 386, "visibility": "visible", "pixelBoxes": [[530, 388, 575, 418], [604, 371, 634, 406]]},
+    {"frameIndex": 393, "visibility": "visible", "pixelBoxes": [[533, 389, 577, 419], [606, 371, 637, 407]]},
+    {"frameIndex": 400, "visibility": "visible", "pixelBoxes": [[533, 388, 580, 419], [611, 370, 643, 408]]}
+  ]
+}

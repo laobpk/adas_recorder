@@ -1,0 +1,42 @@
+{
+  "framesVerified": 150,
+  "internalStatesExactlyEqual": true,
+  "counts": {
+    "added": 4,
+    "removed": 0,
+    "differentId": 0,
+    "same": 687
+  },
+  "changes": [
+    {
+      "time": 2100.464988888889,
+      "objectIndex": 1,
+      "before": null,
+      "after": "0:2",
+      "kind": "added"
+    },
+    {
+      "time": 2102.4646444444443,
+      "objectIndex": 1,
+      "before": null,
+      "after": "0:1",
+      "kind": "added"
+    },
+    {
+      "time": 2102.6646111111113,
+      "objectIndex": 1,
+      "before": null,
+      "after": "0:1",
+      "kind": "added"
+    },
+    {
+      "time": 2103.064533333333,
+      "objectIndex": 2,
+      "before": null,
+      "after": "0:11",
+      "kind": "added"
+    }
+  ],
+  "scope": "Implementation equivalence, not accuracy or identity verification",
+  "inputSha256": "8085599aeb30d189ba7613904f23ff588edd6e8bec407233c3911e421c88121a"
+}

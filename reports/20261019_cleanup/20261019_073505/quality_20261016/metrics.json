@@ -1,0 +1,459 @@
+{
+  "session": "20261019_073505",
+  "profile": {
+    "schemaVersion": 1,
+    "vehicleId": "lynkco_03",
+    "vehicleName": "领克03",
+    "mountId": "41100eb8-693c-4ee2-9155-ec11342a68cb",
+    "mountLabel": "中控支架-01",
+    "calibrationStatus": "uncalibrated",
+    "calibrationId": null
+  },
+  "status": "STOPPED",
+  "start_wall": "2026-10-19T07:35:05.112+08:00",
+  "stop_wall": "2026-10-19T08:52:10.916+08:00",
+  "session_seconds": 4625.804275527,
+  "video_origin_wall": "2026-10-19T07:35:05.773+08:00",
+  "camera": {
+    "count": 69364,
+    "first_s": 0.0,
+    "last_s": 4624.418775,
+    "rate_hz": 14.9992903702801,
+    "nonincreasing": 0,
+    "median_ms": 66.65515599999999,
+    "p99_ms": 66.81801469999999,
+    "max_ms": 578.5483529999999,
+    "gaps": [
+      {
+        "start_s": 0.733206823,
+        "end_s": 1.311755176,
+        "start_wall": "2026-10-19T07:35:06.506+08:00",
+        "end_wall": "2026-10-19T07:35:07.085+08:00",
+        "seconds": 0.578548353
+      },
+      {
+        "start_s": 4619.314916739,
+        "end_s": 4619.696229291,
+        "start_wall": "2026-10-19T08:52:05.088+08:00",
+        "end_wall": "2026-10-19T08:52:05.469+08:00",
+        "seconds": 0.381312552
+      }
+    ]
+  },
+  "gps": {
+    "count": 4522,
+    "first_s": 98.669537511,
+    "last_s": 4619.209259003,
+    "rate_hz": 1.0001018193703313,
+    "nonincreasing": 0,
+    "median_ms": 1000.0,
+    "p99_ms": 1000.5956138,
+    "max_ms": 1003.6532810000001,
+    "gaps": []
+  },
+  "imu": {
+    "accel": {
+      "count": 224797,
+      "first_s": -0.631428747,
+      "last_s": 4625.119420733,
+      "rate_hz": 48.596651076715524,
+      "nonincreasing": 0,
+      "median_ms": 20.565521,
+      "p99_ms": 20.975313,
+      "max_ms": 40.664584,
+      "gaps": []
+    },
+    "gyro": {
+      "count": 224793,
+      "first_s": -0.619209685,
+      "last_s": 4625.118651723,
+      "rate_hz": 48.59592279869853,
+      "nonincreasing": 0,
+      "median_ms": 20.565521,
+      "p99_ms": 20.975313,
+      "max_ms": 61.792291999999996,
+      "gaps": []
+    }
+  },
+  "health": {
+    "count": 4595,
+    "first_s": -0.618540889,
+    "last_s": 4624.464494899,
+    "rate_hz": 0.9932794642717794,
+    "nonincreasing": 0,
+    "median_ms": 1006.38375,
+    "p99_ms": 1014.3612901100001,
+    "max_ms": 1026.946302,
+    "gaps": []
+  },
+  "gps_accuracy_m": {
+    "min": 3.79,
+    "median": 3.799,
+    "max": 737.571,
+    "first": 6.855,
+    "last": 737.571
+  },
+  "gps_speed_mps": {
+    "min": 0.0,
+    "median": 9.39,
+    "max": 31.8,
+    "first": 1.69,
+    "last": 0.0
+  },
+  "battery_temp_c": {
+    "min": 27.6,
+    "median": 33.3,
+    "max": 34.5,
+    "first": 31.5,
+    "last": 34.5
+  },
+  "battery_pct": {
+    "min": 59.0,
+    "median": 66.0,
+    "max": 73.0,
+    "first": 73.0,
+    "last": 59.0
+  },
+  "thermal": {
+    "0": 4595
+  },
+  "health_flags": {
+    "interactive": {
+      "true": 603,
+      "false": 3992
+    },
+    "wake_lock_held": {
+      "true": 4595
+    },
+    "battery_optimization_exempt": {
+      "true": 4595
+    },
+    "background_restricted": {
+      "false": 4595
+    },
+    "device_idle": {
+      "false": 4595
+    }
+  },
+  "events": [
+    {
+      "elapsedNs": 648596758577697,
+      "wallMs": 1792366505129,
+      "type": "session_created",
+      "message": "/storage/emulated/0/Android/data/com.example.adasrecorder/files/ADAS/20261019_073505"
+    },
+    {
+      "elapsedNs": 648596758599936,
+      "wallMs": 1792366505129,
+      "type": "recording_mode",
+      "message": "video_720p15"
+    },
+    {
+      "elapsedNs": 648596758607853,
+      "wallMs": 1792366505129,
+      "type": "focus_policy",
+      "message": "fixed_infinity_experimental"
+    },
+    {
+      "elapsedNs": 648596758683061,
+      "wallMs": 1792366505129,
+      "type": "exposure_policy",
+      "message": "target_ev=-0.6666666666666666"
+    },
+    {
+      "elapsedNs": 648596776341134,
+      "wallMs": 1792366505147,
+      "type": "recorder_started",
+      "message": "ImuRecorder"
+    },
+    {
+      "elapsedNs": 648596782193895,
+      "wallMs": 1792366505153,
+      "type": "recorder_started",
+      "message": "GpsRecorder"
+    },
+    {
+      "elapsedNs": 648596782933738,
+      "wallMs": 1792366505154,
+      "type": "recorder_started",
+      "message": "HealthRecorder"
+    },
+    {
+      "elapsedNs": 648597198475926,
+      "wallMs": 1792366505569,
+      "type": "recorder_started",
+      "message": "CameraRecorder"
+    },
+    {
+      "elapsedNs": 653222545482182,
+      "wallMs": 1792371130916,
+      "type": "session_stopped",
+      "message": "user_request"
+    }
+  ],
+  "screen_transitions": [
+    {
+      "wall": "2026-10-19T07:35:05.155+08:00",
+      "video_s": -0.618540889,
+      "interactive": "true"
+    },
+    {
+      "wall": "2026-10-19T07:45:06.979+08:00",
+      "video_s": 601.206067684,
+      "interactive": "false"
+    },
+    {
+      "wall": "2026-10-19T08:52:06.225+08:00",
+      "video_s": 4620.451518702,
+      "interactive": "true"
+    }
+  ],
+  "callback_latency_ms": {
+    "median": 65.35428049999999,
+    "max": 116.142819
+  },
+  "gps_fix_latency_ms": {
+    "min": 15.586124,
+    "median": 34.137966500000005,
+    "max": 64.595308,
+    "first": 45.0725,
+    "last": 20.139283
+  },
+  "gps_tail_seconds": 5.933445635,
+  "video_stream": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 4624.485433333333,
+    "average_rate": 14.999290407538892,
+    "metadata": {
+      "creation_time": "2026-10-19T00:52:10.000000Z",
+      "language": "eng",
+      "handler_name": "VideoHandle",
+      "vendor_id": "[0][0][0][0]"
+    }
+  },
+  "decode": {
+    "frames": 69364,
+    "corrupt_frames": 0,
+    "errors": [],
+    "first_pts": 0.0,
+    "last_pts": 4624.418777777778,
+    "pts_nonincreasing": 0,
+    "max_pts_gap_s": 0.5785444444444444,
+    "csv_pts_offset_ms": {
+      "min": -0.005444444468594156,
+      "max": 0.006555555955856107
+    }
+  },
+  "samples": [
+    {
+      "seconds": 30.030155555555556,
+      "wall": "2026-10-19T07:35:35.803+08:00",
+      "mean_gray": 40.165584852430555,
+      "dark_fraction": 0.3436371527777778,
+      "bright_fraction": 0.002084418402777778,
+      "file": "frame_30.030s.jpg"
+    },
+    {
+      "seconds": 210.03367777777777,
+      "wall": "2026-10-19T07:38:35.807+08:00",
+      "mean_gray": 93.266494140625,
+      "dark_fraction": 0.02263454861111111,
+      "bright_fraction": 0.0,
+      "file": "frame_210.034s.jpg"
+    },
+    {
+      "seconds": 390.0022666666667,
+      "wall": "2026-10-19T07:41:35.775+08:00",
+      "mean_gray": 84.44988064236111,
+      "dark_fraction": 0.07659939236111112,
+      "bright_fraction": 0.0008854166666666666,
+      "file": "frame_390.002s.jpg"
+    },
+    {
+      "seconds": 570.0396777777778,
+      "wall": "2026-10-19T07:44:35.813+08:00",
+      "mean_gray": 90.31976236979166,
+      "dark_fraction": 0.06170681423611111,
+      "bright_fraction": 0.0,
+      "file": "frame_570.040s.jpg"
+    },
+    {
+      "seconds": 750.0089444444444,
+      "wall": "2026-10-19T07:47:35.782+08:00",
+      "mean_gray": 99.67862630208333,
+      "dark_fraction": 0.03584309895833333,
+      "bright_fraction": 0.0,
+      "file": "frame_750.009s.jpg"
+    },
+    {
+      "seconds": 930.0456222222223,
+      "wall": "2026-10-19T07:50:35.819+08:00",
+      "mean_gray": 96.83277777777778,
+      "dark_fraction": 0.03264431423611111,
+      "bright_fraction": 0.0,
+      "file": "frame_930.046s.jpg"
+    },
+    {
+      "seconds": 1110.0138,
+      "wall": "2026-10-19T07:53:35.787+08:00",
+      "mean_gray": 97.08485460069444,
+      "dark_fraction": 0.008441840277777777,
+      "bright_fraction": 3.2552083333333335e-06,
+      "file": "frame_1110.014s.jpg"
+    },
+    {
+      "seconds": 1290.0483444444444,
+      "wall": "2026-10-19T07:56:35.821+08:00",
+      "mean_gray": 101.73283311631944,
+      "dark_fraction": 0.06568576388888889,
+      "bright_fraction": 0.0007335069444444444,
+      "file": "frame_1290.048s.jpg"
+    },
+    {
+      "seconds": 1470.0185555555556,
+      "wall": "2026-10-19T07:59:35.792+08:00",
+      "mean_gray": 89.64793511284722,
+      "dark_fraction": 0.03234157986111111,
+      "bright_fraction": 0.0,
+      "file": "frame_1470.019s.jpg"
+    },
+    {
+      "seconds": 1650.0544333333332,
+      "wall": "2026-10-19T08:02:35.828+08:00",
+      "mean_gray": 92.60341254340278,
+      "dark_fraction": 0.04545355902777778,
+      "bright_fraction": 0.0,
+      "file": "frame_1650.054s.jpg"
+    },
+    {
+      "seconds": 1830.0228777777777,
+      "wall": "2026-10-19T08:05:35.796+08:00",
+      "mean_gray": 101.15138888888889,
+      "dark_fraction": 0.032905815972222224,
+      "bright_fraction": 0.0,
+      "file": "frame_1830.023s.jpg"
+    },
+    {
+      "seconds": 2010.0577888888888,
+      "wall": "2026-10-19T08:08:35.831+08:00",
+      "mean_gray": 108.38230360243055,
+      "dark_fraction": 0.017484809027777777,
+      "bright_fraction": 0.0,
+      "file": "frame_2010.058s.jpg"
+    },
+    {
+      "seconds": 2190.0269333333335,
+      "wall": "2026-10-19T08:11:35.800+08:00",
+      "mean_gray": 106.98534939236112,
+      "dark_fraction": 0.04202907986111111,
+      "bright_fraction": 0.0,
+      "file": "frame_2190.027s.jpg"
+    },
+    {
+      "seconds": 2370.0631,
+      "wall": "2026-10-19T08:14:35.836+08:00",
+      "mean_gray": 112.25447265625,
+      "dark_fraction": 0.02980251736111111,
+      "bright_fraction": 0.0,
+      "file": "frame_2370.063s.jpg"
+    },
+    {
+      "seconds": 2550.033011111111,
+      "wall": "2026-10-19T08:17:35.806+08:00",
+      "mean_gray": 98.57798068576389,
+      "dark_fraction": 0.012799479166666667,
+      "bright_fraction": 0.0,
+      "file": "frame_2550.033s.jpg"
+    },
+    {
+      "seconds": 2730.0008666666668,
+      "wall": "2026-10-19T08:20:35.774+08:00",
+      "mean_gray": 64.57531684027778,
+      "dark_fraction": 0.0045193142361111115,
+      "bright_fraction": 0.0,
+      "file": "frame_2730.001s.jpg"
+    },
+    {
+      "seconds": 2910.0380777777777,
+      "wall": "2026-10-19T08:23:35.811+08:00",
+      "mean_gray": 106.97777560763889,
+      "dark_fraction": 0.04564561631944444,
+      "bright_fraction": 0.0,
+      "file": "frame_2910.038s.jpg"
+    },
+    {
+      "seconds": 3090.0074555555557,
+      "wall": "2026-10-19T08:26:35.781+08:00",
+      "mean_gray": 94.69662543402778,
+      "dark_fraction": 0.09208875868055555,
+      "bright_fraction": 0.0,
+      "file": "frame_3090.007s.jpg"
+    },
+    {
+      "seconds": 3270.042822222222,
+      "wall": "2026-10-19T08:29:35.816+08:00",
+      "mean_gray": 89.75936197916667,
+      "dark_fraction": 0.05593098958333333,
+      "bright_fraction": 0.0,
+      "file": "frame_3270.043s.jpg"
+    },
+    {
+      "seconds": 3450.011466666667,
+      "wall": "2026-10-19T08:32:35.785+08:00",
+      "mean_gray": 86.5348166232639,
+      "dark_fraction": 0.06377061631944445,
+      "bright_fraction": 0.0,
+      "file": "frame_3450.011s.jpg"
+    },
+    {
+      "seconds": 3630.0473555555554,
+      "wall": "2026-10-19T08:35:35.820+08:00",
+      "mean_gray": 95.67143120659722,
+      "dark_fraction": 0.07516710069444445,
+      "bright_fraction": 0.00010416666666666667,
+      "file": "frame_3630.047s.jpg"
+    },
+    {
+      "seconds": 3810.016411111111,
+      "wall": "2026-10-19T08:38:35.789+08:00",
+      "mean_gray": 102.94260416666667,
+      "dark_fraction": 0.05650607638888889,
+      "bright_fraction": 0.0,
+      "file": "frame_3810.016s.jpg"
+    },
+    {
+      "seconds": 3990.0512444444444,
+      "wall": "2026-10-19T08:41:35.824+08:00",
+      "mean_gray": 89.40353298611112,
+      "dark_fraction": 0.06788953993055556,
+      "bright_fraction": 2.4956597222222224e-05,
+      "file": "frame_3990.051s.jpg"
+    },
+    {
+      "seconds": 4170.0195,
+      "wall": "2026-10-19T08:44:35.793+08:00",
+      "mean_gray": 81.81031901041666,
+      "dark_fraction": 0.014605034722222222,
+      "bright_fraction": 1.3020833333333334e-05,
+      "file": "frame_4170.020s.jpg"
+    },
+    {
+      "seconds": 4350.057211111111,
+      "wall": "2026-10-19T08:47:35.830+08:00",
+      "mean_gray": 96.03689344618056,
+      "dark_fraction": 0.07791883680555556,
+      "bright_fraction": 0.0,
+      "file": "frame_4350.057s.jpg"
+    },
+    {
+      "seconds": 4530.017,
+      "wall": "2026-10-19T08:50:35.790+08:00",
+      "mean_gray": 64.90945746527778,
+      "dark_fraction": 0.08506184895833334,
+      "bright_fraction": 0.02836154513888889,
+      "file": "frame_4530.017s.jpg"
+    }
+  ]
+}

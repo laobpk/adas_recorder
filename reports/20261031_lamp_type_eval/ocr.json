@@ -1,0 +1,590 @@
+{
+  "scope": "4x recognition-only; numeric score >= .8, 1..3 ASCII digits; no automatic rejection",
+  "modelHashes": {
+    "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+    "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+    "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+  },
+  "rows": [
+    {
+      "id": 0,
+      "category": "housing_unknown",
+      "text": [
+        "0"
+      ],
+      "scores": [
+        0.38615
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 1,
+      "category": "illumination",
+      "text": [
+        "中"
+      ],
+      "scores": [
+        0.2771
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 2,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.29466
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 3,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.32272
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 4,
+      "category": "illumination",
+      "text": [
+        "中"
+      ],
+      "scores": [
+        0.22867
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 5,
+      "category": "illumination",
+      "text": [
+        "中"
+      ],
+      "scores": [
+        0.61951
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 6,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.27128
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 7,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.26864
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 8,
+      "category": "illumination",
+      "text": [
+        "中"
+      ],
+      "scores": [
+        0.13309
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 9,
+      "category": "illumination",
+      "text": [
+        "中"
+      ],
+      "scores": [
+        0.49578
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 10,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.66915
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 11,
+      "category": "illumination",
+      "text": [
+        "中"
+      ],
+      "scores": [
+        0.10281
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 12,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.46272
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 13,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.15263
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 14,
+      "category": "illumination",
+      "text": [
+        "电"
+      ],
+      "scores": [
+        0.11804
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 15,
+      "category": "illumination",
+      "text": [
+        "中"
+      ],
+      "scores": [
+        0.34733
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 16,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.3592
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 17,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.41335
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 18,
+      "category": "illumination",
+      "text": [
+        "中"
+      ],
+      "scores": [
+        0.32476
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 19,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.34368
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 20,
+      "category": "signal_body",
+      "text": [
+        "o"
+      ],
+      "scores": [
+        0.444
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 21,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.4696
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 22,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.38989
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 23,
+      "category": "illumination",
+      "text": [
+        "味"
+      ],
+      "scores": [
+        0.39017
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 24,
+      "category": "illumination",
+      "text": [
+        "鲜"
+      ],
+      "scores": [
+        0.097
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 25,
+      "category": "signal_body",
+      "text": [
+        "O"
+      ],
+      "scores": [
+        0.131
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 26,
+      "category": "signal_body",
+      "text": [
+        "3"
+      ],
+      "scores": [
+        0.52376
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 27,
+      "category": "signal_body",
+      "text": [
+        "9"
+      ],
+      "scores": [
+        0.47539
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 28,
+      "category": "signal_body",
+      "text": [
+        "0"
+      ],
+      "scores": [
+        0.23149
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 29,
+      "category": "signal_body",
+      "text": [
+        "9"
+      ],
+      "scores": [
+        0.77019
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 30,
+      "category": "signal_body",
+      "text": [
+        "o"
+      ],
+      "scores": [
+        0.44426
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 31,
+      "category": "signal_body",
+      "text": [
+        "美"
+      ],
+      "scores": [
+        0.30724
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 32,
+      "category": "signal_body",
+      "text": [
+        "二"
+      ],
+      "scores": [
+        0.12408
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 33,
+      "category": "signal_body",
+      "text": [
+        "a"
+      ],
+      "scores": [
+        0.4971
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 34,
+      "category": "signal_body",
+      "text": [
+        "a"
+      ],
+      "scores": [
+        0.93184
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 35,
+      "category": "road_sign",
+      "text": [
+        "8"
+      ],
+      "scores": [
+        0.45174
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 36,
+      "category": "signal_body",
+      "text": [
+        "大"
+      ],
+      "scores": [
+        0.09345
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 37,
+      "category": "signal_body",
+      "text": [
+        "S"
+      ],
+      "scores": [
+        0.39268
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 38,
+      "category": "uncertain",
+      "text": [
+        "!"
+      ],
+      "scores": [
+        0.56334
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 39,
+      "category": "signal_body",
+      "text": [
+        "品"
+      ],
+      "scores": [
+        0.14362
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 40,
+      "category": "countdown",
+      "text": [
+        "19"
+      ],
+      "scores": [
+        0.9951
+      ],
+      "numericEvidence": [
+        "19"
+      ]
+    },
+    {
+      "id": 41,
+      "category": "signal_body",
+      "text": [
+        "8"
+      ],
+      "scores": [
+        0.54351
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 42,
+      "category": "countdown",
+      "text": [
+        "7"
+      ],
+      "scores": [
+        0.70279
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 43,
+      "category": "countdown",
+      "text": [
+        ""
+      ],
+      "scores": [
+        0.0
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 44,
+      "category": "signal_body",
+      "text": [
+        "•"
+      ],
+      "scores": [
+        0.25095
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 45,
+      "category": "countdown",
+      "text": [
+        "S"
+      ],
+      "scores": [
+        0.54206
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 46,
+      "category": "signal_body",
+      "text": [
+        "•"
+      ],
+      "scores": [
+        0.44838
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 47,
+      "category": "countdown",
+      "text": [
+        "13"
+      ],
+      "scores": [
+        0.95356
+      ],
+      "numericEvidence": [
+        "13"
+      ]
+    },
+    {
+      "id": 48,
+      "category": "signal_body",
+      "text": [
+        "8"
+      ],
+      "scores": [
+        0.36948
+      ],
+      "numericEvidence": []
+    },
+    {
+      "id": 49,
+      "category": "signal_body",
+      "text": [
+        "0"
+      ],
+      "scores": [
+        0.33652
+      ],
+      "numericEvidence": []
+    }
+  ],
+  "summary": {
+    "countdown": {
+      "count": 5,
+      "numeric": 2
+    },
+    "housing_unknown": {
+      "count": 1,
+      "numeric": 0
+    },
+    "illumination": {
+      "count": 23,
+      "numeric": 0
+    },
+    "road_sign": {
+      "count": 1,
+      "numeric": 0
+    },
+    "signal_body": {
+      "count": 19,
+      "numeric": 0
+    },
+    "uncertain": {
+      "count": 1,
+      "numeric": 0
+    }
+  }
+}

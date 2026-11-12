@@ -1,0 +1,9 @@
+{
+  "records": 58,
+  "pipelineMedian": 534.7039580000001,
+  "preprocessMedian": 256.9711715,
+  "frames": 896,
+  "span": 59.713055555555556,
+  "maxGap": 0.1333111111111111,
+  "gapsOver200ms": 0
+}

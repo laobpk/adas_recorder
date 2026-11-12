@@ -1,0 +1,15 @@
+{
+  "apiStatus": 200,
+  "actualRecords": 20,
+  "canvas": {
+    "width": 640,
+    "height": 360
+  },
+  "passed": [
+    "real MP4 load/seek/source draw",
+    "rewind clears and rejects future record",
+    "session reset",
+    "no page errors"
+  ],
+  "scope": "actual instrumentation video and logs in isolated synthetic session envelope; no road accuracy claim"
+}

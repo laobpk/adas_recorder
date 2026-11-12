@@ -1,0 +1,259 @@
+{
+  "params": {
+    "threshold": 0.35,
+    "roiTop": 0.35,
+    "roiBottom": 0.88
+  },
+  "nearHeightPx": 40,
+  "summary": {
+    "frames": 30,
+    "lanesAvailable": 30,
+    "nearTruth": 67,
+    "truthClassified": 10,
+    "truthNoPair": 57,
+    "truthOutsideRows": 0,
+    "framesWithInside": 4,
+    "leadFrames": 4,
+    "leadAgreement": 4,
+    "leadDisagreement": 0,
+    "leadMissed": 0,
+    "phoneInsideFrames": 6
+  },
+  "frames": [
+    {
+      "sample": "1103am-01",
+      "lanes": 3,
+      "near": 1,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103am-02",
+      "lanes": 6,
+      "near": 4,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103am-03",
+      "lanes": 4,
+      "near": 0,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103am-04",
+      "lanes": 4,
+      "near": 0,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103am-05",
+      "lanes": 7,
+      "near": 5,
+      "truthClassified": 1,
+      "phoneInside": 1,
+      "lead": [
+        0.386,
+        0.382,
+        0.52,
+        0.598
+      ]
+    },
+    {
+      "sample": "1103am-06",
+      "lanes": 6,
+      "near": 4,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103am-07",
+      "lanes": 4,
+      "near": 2,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103am-08",
+      "lanes": 7,
+      "near": 0,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103am-09",
+      "lanes": 2,
+      "near": 5,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103am-10",
+      "lanes": 9,
+      "near": 2,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1104am-01",
+      "lanes": 6,
+      "near": 1,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1104am-02",
+      "lanes": 3,
+      "near": 3,
+      "truthClassified": 0,
+      "phoneInside": 1
+    },
+    {
+      "sample": "1104am-03",
+      "lanes": 4,
+      "near": 4,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1104am-04",
+      "lanes": 4,
+      "near": 2,
+      "truthClassified": 1,
+      "phoneInside": 1,
+      "lead": [
+        0.384,
+        0.445,
+        0.485,
+        0.588
+      ]
+    },
+    {
+      "sample": "1104am-05",
+      "lanes": 6,
+      "near": 6,
+      "truthClassified": 0,
+      "phoneInside": 1
+    },
+    {
+      "sample": "1104am-06",
+      "lanes": 4,
+      "near": 2,
+      "truthClassified": 1,
+      "phoneInside": 1,
+      "lead": [
+        0.436,
+        0.441,
+        0.526,
+        0.584
+      ]
+    },
+    {
+      "sample": "1104am-07",
+      "lanes": 3,
+      "near": 3,
+      "truthClassified": 1,
+      "phoneInside": 1,
+      "lead": [
+        0.424,
+        0.437,
+        0.5,
+        0.575
+      ]
+    },
+    {
+      "sample": "1104am-08",
+      "lanes": 17,
+      "near": 2,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-01",
+      "lanes": 9,
+      "near": 0,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-02",
+      "lanes": 11,
+      "near": 0,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-03",
+      "lanes": 10,
+      "near": 2,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-04",
+      "lanes": 9,
+      "near": 1,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-05",
+      "lanes": 5,
+      "near": 3,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-06",
+      "lanes": 8,
+      "near": 2,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-07",
+      "lanes": 6,
+      "near": 3,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-08",
+      "lanes": 10,
+      "near": 1,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-09",
+      "lanes": 11,
+      "near": 5,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-10",
+      "lanes": 5,
+      "near": 1,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-11",
+      "lanes": 8,
+      "near": 2,
+      "truthClassified": 0,
+      "phoneInside": 0
+    },
+    {
+      "sample": "1103pm-12",
+      "lanes": 1,
+      "near": 1,
+      "truthClassified": 0,
+      "phoneInside": 0
+    }
+  ],
+  "probe": "boundary-pair evidence at the vehicle contact row; not an ego lane or path"
+}

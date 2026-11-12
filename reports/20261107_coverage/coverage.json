@@ -1,0 +1,31 @@
+{
+  "session": "20261106_073531",
+  "frames": 3385,
+  "stage": {
+    "laneLeftFit": {
+      "frames": 1063,
+      "ofTotal": 0.314
+    },
+    "laneRightFit": {
+      "frames": 1625,
+      "ofTotal": 0.48
+    },
+    "laneBothFits": {
+      "frames": 749,
+      "ofTotal": 0.221
+    },
+    "laneAnyFit": {
+      "frames": 1939,
+      "ofTotal": 0.573
+    },
+    "leadVehicle": {
+      "frames": 2922,
+      "ofTotal": 0.863
+    },
+    "ttcComputed": {
+      "frames": 1823,
+      "ofTotal": 0.539
+    }
+  },
+  "note": "two denominators: of all recorded frames, and of the frames the stage could evaluate; percentages on evaluated frames must not be quoted as session-wide accuracy"
+}

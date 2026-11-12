@@ -1,0 +1,33 @@
+{
+  "scope": "selected_visible_motor_vehicles",
+  "samples": [
+    {
+      "sessionId": "20261021_073437",
+      "sourceSignature": {
+        "videoBytes": 1314643930,
+        "videoMtimeNs": 1792592260485709500,
+        "metadataSha256": "4741f7269bda8dee2a17f76dfd466d5f1b23b7137995322aa87a06e553f75270"
+      },
+      "time": 2108.6635666666666,
+      "imageSize": [
+        1280,
+        720
+      ],
+      "imageSha256": "4990095f8d9b1ce68b7503c3f65f7759ccafe483d067bc7750d78bf2f353d2a2",
+      "reviewer": "assistant_visual_review",
+      "visibility": "visible",
+      "objects": [
+        {
+          "classId": 2,
+          "box": [
+            0.45390625,
+            0.5305555555555556,
+            0.46640625,
+            0.5513888888888889
+          ]
+        }
+      ]
+    }
+  ],
+  "selection": "Assistant-drawn on raw images; previously inspected model outputs; development only"
+}

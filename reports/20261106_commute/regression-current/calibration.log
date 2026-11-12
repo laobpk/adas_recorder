@@ -1,0 +1,10 @@
+test_assumed_width_changes_metric_not_pixel_geometry (test_lane_calibration.CalibrationTests.test_assumed_width_changes_metric_not_pixel_geometry) ... ok
+test_k_matches_lane_width_over_height (test_lane_calibration.CalibrationTests.test_k_matches_lane_width_over_height) ... ok
+test_recovers_known_geometry (test_lane_calibration.CalibrationTests.test_recovers_known_geometry) ... ok
+test_rejects_collapsed_width (test_lane_calibration.CalibrationTests.test_rejects_collapsed_width) ... ok
+test_rejects_nonfinite_and_invalid_scale (test_lane_calibration.CalibrationTests.test_rejects_nonfinite_and_invalid_scale) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

@@ -1,0 +1,77 @@
+{
+  "apiStatus": 200,
+  "sessionId": "fixture_construction_2204",
+  "fixture": true,
+  "duration": 15.933333333,
+  "video": {
+    "duration": 16,
+    "width": 1280,
+    "height": 720
+  },
+  "coneStatus": "sampled",
+  "coneFrames": 5,
+  "panel": {
+    "heading": "手机锥桶实验",
+    "afterQuality": true,
+    "summary": "已记录实验样本 · 有效采样 5 · 错误 0 · 无效 0"
+  },
+  "samples": [
+    {
+      "index": 0,
+      "source": 1,
+      "completed": 1.1722093,
+      "boxes": 4,
+      "outlineProbes": 4,
+      "label": "此时已完成采样：4 个实验候选 · 源时间 1.000秒",
+      "note": "固定源帧 · 1.000秒 · 4个候选；零候选也不能确认没有障碍物。",
+      "screenshot": "canvas-0.png"
+    },
+    {
+      "index": 1,
+      "source": 4.2,
+      "completed": 4.366532,
+      "boxes": 5,
+      "outlineProbes": 5,
+      "label": "此时已完成采样：5 个实验候选 · 源时间 4.200秒",
+      "note": "固定源帧 · 4.200秒 · 5个候选；零候选也不能确认没有障碍物。",
+      "screenshot": "canvas-1.png"
+    },
+    {
+      "index": 2,
+      "source": 7.4,
+      "completed": 7.5618777,
+      "boxes": 4,
+      "outlineProbes": 4,
+      "label": "此时已完成采样：4 个实验候选 · 源时间 7.400秒",
+      "note": "固定源帧 · 7.400秒 · 4个候选；零候选也不能确认没有障碍物。",
+      "screenshot": "canvas-2.png"
+    },
+    {
+      "index": 3,
+      "source": 10.6,
+      "completed": 10.7619687,
+      "boxes": 4,
+      "outlineProbes": 4,
+      "label": "此时已完成采样：4 个实验候选 · 源时间 10.600秒",
+      "note": "固定源帧 · 10.600秒 · 4个候选；零候选也不能确认没有障碍物。",
+      "screenshot": "canvas-3.png"
+    },
+    {
+      "index": 4,
+      "source": 13.8,
+      "completed": 13.9619936,
+      "boxes": 6,
+      "outlineProbes": 6,
+      "label": "此时已完成采样：6 个实验候选 · 源时间 13.800秒",
+      "note": "固定源帧 · 13.800秒 · 6个候选；零候选也不能确认没有障碍物。",
+      "screenshot": "canvas-4.png"
+    }
+  ],
+  "expiredSampleDisabled": true,
+  "expiredAt": 4.283265999999999,
+  "expiredLabel": "此时没有未过期的已完成锥桶采样",
+  "preSampleDisabled": true,
+  "resetOnSessionChange": true,
+  "pageErrors": [],
+  "scope": "real construction frames and real cone model boxes in a synthetic session envelope; not phone timing or accuracy"
+}

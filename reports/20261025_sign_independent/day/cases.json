@@ -1,0 +1,97 @@
+{
+  "sourceSignature": {
+    "videoBytes": 1335779855,
+    "videoMtimeNs": 1792629321000000000,
+    "metadataSha256": "4a8e071b8d5579703e7b5c16cc1f199eacf0e56a305f0f0c06fb38ac903133b2"
+  },
+  "sessionId": "20261022_073907",
+  "modelSha256": "08586b55e8761ba257035a4c1fcd12aeec5ae5206eb737f4fe16029e64c01854",
+  "stepSeconds": 30.0,
+  "scannedFrames": 113,
+  "durationSeconds": 3373.0714,
+  "scope": "Sparse full-frame model proposals, no color prefilter, not exhaustive detection",
+  "onnxruntime": "1.31.0",
+  "confidenceThreshold": 0.25,
+  "cases": [
+    {
+      "id": "model-candidate-000",
+      "sessionId": "20261022_073907",
+      "time": 540.0485333333334,
+      "box": [
+        0.48021966218948364,
+        0.348251074552536,
+        0.4965348243713379,
+        0.38135451078414917
+      ],
+      "frame": {
+        "actualTime": 540.0485333333334,
+        "image": "frame-0018.png",
+        "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6"
+      },
+      "proposalModelScore": 0.5693808197975159,
+      "proposalSource": "independent_full_frame",
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "model-candidate-001",
+      "sessionId": "20261022_073907",
+      "time": 540.0485333333334,
+      "box": [
+        0.6295608282089233,
+        0.35052362084388733,
+        0.6444779634475708,
+        0.38133418560028076
+      ],
+      "frame": {
+        "actualTime": 540.0485333333334,
+        "image": "frame-0018.png",
+        "imageSha256": "932445776f5bd7c94fd9c81347dfd152d102d2b5c98fe22fe0a0b31529d362a6"
+      },
+      "proposalModelScore": 0.2835261821746826,
+      "proposalSource": "independent_full_frame",
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "model-candidate-002",
+      "sessionId": "20261022_073907",
+      "time": 1260.057388888889,
+      "box": [
+        0.38774213194847107,
+        0.4304361045360565,
+        0.4218437075614929,
+        0.4604148864746094
+      ],
+      "frame": {
+        "actualTime": 1260.057388888889,
+        "image": "frame-0042.png",
+        "imageSha256": "c10edcafe7009652a75183cd0d5193e693eae96397e152fb83730a82f4cf67dd"
+      },
+      "proposalModelScore": 0.3903135657310486,
+      "proposalSource": "independent_full_frame",
+      "signType": "unknown",
+      "groundTruth": false
+    },
+    {
+      "id": "model-candidate-003",
+      "sessionId": "20261022_073907",
+      "time": 2130.0408222222222,
+      "box": [
+        0.6585790514945984,
+        0.39902055263519287,
+        0.6902532577514648,
+        0.4590815305709839
+      ],
+      "frame": {
+        "actualTime": 2130.0408222222222,
+        "image": "frame-0071.png",
+        "imageSha256": "1fad6c25c9e79a8e2e0ab0e4c2675b12cef22805fde0464afe6217950a5e43e4"
+      },
+      "proposalModelScore": 0.8716814517974854,
+      "proposalSource": "independent_full_frame",
+      "signType": "unknown",
+      "groundTruth": false
+    }
+  ]
+}

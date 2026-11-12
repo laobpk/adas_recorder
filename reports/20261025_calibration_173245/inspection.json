@@ -1,0 +1,376 @@
+{
+  "decodedFrames": 2512,
+  "sampledFrames": 84,
+  "detectedFrames": 2,
+  "distinctDetectedPoses": 2,
+  "frames": [
+    {
+      "time": 0.0,
+      "found": false
+    },
+    {
+      "time": 2.066311111111111,
+      "found": false
+    },
+    {
+      "time": 4.065966666666666,
+      "found": false
+    },
+    {
+      "time": 6.065622222222222,
+      "found": false
+    },
+    {
+      "time": 8.065277777777778,
+      "found": false
+    },
+    {
+      "time": 10.064933333333334,
+      "found": false
+    },
+    {
+      "time": 12.064588888888888,
+      "found": false
+    },
+    {
+      "time": 14.064244444444444,
+      "found": false
+    },
+    {
+      "time": 16.0639,
+      "found": false
+    },
+    {
+      "time": 18.063555555555556,
+      "found": false
+    },
+    {
+      "time": 20.0632,
+      "found": false
+    },
+    {
+      "time": 22.062855555555554,
+      "found": false
+    },
+    {
+      "time": 24.06251111111111,
+      "found": false
+    },
+    {
+      "time": 26.062166666666666,
+      "found": false
+    },
+    {
+      "time": 28.061822222222222,
+      "found": false
+    },
+    {
+      "time": 30.061477777777778,
+      "found": false
+    },
+    {
+      "time": 32.06113333333333,
+      "found": false
+    },
+    {
+      "time": 34.06078888888889,
+      "found": false
+    },
+    {
+      "time": 36.06044444444444,
+      "found": false
+    },
+    {
+      "time": 38.0601,
+      "found": false
+    },
+    {
+      "time": 40.059755555555554,
+      "found": false
+    },
+    {
+      "time": 42.05941111111111,
+      "found": false
+    },
+    {
+      "time": 44.059066666666666,
+      "found": false
+    },
+    {
+      "time": 46.05872222222222,
+      "found": false
+    },
+    {
+      "time": 48.05837777777778,
+      "found": false
+    },
+    {
+      "time": 50.058033333333334,
+      "found": false
+    },
+    {
+      "time": 52.05768888888889,
+      "found": false
+    },
+    {
+      "time": 54.057344444444446,
+      "found": false
+    },
+    {
+      "time": 56.05698888888889,
+      "found": false
+    },
+    {
+      "time": 58.056644444444444,
+      "found": false
+    },
+    {
+      "time": 60.0563,
+      "found": false
+    },
+    {
+      "time": 62.055955555555556,
+      "found": false
+    },
+    {
+      "time": 64.0556111111111,
+      "found": false
+    },
+    {
+      "time": 66.05526666666667,
+      "found": false
+    },
+    {
+      "time": 68.05492222222222,
+      "found": false
+    },
+    {
+      "time": 70.05457777777778,
+      "found": false
+    },
+    {
+      "time": 72.05423333333333,
+      "found": false
+    },
+    {
+      "time": 74.05388888888889,
+      "found": false
+    },
+    {
+      "time": 76.05354444444444,
+      "found": false
+    },
+    {
+      "time": 78.0532,
+      "found": false
+    },
+    {
+      "time": 80.05285555555555,
+      "found": false
+    },
+    {
+      "time": 82.05251111111112,
+      "found": false
+    },
+    {
+      "time": 84.05216666666666,
+      "found": false
+    },
+    {
+      "time": 86.05182222222223,
+      "found": false
+    },
+    {
+      "time": 88.05147777777778,
+      "found": false
+    },
+    {
+      "time": 90.05113333333334,
+      "found": false
+    },
+    {
+      "time": 92.05077777777778,
+      "found": false
+    },
+    {
+      "time": 94.05043333333333,
+      "found": false
+    },
+    {
+      "time": 96.0500888888889,
+      "found": false
+    },
+    {
+      "time": 98.04974444444444,
+      "found": false
+    },
+    {
+      "time": 100.0494,
+      "found": false
+    },
+    {
+      "time": 102.04905555555555,
+      "found": false
+    },
+    {
+      "time": 104.04871111111112,
+      "found": false
+    },
+    {
+      "time": 106.04836666666667,
+      "found": false
+    },
+    {
+      "time": 108.04802222222222,
+      "found": false
+    },
+    {
+      "time": 110.04767777777778,
+      "found": false
+    },
+    {
+      "time": 112.04733333333333,
+      "found": false
+    },
+    {
+      "time": 114.04698888888889,
+      "found": false
+    },
+    {
+      "time": 116.04664444444444,
+      "found": false
+    },
+    {
+      "time": 118.0463,
+      "found": false
+    },
+    {
+      "time": 120.04595555555555,
+      "found": false
+    },
+    {
+      "time": 122.04561111111111,
+      "found": false
+    },
+    {
+      "time": 124.04526666666666,
+      "found": false
+    },
+    {
+      "time": 126.04492222222223,
+      "found": false
+    },
+    {
+      "time": 128.0445777777778,
+      "found": false
+    },
+    {
+      "time": 130.04423333333332,
+      "found": false
+    },
+    {
+      "time": 132.04387777777777,
+      "found": false
+    },
+    {
+      "time": 134.04353333333333,
+      "found": false
+    },
+    {
+      "time": 136.0431888888889,
+      "found": false
+    },
+    {
+      "time": 138.04284444444446,
+      "found": false
+    },
+    {
+      "time": 140.0425,
+      "found": false
+    },
+    {
+      "time": 142.04215555555555,
+      "found": false
+    },
+    {
+      "time": 144.04181111111112,
+      "found": false
+    },
+    {
+      "time": 146.04146666666668,
+      "found": false
+    },
+    {
+      "time": 148.0411222222222,
+      "found": false
+    },
+    {
+      "time": 150.04077777777778,
+      "found": true,
+      "center": [
+        645.9168701171875,
+        408.51129150390625
+      ],
+      "bounds": [
+        [
+          550.23681640625,
+          347.8145446777344
+        ],
+        [
+          740.794921875,
+          469.88525390625
+        ]
+      ],
+      "distinct": true
+    },
+    {
+      "time": 152.04043333333334,
+      "found": false
+    },
+    {
+      "time": 154.0400888888889,
+      "found": true,
+      "center": [
+        178.44845581054688,
+        400.5050964355469
+      ],
+      "bounds": [
+        [
+          45.13330078125,
+          323.5449523925781
+        ],
+        [
+          303.2197265625,
+          470.224365234375
+        ]
+      ],
+      "distinct": true
+    },
+    {
+      "time": 156.03974444444444,
+      "found": false
+    },
+    {
+      "time": 158.0394,
+      "found": false
+    },
+    {
+      "time": 160.03905555555556,
+      "found": false
+    },
+    {
+      "time": 162.0387111111111,
+      "found": false
+    },
+    {
+      "time": 164.03836666666666,
+      "found": false
+    },
+    {
+      "time": 166.03802222222222,
+      "found": false
+    }
+  ],
+  "cornerHullFraction": 0.09931770820743699,
+  "centroidGridCells": 2
+}

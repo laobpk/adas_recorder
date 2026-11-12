@@ -1,0 +1,5 @@
+{
+  "analysisIntervalMs": 3000,
+  "samplingPolicy": "minimum_start_to_start_no_backlog",
+  "observationExpiryMs": 2500
+}

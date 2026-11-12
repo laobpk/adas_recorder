@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "name": "day",
+      "role": "development_regression",
+      "baseline": "reports/20261025_combined_scene/combined.json",
+      "baselineSha256": "010210b8488732ac456415700d8d743ed7832aa2651c6baa12f92e118107dd49",
+      "session": "20261022_073907",
+      "params": {
+        "start": 539.0,
+        "seconds": 3.25,
+        "fps": 4.0,
+        "threshold": 0.35,
+        "roiTop": 0.35,
+        "roiBottom": 0.88
+      },
+      "expectedFrames": 13,
+      "groundTruth": false
+    },
+    {
+      "name": "night",
+      "role": "development_regression",
+      "baseline": "reports/20261026_attention_expansion/night.json",
+      "baselineSha256": "690886cea19ef3aebf190fde1768d9164c600d42c223cb0d02ed851c29922a32",
+      "session": "20261020_202922",
+      "params": {
+        "start": 1800.0,
+        "seconds": 30.0,
+        "fps": 5.0,
+        "threshold": 0.35,
+        "roiTop": 0.35,
+        "roiBottom": 0.88
+      },
+      "expectedFrames": 150,
+      "groundTruth": false
+    },
+    {
+      "name": "occlusion",
+      "role": "development_regression",
+      "baseline": "reports/20261026_attention_expansion/occlusion.json",
+      "baselineSha256": "217fd4af7b97b4ce7a7ffcc0aaddc9a8a0de49fb5601dce7752209131c6733de",
+      "session": "20261021_073437",
+      "params": {
+        "start": 2125.4,
+        "seconds": 1.2,
+        "fps": 5.0,
+        "threshold": 0.35,
+        "roiTop": 0.35,
+        "roiBottom": 0.88
+      },
+      "expectedFrames": 6,
+      "groundTruth": false,
+      "samplingNote": "Preserve original 2100s/5fps grid; first decoded frame is not the sampling origin"
+    }
+  ],
+  "excluded": [
+    "严重失焦旧夜雨"
+  ],
+  "gaps": [
+    "独立验收集",
+    "城市交通灯状态真值",
+    "车型分档及连续降速标牌"
+  ]
+}

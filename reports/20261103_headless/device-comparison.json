@@ -1,0 +1,24 @@
+{
+  "preview-on": {
+    "records": 15,
+    "renderPreview": [
+      true
+    ],
+    "pipelineMedian": 347.841146,
+    "preprocessMedian": 68.429114,
+    "inferenceDecodeMedian": 278.415886,
+    "frames": 221,
+    "maxGap": 0.1333111111111111
+  },
+  "preview-off": {
+    "records": 15,
+    "renderPreview": [
+      false
+    ],
+    "pipelineMedian": 397.675885,
+    "preprocessMedian": 70.873072,
+    "inferenceDecodeMedian": 321.027239,
+    "frames": 221,
+    "maxGap": 0.1333111111111111
+  }
+}

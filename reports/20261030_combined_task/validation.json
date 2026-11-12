@@ -1,0 +1,30 @@
+[
+  {
+    "session": "20261022_073907",
+    "id": "6c69f0ba-2896-477a-8325-f2c6cb783d44",
+    "frames": 13,
+    "coreExactMatch": true,
+    "timing": {
+      "sampleCount": 13,
+      "sampleMeanMs": 366.769230769233,
+      "sampleP50Ms": 375.0,
+      "sampleP95Ms": 424.8000000000047,
+      "scope": "RGB conversion + inference + evidence; elapsedSeconds includes initialization and decode, excludes final JSON write"
+    },
+    "elapsedSeconds": 5.66
+  },
+  {
+    "session": "20261020_202922",
+    "id": "af485ba7-6030-4c4c-bb7d-e996f988fbca",
+    "frames": 5,
+    "coreExactMatch": true,
+    "timing": {
+      "sampleCount": 5,
+      "sampleMeanMs": 384.3999999999994,
+      "sampleP50Ms": 390.99999999999113,
+      "sampleP95Ms": 418.7999999999988,
+      "scope": "RGB conversion + inference + evidence; elapsedSeconds includes initialization and decode, excludes final JSON write"
+    },
+    "elapsedSeconds": 2.08
+  }
+]

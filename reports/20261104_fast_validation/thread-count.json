@@ -1,0 +1,294 @@
+{
+  "samples": [
+    {
+      "block": 0,
+      "threads": 4,
+      "ms": 286.270833,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 0,
+      "threads": 4,
+      "ms": 359.710468,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 0,
+      "threads": 4,
+      "ms": 292.856406,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 0,
+      "threads": 4,
+      "ms": 285.535729,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 0,
+      "threads": 4,
+      "ms": 287.968594,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 0,
+      "threads": 4,
+      "ms": 287.540625,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 0,
+      "threads": 4,
+      "ms": 284.695781,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 0,
+      "threads": 4,
+      "ms": 286.703594,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 1,
+      "threads": 2,
+      "ms": 529.134687,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 1,
+      "threads": 2,
+      "ms": 528.193021,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 1,
+      "threads": 2,
+      "ms": 527.717916,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 1,
+      "threads": 2,
+      "ms": 527.464791,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 1,
+      "threads": 2,
+      "ms": 530.571094,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 1,
+      "threads": 2,
+      "ms": 530.239844,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 1,
+      "threads": 2,
+      "ms": 531.882343,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 1,
+      "threads": 2,
+      "ms": 529.727604,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 2,
+      "threads": 1,
+      "ms": 993.775468,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 2,
+      "threads": 1,
+      "ms": 995.343541,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 2,
+      "threads": 1,
+      "ms": 996.051666,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 2,
+      "threads": 1,
+      "ms": 993.852864,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 2,
+      "threads": 1,
+      "ms": 994.569739,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 2,
+      "threads": 1,
+      "ms": 993.797865,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 2,
+      "threads": 1,
+      "ms": 995.962083,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 2,
+      "threads": 1,
+      "ms": 995.151927,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 3,
+      "threads": 1,
+      "ms": 1195.798489,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 3,
+      "threads": 1,
+      "ms": 1194.277447,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 3,
+      "threads": 1,
+      "ms": 1189.855521,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 3,
+      "threads": 1,
+      "ms": 1192.606927,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 3,
+      "threads": 1,
+      "ms": 1193.526927,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 3,
+      "threads": 1,
+      "ms": 1194.746406,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 3,
+      "threads": 1,
+      "ms": 1193.725885,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 3,
+      "threads": 1,
+      "ms": 1191.205051,
+      "maxAbsDetectionDifference": 3.0517578125E-4
+    },
+    {
+      "block": 4,
+      "threads": 2,
+      "ms": 622.004948,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 4,
+      "threads": 2,
+      "ms": 622.689583,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 4,
+      "threads": 2,
+      "ms": 619.715781,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 4,
+      "threads": 2,
+      "ms": 621.117968,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 4,
+      "threads": 2,
+      "ms": 623.288281,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 4,
+      "threads": 2,
+      "ms": 622.703959,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 4,
+      "threads": 2,
+      "ms": 622.216406,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 4,
+      "threads": 2,
+      "ms": 621.151562,
+      "maxAbsDetectionDifference": 4.8828125E-4
+    },
+    {
+      "block": 5,
+      "threads": 4,
+      "ms": 337.972135,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 5,
+      "threads": 4,
+      "ms": 338.004843,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 5,
+      "threads": 4,
+      "ms": 336.738073,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 5,
+      "threads": 4,
+      "ms": 336.58625,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 5,
+      "threads": 4,
+      "ms": 340.178386,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 5,
+      "threads": 4,
+      "ms": 338.019167,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 5,
+      "threads": 4,
+      "ms": 337.899011,
+      "maxAbsDetectionDifference": 0
+    },
+    {
+      "block": 5,
+      "threads": 4,
+      "ms": 336.943334,
+      "maxAbsDetectionDifference": 0
+    }
+  ],
+  "maxAbsDetectionDifference": 4.8828125E-4,
+  "scope": "One fixed input; separate sessions sequentially 4,2,1,1,2,4 threads; 3 warmup + 8 measured each; full outputs; no camera\/preprocessing\/decoding; raw detection differences only"
+}

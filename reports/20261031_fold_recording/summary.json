@@ -1,0 +1,36 @@
+{
+  "session": "20261031_132716",
+  "status": "STOPPED",
+  "frames": 1228,
+  "videoSpanSeconds": 83.1122,
+  "maxVideoGapMs": 664.5222222222209,
+  "p95VideoGapMs": 66.65555555555613,
+  "gapsOver100Ms": [
+    {
+      "atVideoSeconds": 0.0,
+      "gapMs": 133.3111111111111
+    },
+    {
+      "atVideoSeconds": 19.596622222222223,
+      "gapMs": 595.1333333333331
+    },
+    {
+      "atVideoSeconds": 20.191755555555556,
+      "gapMs": 133.31111111111227
+    },
+    {
+      "atVideoSeconds": 31.313155555555557,
+      "gapMs": 664.5222222222209
+    },
+    {
+      "atVideoSeconds": 31.977677777777778,
+      "gapMs": 133.31111111111227
+    }
+  ],
+  "analysisFrames": 80,
+  "errors": [],
+  "pipelineP50Ms": 362.98179700000003,
+  "pipelineP95Ms": 591.52452375,
+  "maxAnalysisCompletionGapSeconds": 1.466013436,
+  "analysisSpanSeconds": 82.817396166
+}

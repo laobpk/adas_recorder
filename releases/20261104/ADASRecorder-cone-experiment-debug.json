@@ -1,0 +1,6 @@
+{
+  "sha256": "f6a321de08bd2f965bd00bd107d03b6fa250378259d883c8ea55c0a4b9648338",
+  "coneDefault": false,
+  "modelsIncluded": false,
+  "feature": "Optional cone candidate log every >=3s; no cone overlay or driving guidance"
+}

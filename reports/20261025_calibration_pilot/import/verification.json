@@ -1,0 +1,107 @@
+[
+  {
+    "session": "20261025_170333",
+    "status": "STOPPED",
+    "files": [
+      {
+        "name": "camera.mp4",
+        "bytes": 27949478,
+        "sha256": "2702431668293c29545a44f4f18a30f7539a00500c358af29769cc3005e29cd2"
+      },
+      {
+        "name": "camera_capabilities.txt",
+        "bytes": 2475,
+        "sha256": "4558593750481c007b243d92da567ac02fa9da7af571055a55354b909791697a"
+      },
+      {
+        "name": "camera_timestamps.csv",
+        "bytes": 99074,
+        "sha256": "b3f5e0a8c196cd4ad7763435ed92131de44c578ab6c73b5b245f851bda818435"
+      },
+      {
+        "name": "gps.csv",
+        "bytes": 7361,
+        "sha256": "de778441cb3a35defc6eaa8f8a301acdd8bab97a95d9be46547daee0648e0114"
+      },
+      {
+        "name": "health.csv",
+        "bytes": 6811,
+        "sha256": "1b42c18dafe4aa35449addc3124770f3ef8c6c2301366bc241f90c1b8906b28c"
+      },
+      {
+        "name": "imu.csv",
+        "bytes": 431088,
+        "sha256": "72f80d41d30ffc304d3d5015adc204eb93fd4649beb7fc685bc636f7421cf07a"
+      },
+      {
+        "name": "session.json",
+        "bytes": 2145,
+        "sha256": "b8da5ffdf1e9b153f576b456391db9c29d8f2a7bf501b92681886820d5827e99"
+      }
+    ],
+    "controls": {
+      "session": "20261025_170333",
+      "frames": 1112,
+      "focus_policy": {
+        "0": 1112
+      },
+      "focus_state": {
+        "0": 1112
+      },
+      "lens_state": {
+        "1": 1,
+        "0": 1111
+      },
+      "focus_distance_diopters": {
+        "min": 0.05,
+        "p05": 0.05,
+        "median": 0.05,
+        "p95": 0.05,
+        "max": 0.05
+      },
+      "ae_mode": {
+        "1": 1112
+      },
+      "ae_state": {
+        "1": 132,
+        "2": 980
+      },
+      "ae_compensation_steps": {
+        "0": 1112
+      },
+      "ae_step_ev": {
+        "0.1": 1112
+      },
+      "exposure_ms": {
+        "min": 9.991324,
+        "p05": 19.982648,
+        "median": 19.982648,
+        "p95": 19.982648,
+        "max": 19.982648
+      },
+      "iso": {
+        "min": 50.0,
+        "p05": 53.0,
+        "median": 56.0,
+        "p95": 62.0,
+        "max": 98.0
+      },
+      "request_readback_mismatches": {
+        "af_mode": 0,
+        "ae_compensation_steps": 0
+      }
+    },
+    "requestedFocusDiopters": {
+      "0.05": 1112
+    },
+    "video": {
+      "width": 1280,
+      "height": 720,
+      "durationSeconds": 74.1772111111111,
+      "frameRate": 14.991127104176499,
+      "declaredFrames": 1112,
+      "firstFrameDecoded": true,
+      "validation": "Container and first frame only; not a full decode audit"
+    }
+  }
+]

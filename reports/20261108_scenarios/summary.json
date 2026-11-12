@@ -1,0 +1,66 @@
+{
+  "scope": "scenario breakdown of LDW states and events; includes construction windows from review notes",
+  "curveSlopeRate": 0.15,
+  "straightSlopeRate": 0.05,
+  "scenes": {
+    "construction": {
+      "frames": 101,
+      "events": 3,
+      "status": {
+        "near": 19,
+        "clear": 40,
+        "unknown": 14,
+        "partial": 27,
+        "crossed": 1
+      }
+    },
+    "curve": {
+      "frames": 139,
+      "events": 1,
+      "status": {
+        "near": 30,
+        "partial": 59,
+        "clear": 46,
+        "crossed": 4
+      }
+    },
+    "no_line": {
+      "frames": 1432,
+      "events": 0,
+      "status": {
+        "unknown": 1432
+      }
+    },
+    "straight": {
+      "frames": 870,
+      "events": 19,
+      "status": {
+        "partial": 417,
+        "near": 92,
+        "clear": 361
+      }
+    },
+    "transition": {
+      "frames": 478,
+      "events": 15,
+      "status": {
+        "near": 60,
+        "partial": 241,
+        "clear": 175,
+        "crossed": 2
+      }
+    },
+    "unknown_geometry": {
+      "frames": 365,
+      "events": 15,
+      "status": {
+        "partial": 251,
+        "near": 81,
+        "crossed": 11,
+        "clear": 22
+      }
+    }
+  },
+  "totalFrames": 3385,
+  "totalEvents": 53
+}

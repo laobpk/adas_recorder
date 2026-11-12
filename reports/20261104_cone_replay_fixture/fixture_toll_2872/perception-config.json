@@ -1,0 +1,8 @@
+{
+  "analysisIntervalMs": 1000,
+  "renderPreview": false,
+  "coneExperiment": true,
+  "coneIntervalMs": 3000,
+  "coneTimingPolicy": "sequential after vehicle log; separate completion timestamp",
+  "fixture": true
+}

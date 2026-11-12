@@ -1,0 +1,128 @@
+{
+  "default": {
+    "rightLine": {
+      "slope": 0.55,
+      "intercept": 0.2265
+    },
+    "events": 42,
+    "bySide": {
+      "left": 19,
+      "right": 23
+    },
+    "status": {
+      "unknown": 1655,
+      "partial": 862,
+      "near": 239,
+      "clear": 620,
+      "crossed": 9
+    },
+    "rightHugEvents": [
+      {
+        "side": "right",
+        "start": 334.617,
+        "end": 342.816,
+        "frames": 9,
+        "minDistancePx": -36.9,
+        "crossedFrames": 0,
+        "containsCrossed": false,
+        "maxConsecutiveCrossed": 0,
+        "severity": "near"
+      },
+      {
+        "side": "right",
+        "start": 344.884,
+        "end": 348.017,
+        "frames": 4,
+        "minDistancePx": -22.8,
+        "crossedFrames": 0,
+        "containsCrossed": false,
+        "maxConsecutiveCrossed": 0,
+        "severity": "near"
+      }
+    ]
+  },
+  "click-341-snapped": {
+    "rightLine": {
+      "slope": 0.519,
+      "intercept": 0.2501
+    },
+    "events": 42,
+    "bySide": {
+      "left": 19,
+      "right": 23
+    },
+    "status": {
+      "unknown": 1662,
+      "partial": 857,
+      "near": 255,
+      "clear": 602,
+      "crossed": 9
+    },
+    "rightHugEvents": [
+      {
+        "side": "right",
+        "start": 335.617,
+        "end": 342.816,
+        "frames": 8,
+        "minDistancePx": -32.4,
+        "crossedFrames": 0,
+        "containsCrossed": false,
+        "maxConsecutiveCrossed": 0,
+        "severity": "near"
+      },
+      {
+        "side": "right",
+        "start": 344.884,
+        "end": 348.017,
+        "frames": 4,
+        "minDistancePx": -21.3,
+        "crossedFrames": 0,
+        "containsCrossed": false,
+        "maxConsecutiveCrossed": 0,
+        "severity": "near"
+      }
+    ]
+  },
+  "auto-336.684": {
+    "rightLine": {
+      "slope": 0.544,
+      "intercept": 0.2292
+    },
+    "events": 41,
+    "bySide": {
+      "left": 19,
+      "right": 22
+    },
+    "status": {
+      "unknown": 1655,
+      "partial": 865,
+      "near": 234,
+      "clear": 622,
+      "crossed": 9
+    },
+    "rightHugEvents": [
+      {
+        "side": "right",
+        "start": 334.617,
+        "end": 342.816,
+        "frames": 9,
+        "minDistancePx": -34.2,
+        "crossedFrames": 0,
+        "containsCrossed": false,
+        "maxConsecutiveCrossed": 0,
+        "severity": "near"
+      },
+      {
+        "side": "right",
+        "start": 344.884,
+        "end": 348.017,
+        "frames": 4,
+        "minDistancePx": -20.2,
+        "crossedFrames": 0,
+        "containsCrossed": false,
+        "maxConsecutiveCrossed": 0,
+        "severity": "near"
+      }
+    ]
+  }
+}

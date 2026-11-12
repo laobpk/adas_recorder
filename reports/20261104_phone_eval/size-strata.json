@@ -1,0 +1,66 @@
+{
+ "bands": {
+  "0-16px": {
+   "tp": 3,
+   "fp": 16,
+   "fn": 0,
+   "precision": 0.158,
+   "recall": 1.0
+  },
+  "16-24px": {
+   "tp": 6,
+   "fp": 18,
+   "fn": 1,
+   "precision": 0.25,
+   "recall": 0.857
+  },
+  "24-40px": {
+   "tp": 22,
+   "fp": 13,
+   "fn": 3,
+   "precision": 0.629,
+   "recall": 0.88
+  },
+  "40-infpx": {
+   "tp": 56,
+   "fp": 10,
+   "fn": 5,
+   "precision": 0.848,
+   "recall": 0.918
+  }
+ },
+ "cumulative": [
+  {
+   "minHeightPx": 0,
+   "tp": 87,
+   "fp": 57,
+   "fn": 9,
+   "precision": 0.604,
+   "recall": 0.906
+  },
+  {
+   "minHeightPx": 16,
+   "tp": 84,
+   "fp": 41,
+   "fn": 9,
+   "precision": 0.672,
+   "recall": 0.903
+  },
+  {
+   "minHeightPx": 24,
+   "tp": 78,
+   "fp": 23,
+   "fn": 8,
+   "precision": 0.772,
+   "recall": 0.907
+  },
+  {
+   "minHeightPx": 40,
+   "tp": 56,
+   "fp": 10,
+   "fn": 5,
+   "precision": 0.848,
+   "recall": 0.918
+  }
+ ]
+}

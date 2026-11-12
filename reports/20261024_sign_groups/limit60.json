@@ -1,0 +1,1138 @@
+{
+  "policy": {
+    "maxGapSeconds": 0.8,
+    "minimumScore": 0.85,
+    "minimumFrames": 2,
+    "maxSizeRatio": 3.0,
+    "maxCenterDiagonals": 2.0
+  },
+  "groups": [
+    {
+      "groupId": 0,
+      "sessionId": "20261023_073854",
+      "value": 60,
+      "firstSeen": 2030.0617777777777,
+      "observations": [
+        {
+          "sessionId": "20261023_073854",
+          "caseId": "frame-02-candidate-02",
+          "time": 2030.0617777777777,
+          "box": [
+            0.546875,
+            0.44722222222222224,
+            0.5734375,
+            0.4986111111111111
+          ],
+          "value": 60,
+          "reason": "single_value",
+          "mainEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.18554150000272784,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.97159,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    33.0,
+                    0.0
+                  ],
+                  [
+                    33.0,
+                    36.0
+                  ],
+                  [
+                    0.0,
+                    36.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.13188159999845084,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.95582,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    33.75,
+                    0.0
+                  ],
+                  [
+                    33.75,
+                    36.75
+                  ],
+                  [
+                    0.0,
+                    36.75
+                  ]
+                ]
+              ]
+            }
+          ],
+          "supplementEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.4502730000021984,
+              "readings": [
+                {
+                  "text": "出口",
+                  "score": 0.99967,
+                  "integerReading": null,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                },
+                {
+                  "text": "7",
+                  "score": 0.7518,
+                  "integerReading": 7,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    2.0,
+                    29.0
+                  ],
+                  [
+                    33.0,
+                    31.0
+                  ],
+                  [
+                    33.0,
+                    56.0
+                  ],
+                  [
+                    0.0,
+                    54.0
+                  ]
+                ],
+                [
+                  [
+                    0.0,
+                    47.0
+                  ],
+                  [
+                    30.0,
+                    46.0
+                  ],
+                  [
+                    30.0,
+                    73.0
+                  ],
+                  [
+                    0.0,
+                    73.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.21357110000099055,
+              "readings": [
+                {
+                  "text": "6",
+                  "score": 0.50048,
+                  "integerReading": 6,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                },
+                {
+                  "text": "出口",
+                  "score": 0.9999,
+                  "integerReading": null,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                },
+                {
+                  "text": "7",
+                  "score": 0.74255,
+                  "integerReading": 7,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    33.75,
+                    0.0
+                  ],
+                  [
+                    33.75,
+                    44.5
+                  ],
+                  [
+                    0.0,
+                    43.25
+                  ]
+                ],
+                [
+                  [
+                    1.25,
+                    33.0
+                  ],
+                  [
+                    33.0,
+                    32.75
+                  ],
+                  [
+                    33.0,
+                    54.75
+                  ],
+                  [
+                    1.5,
+                    55.0
+                  ]
+                ],
+                [
+                  [
+                    1.0,
+                    46.25
+                  ],
+                  [
+                    29.75,
+                    47.25
+                  ],
+                  [
+                    29.0,
+                    73.75
+                  ],
+                  [
+                    0.25,
+                    73.75
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "sessionId": "20261023_073854",
+          "caseId": "frame-03-candidate-03",
+          "time": 2030.5283666666667,
+          "box": [
+            0.6,
+            0.4083333333333333,
+            0.6375,
+            0.475
+          ],
+          "value": 60,
+          "reason": "single_value",
+          "mainEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.13752779999776976,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.98572,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    47.0,
+                    0.0
+                  ],
+                  [
+                    47.0,
+                    47.0
+                  ],
+                  [
+                    0.0,
+                    47.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.14419330000237096,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.97808,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    47.75,
+                    0.0
+                  ],
+                  [
+                    47.75,
+                    47.75
+                  ],
+                  [
+                    0.0,
+                    47.75
+                  ]
+                ]
+              ]
+            }
+          ],
+          "supplementEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.2088826999970479,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.96836,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                },
+                {
+                  "text": "出口",
+                  "score": 0.9999,
+                  "integerReading": null,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    47.0,
+                    0.0
+                  ],
+                  [
+                    47.0,
+                    51.0
+                  ],
+                  [
+                    0.0,
+                    49.0
+                  ]
+                ],
+                [
+                  [
+                    2.0,
+                    47.0
+                  ],
+                  [
+                    46.0,
+                    47.0
+                  ],
+                  [
+                    46.0,
+                    75.0
+                  ],
+                  [
+                    2.0,
+                    75.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.2045434000028763,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.96976,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                },
+                {
+                  "text": "出口",
+                  "score": 0.99994,
+                  "integerReading": null,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    47.75,
+                    0.0
+                  ],
+                  [
+                    47.75,
+                    49.5
+                  ],
+                  [
+                    0.0,
+                    47.5
+                  ]
+                ],
+                [
+                  [
+                    2.5,
+                    47.75
+                  ],
+                  [
+                    45.25,
+                    47.75
+                  ],
+                  [
+                    45.25,
+                    73.5
+                  ],
+                  [
+                    2.5,
+                    73.5
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "sessionId": "20261023_073854",
+          "caseId": "frame-04-candidate-04",
+          "time": 2031.061611111111,
+          "box": [
+            0.7625,
+            0.2833333333333333,
+            0.8390625,
+            0.40555555555555556
+          ],
+          "value": 60,
+          "reason": "single_value",
+          "mainEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.14829520000057528,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.99604,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    97.0,
+                    0.0
+                  ],
+                  [
+                    97.0,
+                    87.0
+                  ],
+                  [
+                    0.0,
+                    87.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.10386599999765167,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.99647,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    97.75,
+                    0.0
+                  ],
+                  [
+                    97.75,
+                    87.75
+                  ],
+                  [
+                    0.0,
+                    87.75
+                  ]
+                ]
+              ]
+            }
+          ],
+          "supplementEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.29393569999956526,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.99968,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                },
+                {
+                  "text": "出",
+                  "score": 0.99999,
+                  "integerReading": null,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                },
+                {
+                  "text": "口",
+                  "score": 0.96234,
+                  "integerReading": null,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    4.0,
+                    12.0
+                  ],
+                  [
+                    88.0,
+                    6.0
+                  ],
+                  [
+                    93.0,
+                    72.0
+                  ],
+                  [
+                    8.0,
+                    78.0
+                  ]
+                ],
+                [
+                  [
+                    11.0,
+                    98.0
+                  ],
+                  [
+                    47.0,
+                    99.0
+                  ],
+                  [
+                    46.0,
+                    133.0
+                  ],
+                  [
+                    10.0,
+                    131.0
+                  ]
+                ],
+                [
+                  [
+                    49.0,
+                    101.0
+                  ],
+                  [
+                    86.0,
+                    101.0
+                  ],
+                  [
+                    86.0,
+                    132.0
+                  ],
+                  [
+                    49.0,
+                    132.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.1922151999970083,
+              "readings": [
+                {
+                  "text": "60",
+                  "score": 0.99958,
+                  "integerReading": 60,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                },
+                {
+                  "text": "出",
+                  "score": 0.99999,
+                  "integerReading": null,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                },
+                {
+                  "text": "口",
+                  "score": 0.9562,
+                  "integerReading": null,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    1.75,
+                    13.0
+                  ],
+                  [
+                    87.0,
+                    5.25
+                  ],
+                  [
+                    93.0,
+                    71.5
+                  ],
+                  [
+                    7.75,
+                    79.25
+                  ]
+                ],
+                [
+                  [
+                    9.75,
+                    98.0
+                  ],
+                  [
+                    46.5,
+                    98.0
+                  ],
+                  [
+                    46.5,
+                    132.75
+                  ],
+                  [
+                    9.75,
+                    132.75
+                  ]
+                ],
+                [
+                  [
+                    52.5,
+                    100.5
+                  ],
+                  [
+                    86.25,
+                    102.25
+                  ],
+                  [
+                    84.75,
+                    133.75
+                  ],
+                  [
+                    51.0,
+                    132.0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "closed": false,
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null,
+      "lastSeen": 2031.061611111111,
+      "lastBox": [
+        0.7625,
+        0.2833333333333333,
+        0.8390625,
+        0.40555555555555556
+      ],
+      "expiresAt": 2031.861611111111
+    },
+    {
+      "groupId": 1,
+      "sessionId": "20261023_073854",
+      "value": 40,
+      "firstSeen": 2031.5282,
+      "observations": [
+        {
+          "sessionId": "20261023_073854",
+          "caseId": "frame-05-candidate-05",
+          "time": 2031.5282,
+          "box": [
+            0.5109375,
+            0.48055555555555557,
+            0.5296875,
+            0.5166666666666667
+          ],
+          "value": 40,
+          "reason": "single_value",
+          "mainEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.1409219999986817,
+              "readings": [
+                {
+                  "text": "40",
+                  "score": 0.9943,
+                  "integerReading": 40,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    23.25,
+                    0.0
+                  ],
+                  [
+                    23.25,
+                    26.15625
+                  ],
+                  [
+                    0.0,
+                    26.15625
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.11605869999766583,
+              "readings": [
+                {
+                  "text": "40",
+                  "score": 0.88342,
+                  "integerReading": 40,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    23.75,
+                    0.0
+                  ],
+                  [
+                    23.75,
+                    26.75
+                  ],
+                  [
+                    0.0,
+                    26.75
+                  ]
+                ]
+              ]
+            }
+          ],
+          "supplementEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.14262420000159182,
+              "readings": [],
+              "textBoxesCropPixels": null
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.2671820000032312,
+              "readings": [],
+              "textBoxesCropPixels": null
+            }
+          ]
+        },
+        {
+          "sessionId": "20261023_073854",
+          "caseId": "frame-06-candidate-06",
+          "time": 2032.0614333333333,
+          "box": [
+            0.5390625,
+            0.4583333333333333,
+            0.5640625,
+            0.5083333333333333
+          ],
+          "value": 40,
+          "reason": "single_value",
+          "mainEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.15133280000009108,
+              "readings": [
+                {
+                  "text": "40",
+                  "score": 0.98988,
+                  "integerReading": 40,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    31.0,
+                    0.0
+                  ],
+                  [
+                    31.0,
+                    35.0
+                  ],
+                  [
+                    0.0,
+                    35.0
+                  ]
+                ]
+              ]
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.1582879999987199,
+              "readings": [
+                {
+                  "text": "40",
+                  "score": 0.98604,
+                  "integerReading": 40,
+                  "signType": "unknown",
+                  "speedLimitKmh": null,
+                  "applicability": "unknown"
+                }
+              ],
+              "textBoxesCropPixels": [
+                [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    31.75,
+                    0.0
+                  ],
+                  [
+                    31.75,
+                    35.75
+                  ],
+                  [
+                    0.0,
+                    35.75
+                  ]
+                ]
+              ]
+            }
+          ],
+          "supplementEvidence": [
+            {
+              "scale": 1,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.16511599999648752,
+              "readings": [],
+              "textBoxesCropPixels": null
+            },
+            {
+              "scale": 4,
+              "recognitionOnly": false,
+              "elapsedSeconds": 0.161240599998564,
+              "readings": [],
+              "textBoxesCropPixels": null
+            }
+          ]
+        }
+      ],
+      "closed": false,
+      "applicability": "unknown",
+      "effectiveSpeedLimitKmh": null,
+      "lastSeen": 2032.0614333333333,
+      "lastBox": [
+        0.5390625,
+        0.4583333333333333,
+        0.5640625,
+        0.5083333333333333
+      ],
+      "expiresAt": 2032.8614333333333
+    }
+  ],
+  "unresolved": [
+    {
+      "sessionId": "20261023_073854",
+      "caseId": "frame-00-candidate-00",
+      "time": 2029.0619555555556,
+      "box": [
+        0.4953125,
+        0.4861111111111111,
+        0.5140625,
+        0.5194444444444445
+      ],
+      "value": null,
+      "reason": "insufficient",
+      "mainEvidence": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.45623560000240104,
+          "readings": [
+            {
+              "text": "6",
+              "score": 0.84513,
+              "integerReading": 6,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                23.25,
+                0.0
+              ],
+              [
+                23.25,
+                24.21875
+              ],
+              [
+                0.0,
+                24.21875
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.18759890000364976,
+          "readings": [
+            {
+              "text": "6",
+              "score": 0.73719,
+              "integerReading": 6,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                23.75,
+                0.0
+              ],
+              [
+                23.75,
+                24.75
+              ],
+              [
+                0.0,
+                24.75
+              ]
+            ]
+          ]
+        }
+      ],
+      "supplementEvidence": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.3805248999997275,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.23924560000159545,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ]
+    },
+    {
+      "sessionId": "20261023_073854",
+      "caseId": "frame-01-candidate-01",
+      "time": 2029.5285444444444,
+      "box": [
+        0.5140625,
+        0.475,
+        0.534375,
+        0.5152777777777777
+      ],
+      "value": null,
+      "reason": "insufficient",
+      "mainEvidence": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.13058649999584304,
+          "readings": [
+            {
+              "text": "19",
+              "score": 0.63267,
+              "integerReading": 19,
+              "signType": "unknown",
+              "speedLimitKmh": null,
+              "applicability": "unknown"
+            }
+          ],
+          "textBoxesCropPixels": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                25.1875,
+                0.0
+              ],
+              [
+                25.1875,
+                28.09375
+              ],
+              [
+                0.0,
+                28.09375
+              ]
+            ]
+          ]
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.19419850000122096,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ],
+      "supplementEvidence": [
+        {
+          "scale": 1,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.14105250000284286,
+          "readings": [],
+          "textBoxesCropPixels": null
+        },
+        {
+          "scale": 4,
+          "recognitionOnly": false,
+          "elapsedSeconds": 0.25781170000118436,
+          "readings": [],
+          "textBoxesCropPixels": null
+        }
+      ]
+    }
+  ],
+  "scope": "Geometric reading groups only; no sign identity guarantee, traffic regulation lifetime or lane applicability",
+  "inputHashes": [
+    "411008c0d3ceabb044aa37095bac94815818e32bc71e3dd02ee02a16f792118c",
+    "6afdb972b2d21f7ffd673a8469ad8910eafec1d7307909022e603347f8d23436",
+    "f94a12d836afce6343f40023a189992e63b9c3337348dca1f309eab819f56de3"
+  ]
+}

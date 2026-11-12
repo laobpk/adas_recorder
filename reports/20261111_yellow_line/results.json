@@ -1,0 +1,39 @@
+[
+  {
+    "time": 209.577,
+    "fit": {
+      "slope": -0.5653505067567546,
+      "intercept": 0.7592337943412146,
+      "inliers": 8,
+      "residual": 0.0019003378378376623,
+      "driftPx": 26.5
+    },
+    "points": 8
+  },
+  {
+    "time": 205.4,
+    "fit": {
+      "slope": -0.49978885135135337,
+      "intercept": 0.7185274141328842,
+      "inliers": 3,
+      "residual": 0.0018193975225224701,
+      "driftPx": 19.0
+    },
+    "points": 3
+  },
+  {
+    "time": 211.6,
+    "fit": null,
+    "points": 0
+  },
+  {
+    "time": 1000.0,
+    "fit": null,
+    "points": 0
+  },
+  {
+    "time": 3341.2,
+    "fit": null,
+    "points": 0
+  }
+]

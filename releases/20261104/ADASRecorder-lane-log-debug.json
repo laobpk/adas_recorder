@@ -1,0 +1,5 @@
+﻿{
+    "sha256":  "BDBCC0ED8B10C48088B4C18516FD06002C70D6356EFD7A9AEF9124960A43562C",
+    "modelsIncluded":  false,
+    "feature":  "laneRows in perception.jsonl; config laneLog"
+}

@@ -1,0 +1,14 @@
+{
+  "frames": 56,
+  "objects": 369,
+  "polygons": 327,
+  "localRelations": 44,
+  "shapeRelations": 17,
+  "params": {
+    "threshold": 0.35,
+    "roiTop": 0.35,
+    "roiBottom": 0.88
+  },
+  "samplesSha256": "d84cfbd03315615adca5c031d024422b03ca7f16f594d70adf2180c6f99351ee",
+  "modelSha256": "cd66a3e0087a7258ae07768cc02cb742eed93865727ae4c9baf969b8fa190696"
+}
