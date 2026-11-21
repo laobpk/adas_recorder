@@ -148,6 +148,12 @@ def _drift(line, prior):
                      for y in hb.ROWS) / len(hb.ROWS) * 1280, 1)
 
 
+def calibration_path(root, name):
+    root = Path(root).resolve()
+    directory = CALIB_DIR if root == PROJECT.parent.resolve() else root / 'calibration/sessions'
+    return directory / f'{name}.json'
+
+
 def save(root, name, payload):
     folder = _session(root, name)
     time = float(payload.get('time'))
@@ -184,7 +190,7 @@ def save(root, name, payload):
                       'source': 'default (not re-calibrated)'},
             'metricValidated': False,
             'notes': ['image-space only', 'manual clicks on a hug frame']}
-    path = CALIB_DIR / f'{name}.json'
+    path = calibration_path(root, name)
     if path.is_file():
         try:
             existing = json.loads(path.read_text(encoding='utf-8'))

@@ -21,17 +21,20 @@ button{cursor:pointer}
 <div id="bar">
   <button id="toggle">ADAS：关</button>
   <label class="small">会话 <select id="session"></select></label>
-  <label class="small">叠加刷新 <select id="rate">
+  <label class="small">请求频率 <select id="rate">
     <option value="0.1">10 Hz</option>
     <option value="0.2" selected>5 Hz</option>
     <option value="0.5">2 Hz</option>
     <option value="1">1 Hz</option>
   </select></label>
   <button id="jump">跳到 180s</button>
-  <span class="small">单帧推理约 120–160 ms；刷新率越高越吃 CPU。</span>
+  <label class="small"><input id="cone-crop" type="checkbox" autocomplete="off"> 中央补检（实验）</label>
+  <a href="/fcw-shadow/">影子跟车 / AEB</a>
 </div>
-<div id="wrap"><video id="video" controls preload="auto" src="/video/20261106_073531"></video><canvas id="hud"></canvas></div>
-<p class="small">绿=机动车，橙=行人，品红=非机动车，黄=施工锥桶，青=车道行段，左上=LDW，右上=限速。检测在服务端按需计算，状态栏显示推理耗时与刷新率。</p>
+<p id="cone-crop-info" class="small" hidden aria-live="off"></p>
+<p id="limit-info">限速牌候选：— · 本车道适用限速：未知</p>
+<div id="wrap"><video id="video" controls preload="auto"></video><canvas id="hud"></canvas></div>
+<p class="small">绿=机动车，橙=行人，品红=非机动车，黄=施工锥桶，青=车道行段，左上=LDW。检测在服务端按需计算；旧会话/过期响应会被丢弃。</p>
 <script>
 const video=document.getElementById('video');
 const canvas=document.getElementById('hud');
@@ -40,26 +43,149 @@ const toggle=document.getElementById('toggle');
 const status=document.getElementById('status');
 const sessionSelect=document.getElementById('session');
 const rateSelect=document.getElementById('rate');
-let enabled=true,lastFetch=-99,inFlight=false,pendingTime=null,current=null;
+const limitInfo=document.getElementById('limit-info');
+const coneCrop=document.getElementById('cone-crop');
+const coneCropInfo=document.getElementById('cone-crop-info');
+const CONE_NEIGHBOR_GAP=0.45;
+const CONE_NEIGHBOR_IOU=0.25;
+// At 1 Hz the next request starts one video second after the previous one.
+const MAX_LAYER_AGE=2.0;
+const PREVIOUS_RESULT_AGE=0.5;
+const MAX_DECODE_DELTA=0.10;
+const EMPTY_LIMIT='限速牌候选：— · 本车道适用限速：未知';
+
+let enabled=true;
+let current=null;
+let controller=null;
+let lastFetch=-Infinity;
+let responseTimes=[];
+let coneObservation=null;
+
+function clearLayer(){
+  current=null;
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  limitInfo.textContent=EMPTY_LIMIT;
+  coneObservation=null;
+  coneCropInfo.textContent='等待中央补检结果…';
+}
 
 function draw(){
   requestAnimationFrame(draw);
-  canvas.width=video.videoWidth||canvas.width;
-  canvas.height=video.videoHeight||canvas.height;
-  if(!enabled){ctx.clearRect(0,0,canvas.width,canvas.height);return;}
-  const rate=Number(rateSelect.value);
-  if(video.readyState>=2&&Math.abs(video.currentTime-lastFetch)>=rate) request(video.currentTime);
-  if(current) drawText();
+  if(video.videoWidth&&canvas.width!==video.videoWidth) canvas.width=video.videoWidth;
+  if(video.videoHeight&&canvas.height!==video.videoHeight) canvas.height=video.videoHeight;
+  if(!enabled||video.seeking)return;
+  if(current&&Math.abs(video.currentTime-current.time)>MAX_LAYER_AGE){
+    clearLayer();
+    status.textContent='等待当前画面分析…';
+  }
+  if(Math.abs(video.currentTime-lastFetch)>=Number(rateSelect.value))request(video.currentTime);
+  if(current){
+    drawText();
+    updatePlaybackStatus();
+  }
 }
 
 function request(time){
-  if(inFlight){pendingTime=time;return;}
-  inFlight=true;lastFetch=time;
-  fetch(`/api/adas/frame?session=${encodeURIComponent(sessionSelect.value)}&time=${time.toFixed(3)}`)
-    .then(r=>r.json())
-    .then(data=>{current=data;status.textContent=`${data.time.toFixed(1)}s · ${data.computeMs}ms · ${(1/Number(rateSelect.value)).toFixed(0)}Hz`;})
-    .catch(()=>{status.textContent='请求失败';})
-    .finally(()=>{inFlight=false;if(pendingTime!==null){const next=pendingTime;pendingTime=null;if(Math.abs(next-lastFetch)>=0.05)request(next);}});
+  const session=sessionSelect.value;
+  if(!enabled||video.seeking||video.readyState<2||controller||!session||!Number.isFinite(time))return;
+  const token=new AbortController();
+  controller=token;
+  lastFetch=time;
+  const cropQuery=coneCrop.checked?'&coneCrop=1':'';
+  fetch(`/api/adas/frame?session=${encodeURIComponent(session)}&time=${time.toFixed(3)}${cropQuery}`,{signal:token.signal})
+    .then(response=>{
+      if(!response.ok)throw new Error('HTTP '+response.status);
+      return response.json();
+    })
+    .then(data=>{
+      if(controller!==token||video.seeking)return;
+      if(!data||data.session!==session||session!==sessionSelect.value)throw new Error('会话不匹配');
+      if(!Number.isFinite(data.time)||Math.abs(data.time-time)>MAX_DECODE_DELTA)throw new Error('帧时间不匹配');
+      if(Math.abs(video.currentTime-data.time)>MAX_LAYER_AGE){
+        clearLayer();
+        status.textContent='等待当前画面分析…';
+        return;
+      }
+      current=data;
+      updateLimit(data.limitEvidence);
+      updateConeCrop(data);
+      responseTimes.push(performance.now());
+      if(responseTimes.length>10)responseTimes.shift();
+      updatePlaybackStatus();
+    })
+    .catch(error=>{
+      if(controller!==token)return;
+      clearLayer();
+      status.textContent='不可用：'+error.message;
+    })
+    .finally(()=>{
+      if(controller===token)controller=null;
+    });
+}
+
+function updatePlaybackStatus(){
+  const span=responseTimes[responseTimes.length-1]-responseTimes[0];
+  const hz=span>0?(responseTimes.length-1)/(span/1000):0;
+  const age=Math.abs(video.currentTime-current.time);
+  const caption=age>PREVIOUS_RESULT_AGE?'上次分析 ':'';
+  const message=`${caption}${current.time.toFixed(1)}s · ${current.computeMs}ms · 完成 ${hz.toFixed(1)}Hz · 源帧差 ${age.toFixed(1)}s`;
+  if(status.textContent!==message)status.textContent=message;
+}
+
+function updateLimit(evidence){
+  const values=Array.isArray(evidence?.candidates)
+    ? evidence.candidates.map(candidate=>candidate.value).filter(Number.isFinite)
+    : [];
+  limitInfo.textContent=values.length
+    ? `限速牌候选（离线 OCR）：${values.join(' / ')} km/h · 本车道适用限速：未知`
+    : EMPTY_LIMIT;
+}
+
+function coneBoxIoU(a,b){
+  const overlap=Math.max(0,Math.min(a[2],b[2])-Math.max(a[0],b[0]))
+    *Math.max(0,Math.min(a[3],b[3])-Math.max(a[1],b[1]));
+  const union=(a[2]-a[0])*(a[3]-a[1])+(b[2]-b[0])*(b[3]-b[1])-overlap;
+  return union>0?overlap/union:0;
+}
+
+function observeConeCrop(previous,session,sourceTime,next){
+  const boxes=next.map(item=>({...item,consecutive:false}));
+  if(previous?.session!==session)return {session,sourceTime,boxes};
+  const gap=sourceTime-previous.sourceTime;
+  if(gap===0)return previous;
+  if(gap<0||gap>CONE_NEIGHBOR_GAP)return {session,sourceTime,boxes};
+  const edges=[];
+  boxes.forEach((item,index)=>{
+    previous.boxes.forEach((prior,priorIndex)=>{
+      const overlap=coneBoxIoU(item.box,prior.box);
+      if(overlap>=CONE_NEIGHBOR_IOU)edges.push({overlap,index,priorIndex});
+    });
+  });
+  const usedPrior=new Set();
+  edges.sort((a,b)=>b.overlap-a.overlap);
+  for(const {index,priorIndex} of edges){
+    if(boxes[index].consecutive||usedPrior.has(priorIndex))continue;
+    usedPrior.add(priorIndex);
+    boxes[index].consecutive=true;
+  }
+  return {session,sourceTime,boxes};
+}
+
+function updateConeCrop(data){
+  if(!coneCrop.checked)return;
+  const crop=data.coneSupplement;
+  if(crop?.status!=='observed'||!Array.isArray(crop.boxes)||
+     !Number.isFinite(crop.sourceTime)||Math.abs(crop.sourceTime-data.time)>.002){
+    coneObservation=null;
+    coneCropInfo.textContent=crop?.status==='baseline_unavailable'
+      ? '中央补检未运行：当前无全图锥桶检测。'
+      : '中央补检暂不可用。';
+    return;
+  }
+  coneObservation=observeConeCrop(coneObservation,data.session,crop.sourceTime,crop.boxes);
+  const boxes=coneObservation.boxes;
+  const continuous=boxes.filter(item=>item.consecutive).length;
+  coneCropInfo.textContent=`补检候选 ${boxes.length} 个，连续观测 ${continuous} 个 · ${crop.extraMs} ms · 紫色虚线＝单次，实线＝连续`;
 }
 
 function drawText(){
@@ -73,6 +199,15 @@ function drawText(){
   for(const p of d.people||[]) box(p.box[0],p.box[1],p.box[2],p.box[3],p.label==='行人'?'#ffa53d':'#ff5df0',`${p.label} ${(p.score*100)|0}%`);
   for(const l of d.lights||[]) box(l.box[0],l.box[1],l.box[2],l.box[3],{red:'#ff3b3b',green:'#2bff88',yellow:'#ffd53d'}[l.colour]||'#fff',`红绿灯 ${{red:'红',green:'绿',yellow:'黄'}[l.colour]||'?'}`);
   for(const c of d.cones||[]) box(c.box[0],c.box[1],c.box[2],c.box[3],'#ffd23f',`锥桶 ${(c.score*100)|0}%`);
+  if(coneCrop.checked&&coneObservation){
+    for(const item of coneObservation.boxes){
+      ctx.setLineDash(item.consecutive?[]:[4,3]);
+      const [x1,y1,x2,y2]=item.box;
+      ctx.strokeStyle=item.consecutive?'#c9b2ff':'#b98bff';
+      ctx.strokeRect(x1*w,y1*h,(x2-x1)*w,(y2-y1)*h);
+    }
+    ctx.setLineDash([]);
+  }
   ctx.fillStyle='rgba(8,14,20,0.72)';ctx.fillRect(10,10,Math.min(430,w*0.4),92);
   ctx.font=`${Math.max(14,w/60)}px system-ui`;ctx.fillStyle='#e8f0f7';ctx.fillText('LDW',20,34);
   let i=0;
@@ -90,24 +225,55 @@ function drawText(){
   let bannerY=12;
   if(near){ctx.fillStyle='rgba(255,150,40,0.9)';ctx.fillRect(w/2-170,bannerY,340,38);ctx.fillStyle='#1a1205';ctx.fillText('车道紧贴：偏离预警',w/2-150,bannerY+26);bannerY+=46;}
   if(crossed){ctx.fillStyle='rgba(230,30,30,0.92)';ctx.fillRect(w/2-150,bannerY,300,38);ctx.fillStyle='#fff';ctx.fillText('车道偏离提示',w/2-78,bannerY+26);}
-  const x=w-230,y=12;ctx.fillStyle='rgba(8,14,20,0.72)';ctx.fillRect(x,y,220,60);
+  const x=w-230,y=12;
   ctx.font=`${Math.max(13,w/75)}px system-ui`;
-  const limit=d.limit;let text='限速：—',color='#e8f0f7';
-  if(limit){if(limit.stale){text=`限速：—（上次 ${limit.value}）`;color='#ffb347';}else{text='限速：'+limit.value;}}
-  ctx.fillStyle=color;ctx.fillText(text,x+12,y+28);
+  if(d.coneStatus==='history'||d.coneStatus==='history_empty'){
+    ctx.fillStyle='#ffb347';ctx.fillText(`锥桶：历史回放 ${(d.coneSource&&d.coneSource.age!=null)?d.coneSource.age.toFixed(1)+'s 前':''}`,x+12,y+48);
+  }else if(d.coneStatus==='unavailable'){
+    ctx.fillStyle='#ff7b7b';ctx.fillText('锥桶：不可用',x+12,y+48);
+  }
 }
 
-function start(){enabled=!enabled;toggle.classList.toggle('on',enabled);toggle.textContent='ADAS：'+(enabled?'开':'关');status.textContent=enabled?'启动中…':'已关闭';if(enabled){lastFetch=-99;request(video.currentTime);}}
+function reset(message){
+  const previous=controller;
+  controller=null;
+  if(previous)previous.abort();
+  lastFetch=-Infinity;
+  responseTimes=[];
+  clearLayer();
+  status.textContent=message;
+}
+
+function start(){
+  enabled=!enabled;
+  coneCropInfo.hidden=!coneCrop.checked||!enabled;
+  toggle.classList.toggle('on',enabled);
+  toggle.textContent='ADAS：'+(enabled?'开':'关');
+  if(enabled){reset('等待当前画面分析…');request(video.currentTime);}else{reset('已关闭');}
+}
+coneCrop.onchange=()=>{
+  coneCropInfo.hidden=!coneCrop.checked||!enabled;
+  reset(enabled?'等待当前画面分析…':'已关闭');
+  if(enabled)request(video.currentTime);
+};
 toggle.onclick=start;
 toggle.classList.add('on');toggle.textContent='ADAS：开';status.textContent='准备中…';
-video.addEventListener('loadedmetadata',()=>{lastFetch=-99;if(enabled)request(video.currentTime);});
-video.addEventListener('seeked',()=>{if(enabled)request(video.currentTime);});
+video.addEventListener('seeking',()=>{
+  if(enabled)reset('定位视频…');
+});
+video.addEventListener('seeked',()=>{
+  if(enabled)request(video.currentTime);
+});
 fetch('/api/sessions').then(r=>r.json()).then(list=>{
   sessionSelect.innerHTML=list.map(s=>`<option value="${s.id}">${s.id}</option>`).join('');
   const saved=localStorage.getItem('adasSession');if(saved&&list.some(s=>s.id===saved))sessionSelect.value=saved;
   if(sessionSelect.value){video.src='/video/'+sessionSelect.value;}
 });
-sessionSelect.onchange=()=>{localStorage.setItem('adasSession',sessionSelect.value);video.src='/video/'+sessionSelect.value;lastFetch=-99;if(enabled)request(video.currentTime);};
+sessionSelect.onchange=()=>{
+  localStorage.setItem('adasSession',sessionSelect.value);
+  reset('切换会话…');
+  video.src='/video/'+sessionSelect.value;
+};
 document.getElementById('jump').onclick=()=>{video.currentTime=180;};
 requestAnimationFrame(draw);
 </script>

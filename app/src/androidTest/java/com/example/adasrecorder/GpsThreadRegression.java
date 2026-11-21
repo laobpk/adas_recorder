@@ -17,6 +17,8 @@ public final class GpsThreadRegression extends Instrumentation {
     private boolean coneFailure;
     private String coneTest;
     private int testSeconds=15;
+    private String performanceMode;
+    private String performanceThreads;
     private String previewTest;
     private boolean jointBench;
     private boolean outputBench;
@@ -35,6 +37,8 @@ public final class GpsThreadRegression extends Instrumentation {
     @Override public void onCreate(Bundle arguments) {
         super.onCreate(arguments);
         testSeconds=arguments==null?15:Math.max(5,Math.min(60,Integer.parseInt(arguments.getString("testSeconds","15"))));
+        performanceMode=arguments==null?null:arguments.getString("performanceMode");
+        performanceThreads=arguments==null?"4":arguments.getString("inferenceThreads","4");
         previewTest=arguments==null?null:arguments.getString("previewTest");
         coneFailure=arguments!=null && "true".equals(arguments.getString("coneFailure"));
         coneTest=arguments==null?null:arguments.getString("coneTest");
@@ -59,6 +63,10 @@ public final class GpsThreadRegression extends Instrumentation {
     }
 
     @Override public void onStart() {
+        if(performanceMode!=null){
+            CameraPerformanceBenchmark.run(this,performanceMode,performanceThreads,cadenceMs==0?100:cadenceMs,testSeconds);
+            return;
+        }
         if(coneFailure){ConeFailureRegression.run(this);return;}
         if(coneRgb){ConeRgbRegression.run(this);return;}
         if(coneDecode){ConeDecodeRegression.run(this);return;}

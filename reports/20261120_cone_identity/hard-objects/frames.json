@@ -1,0 +1,121 @@
+[
+  {
+    "id": "toll-posts",
+    "session": "20261020_073333",
+    "requested": 847.5,
+    "pts": 847.4983222222222,
+    "roiPx": [
+      215,
+      393,
+      330,
+      485
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "rgbSha256": "b3f809aa2c6e3e38fe3d5131417738bb87eee44ee32bbdc61369e885f83f0a0b"
+  },
+  {
+    "id": "occluded-cone",
+    "session": "20261020_073333",
+    "requested": 2692.5,
+    "pts": 2692.511788888889,
+    "roiPx": [
+      108,
+      409,
+      172,
+      578
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "rgbSha256": "96d69126cf1ab42d83184edfcaf8f8b07f0dbaedd746c01a847a5631c2f3c1a8"
+  },
+  {
+    "id": "junction-posts",
+    "session": "20261020_073333",
+    "requested": 2932.5,
+    "pts": 2932.4724333333334,
+    "roiPx": [
+      628,
+      435,
+      960,
+      625
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "rgbSha256": "00db6fc4db89aa26819bfc7df5976c1b55abfa30f594d36d369dc4d1dcd5f217"
+  },
+  {
+    "id": "work-truck-cones",
+    "session": "20261103_073507",
+    "requested": 2199.046,
+    "pts": 2199.045922222222,
+    "roiPx": [
+      602,
+      339,
+      1075,
+      519
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "rgbSha256": "ba863f06bc5da1ca915ea7c0dcb1f8ef9e42b6f3e2abfa0b2741778f24a9fee2"
+  },
+  {
+    "id": "far-lane-cones",
+    "session": "20261106_073531",
+    "requested": 1743.448,
+    "pts": 1743.4482777777778,
+    "roiPx": [
+      779,
+      336,
+      1055,
+      414
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "rgbSha256": "4831f269d136ebded5c415154e55224f1abc10dfb46c909053b74710b0a894d8"
+  },
+  {
+    "id": "toll-partial-cone",
+    "session": "20261023_073854",
+    "requested": 802.5,
+    "pts": 802.4735888888889,
+    "roiPx": [
+      1068,
+      365,
+      1145,
+      478
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "rgbSha256": "cc0f4c00e9a3998693873ea5f0f6a899acbd527912343896dd044fe19a004437"
+  },
+  {
+    "id": "maintenance-distant-cones",
+    "session": "20261023_073854",
+    "requested": 832.5,
+    "pts": 832.4683444444445,
+    "roiPx": [
+      449,
+      394,
+      608,
+      440
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "rgbSha256": "1703316608ad888dd5691b19b3eeab83f7f1d5ca39c4f75a2a69c0fe0fff89c5"
+  }
+]

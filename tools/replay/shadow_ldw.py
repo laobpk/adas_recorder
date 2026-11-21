@@ -11,6 +11,7 @@ Offline observation only; no steering, braking or in-car warning.
 """
 import bisect
 import json
+from pathlib import Path
 
 import numpy as np
 
@@ -27,18 +28,32 @@ SPEED_GATE_MPS = 4.17  # 15 km/h: parking manoeuvres and garages are out of scop
 SIDES = {'left': hb.line_from(hb.LEFT_POINTS), 'right': hb.line_from(hb.RIGHT_POINTS)}
 
 
-def load_speeds():
+def load_speeds(folder=None, *, with_fix_time=False):
     import csv
-    origin = int(next(csv.DictReader((hb.SESSION / 'camera_timestamps.csv').open()))['sensor_timestamp_ns'])
+    folder = Path(folder) if folder is not None else hb.SESSION
+    path = folder / 'gps.csv'
+    if not path.is_file():
+        return []
+    with (folder / 'camera_timestamps.csv').open(encoding='utf-8-sig', newline='') as stream:
+        origin = int(next(csv.DictReader(stream))['sensor_timestamp_ns'])
     speeds = []
-    path = hb.SESSION / 'gps.csv'
-    if path.is_file():
-        for row in csv.DictReader(path.open(encoding='utf-8')):
+    with path.open(encoding='utf-8-sig', newline='') as stream:
+        for row in csv.DictReader(stream):
             try:
-                speeds.append(((int(row['elapsed_ns']) - origin) / 1e9, float(row['speed_mps'])))
-            except (KeyError, ValueError):
+                elapsed = int(row['elapsed_ns'])
+                arrival = (elapsed - origin) / 1e9
+                value = float(row['speed_mps'])
+            except (KeyError, TypeError, ValueError):
                 continue
-    speeds.sort()
+            if with_fix_time:
+                try:
+                    fix = (int(row.get('location_elapsed_ns') or elapsed) - origin) / 1e9
+                except (TypeError, ValueError):
+                    fix = float('nan')
+                speeds.append((arrival, value, fix))
+            else:
+                speeds.append((arrival, value))
+    speeds.sort(key=lambda sample: sample[0])
     return speeds
 
 
@@ -170,9 +185,14 @@ def make_event(side, run):
             'severity': 'crossed' if longest >= MIN_FRAMES else 'near'}
 
 
-def load_lines():
-    """Session-specific calibration if present, otherwise the default corridor."""
-    path = hb.ROOT / 'calibration/sessions' / f'{hb.SESSION.name}.json'
+def load_lines(session=None):
+    """Session-specific calibration if present, otherwise the default corridor.
+
+    Callers that must not guess (the ADAS page) pass a session and treat the
+    'default' source as uncalibrated instead of presenting it as measured.
+    """
+    session = Path(session) if session is not None else hb.SESSION
+    path = hb.ROOT / 'calibration/sessions' / f'{session.name}.json'
     if path.is_file():
         data = json.loads(path.read_text(encoding='utf-8'))
         return {'left': data['left'], 'right': data['right']}, 'session'

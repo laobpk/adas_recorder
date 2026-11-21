@@ -1,0 +1,44 @@
+{
+  "scope": "Retention of already-detected, individually reviewed boxes. No exhaustive recall or precision.",
+  "frames": 20,
+  "candidates": 48,
+  "sites": 9,
+  "modelSha256": "67c8dd8922fa793a0577297c8936de1fc5decaebfb7c79c1f9a7aa1542f93faf",
+  "cutoff": 0.74,
+  "splits": {
+    "development": {
+      "frames": 5,
+      "all": {
+        "tail_light": 2,
+        "cone": 12,
+        "vehicle_edge": 1
+      },
+      "retained": {
+        "tail_light": 1,
+        "cone": 7
+      }
+    },
+    "fixed_regression": {
+      "frames": 9,
+      "all": {
+        "reflection": 7,
+        "cone": 15
+      },
+      "retained": {
+        "cone": 6
+      }
+    },
+    "cross_date_check": {
+      "frames": 6,
+      "all": {
+        "cone": 8,
+        "uncertain": 1,
+        "reflection": 2
+      },
+      "retained": {
+        "cone": 5,
+        "uncertain": 1
+      }
+    }
+  }
+}

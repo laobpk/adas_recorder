@@ -1,0 +1,78 @@
+{
+  "scope": "Diagnostic lower cutoff only. Extra proposals are not all labelled.",
+  "comparison": [
+    0.5,
+    0.35
+  ],
+  "matchIoU": 0.3,
+  "frames": [
+    {
+      "frame": "toll-posts",
+      "source": "20261020_073333",
+      "pts": 847.4983222222222,
+      "originalCount": 3,
+      "probeCount": 3,
+      "recovered": [],
+      "lost": []
+    },
+    {
+      "frame": "occluded-cone",
+      "source": "20261020_073333",
+      "pts": 2692.511788888889,
+      "originalCount": 1,
+      "probeCount": 1,
+      "recovered": [],
+      "lost": []
+    },
+    {
+      "frame": "junction-posts",
+      "source": "20261020_073333",
+      "pts": 2932.4724333333334,
+      "originalCount": 1,
+      "probeCount": 3,
+      "recovered": [
+        "junction-posts-2",
+        "junction-posts-4"
+      ],
+      "lost": []
+    },
+    {
+      "frame": "work-truck-cones",
+      "source": "20261103_073507",
+      "pts": 2199.045922222222,
+      "originalCount": 3,
+      "probeCount": 3,
+      "recovered": [],
+      "lost": []
+    },
+    {
+      "frame": "far-lane-cones",
+      "source": "20261106_073531",
+      "pts": 1743.4482777777778,
+      "originalCount": 2,
+      "probeCount": 2,
+      "recovered": [],
+      "lost": []
+    },
+    {
+      "frame": "toll-partial-cone",
+      "source": "20261023_073854",
+      "pts": 802.4735888888889,
+      "originalCount": 1,
+      "probeCount": 1,
+      "recovered": [],
+      "lost": []
+    },
+    {
+      "frame": "maintenance-distant-cones",
+      "source": "20261023_073854",
+      "pts": 832.4683444444445,
+      "originalCount": 3,
+      "probeCount": 4,
+      "recovered": [
+        "maintenance-distant-cones-1"
+      ],
+      "lost": []
+    }
+  ]
+}

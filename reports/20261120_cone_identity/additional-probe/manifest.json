@@ -1,0 +1,148 @@
+{
+  "scope": "Candidate identity review on selected frames. No exhaustive object annotation.",
+  "threshold": 0.5,
+  "modelSha256": "67c8dd8922fa793a0577297c8936de1fc5decaebfb7c79c1f9a7aa1542f93faf",
+  "classes": [
+    "cone",
+    "delineator",
+    "traffic_light",
+    "tail_light",
+    "reflection",
+    "impact_cushion",
+    "vehicle_edge",
+    "other",
+    "uncertain"
+  ],
+  "frames": [
+    {
+      "id": "f01",
+      "split": "additional_date_probe",
+      "session": "20261031_175639",
+      "group": "mined_candidates",
+      "videoPts": 832.4807555555556,
+      "rgbSha256": "45748aa43f464ca2f613042adb853ceb49ca56356b526ec4d03b5f2ac942035a",
+      "candidates": [
+        {
+          "id": "f01-1",
+          "box": [
+            0.3583562672138214,
+            0.4589434266090393,
+            0.3697912096977234,
+            0.5074030756950378
+          ],
+          "score": 0.6305571794509888
+        },
+        {
+          "id": "f01-2",
+          "box": [
+            0.3708657920360565,
+            0.4562698304653168,
+            0.38057687878608704,
+            0.4998400807380676
+          ],
+          "score": 0.5028651356697083
+        }
+      ]
+    },
+    {
+      "id": "f02",
+      "split": "additional_date_probe",
+      "session": "20261031_175639",
+      "group": "mined_candidates",
+      "videoPts": 2227.506711111111,
+      "rgbSha256": "99f39b5ec25f9d2aefd720c4558fc9eadca69a3d93e494e6314a17412e947ff9",
+      "candidates": [
+        {
+          "id": "f02-1",
+          "box": [
+            0.5465840101242065,
+            0.431723415851593,
+            0.5546739101409912,
+            0.4585515260696411
+          ],
+          "score": 0.6401782035827637
+        }
+      ]
+    },
+    {
+      "id": "f03",
+      "split": "additional_date_probe",
+      "session": "20261020_073333",
+      "group": "mined_candidates",
+      "videoPts": 847.4983222222222,
+      "rgbSha256": "b3f809aa2c6e3e38fe3d5131417738bb87eee44ee32bbdc61369e885f83f0a0b",
+      "candidates": [
+        {
+          "id": "f03-1",
+          "box": [
+            0.18615104258060455,
+            0.5913052558898926,
+            0.19776758551597595,
+            0.6301383972167969
+          ],
+          "score": 0.5722675919532776
+        },
+        {
+          "id": "f03-2",
+          "box": [
+            0.2065078765153885,
+            0.5855590105056763,
+            0.21937210857868195,
+            0.6301905512809753
+          ],
+          "score": 0.6420549154281616
+        },
+        {
+          "id": "f03-3",
+          "box": [
+            0.23096545040607452,
+            0.5918301343917847,
+            0.244206503033638,
+            0.640283465385437
+          ],
+          "score": 0.7069032788276672
+        }
+      ]
+    },
+    {
+      "id": "f04",
+      "split": "additional_date_probe",
+      "session": "20261020_073333",
+      "group": "mined_candidates",
+      "videoPts": 2692.511788888889,
+      "rgbSha256": "96d69126cf1ab42d83184edfcaf8f8b07f0dbaedd746c01a847a5631c2f3c1a8",
+      "candidates": [
+        {
+          "id": "f04-1",
+          "box": [
+            0.10175655782222748,
+            0.6221270561218262,
+            0.12917087972164154,
+            0.7327139377593994
+          ],
+          "score": 0.7416902780532837
+        }
+      ]
+    },
+    {
+      "id": "f05",
+      "split": "additional_date_probe",
+      "session": "20261020_073333",
+      "group": "mined_candidates",
+      "videoPts": 2932.4724333333334,
+      "rgbSha256": "00db6fc4db89aa26819bfc7df5976c1b55abfa30f594d36d369dc4d1dcd5f217",
+      "candidates": [
+        {
+          "id": "f05-1",
+          "box": [
+            0.5454146862030029,
+            0.6499403715133667,
+            0.5666193962097168,
+            0.7683669328689575
+          ],
+          "score": 0.6913816332817078
+        }
+      ]
+    }
+  ]
+}

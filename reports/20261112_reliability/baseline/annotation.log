@@ -1,0 +1,27 @@
+test_asset_integrity_and_unknown (test_annotations.AnnotationTests.test_asset_integrity_and_unknown) ... ok
+test_http_save_and_origin (test_annotations.AnnotationTests.test_http_save_and_origin) ... ok
+test_reject_bad_box_and_missing_reviewer (test_annotations.AnnotationTests.test_reject_bad_box_and_missing_reviewer) ... ok
+test_save_revision_and_history (test_annotations.AnnotationTests.test_save_revision_and_history) ... ok
+test_second_dataset_and_unknown_set (test_annotations.AnnotationTests.test_second_dataset_and_unknown_set) ... ok
+test_matches_and_counts_false_positive (test_phone_eval.PhoneEvaluationTests.test_matches_and_counts_false_positive) ... ok
+test_missing_observation_raises (test_phone_eval.PhoneEvaluationTests.test_missing_observation_raises) ... ok
+test_normalizes_pixel_boxes (test_phone_eval.PhoneEvaluationTests.test_normalizes_pixel_boxes) ... ok
+test_rejects_invalid_box (test_phone_eval.PhoneEvaluationTests.test_rejects_invalid_box) ... ok
+test_rejects_pc_dataset (test_phone_eval.PhoneEvaluationTests.test_rejects_pc_dataset) ... ok
+test_skips_unconfirmed (test_phone_eval.PhoneEvaluationTests.test_skips_unconfirmed) ... ok
+test_asset_rejects_escape_and_unlisted_image (test_lane_check.LaneCheckTests.test_asset_rejects_escape_and_unlisted_image) ... ok
+test_boolean_coordinate_rejected (test_lane_check.LaneCheckTests.test_boolean_coordinate_rejected) ... ok
+test_http_roundtrip (test_lane_check.LaneCheckTests.test_http_roundtrip) ... ok
+test_lane_change_frame_can_skip_boundaries (test_lane_check.LaneCheckTests.test_lane_change_frame_can_skip_boundaries) ... ok
+test_legacy_five_way_entry_is_converted (test_lane_check.LaneCheckTests.test_legacy_five_way_entry_is_converted) ... ok
+test_read_only_accepted_frames_and_near_vehicles (test_lane_check.LaneCheckTests.test_read_only_accepted_frames_and_near_vehicles) ... ok
+test_save_per_side_and_validation (test_lane_check.LaneCheckTests.test_save_per_side_and_validation) ... ok
+test_boxes_are_normalized_and_ordered (test_nov6_fixed_samples.FixedSampleTests.test_boxes_are_normalized_and_ordered) ... ok
+test_counts_and_ids (test_nov6_fixed_samples.FixedSampleTests.test_counts_and_ids) ... ok
+test_images_exist (test_nov6_fixed_samples.FixedSampleTests.test_images_exist) ... ok
+test_labels_and_alignment (test_nov6_fixed_samples.FixedSampleTests.test_labels_and_alignment) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.696s
+
+OK

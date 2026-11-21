@@ -1,0 +1,9 @@
+{
+  "mode": "video",
+  "inferenceThreads": 4,
+  "intervalMs": 100,
+  "requestedSeconds": 30,
+  "startedNs": 1342163377032423,
+  "stopRequestedNs": 1342193377499860,
+  "stoppedNs": 1342194570377203
+}

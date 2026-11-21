@@ -7,7 +7,12 @@ final class AnalysisCadence {
  static int optionFor(int millis){int n=normalize(millis);return n==500?3:n==2000?1:n==3000?2:0;}
  private final long intervalNs;
  private long lastNs=Long.MIN_VALUE;
- AnalysisCadence(int millis){intervalNs=normalize(millis)*1000000L;}
+ AnalysisCadence(int millis){this(normalize(millis)*1000000L);}
+ private AnalysisCadence(long intervalNs){this.intervalNs=intervalNs;}
+ static AnalysisCadence forBenchmark(int millis){
+  if(millis<100||millis>3000)throw new IllegalArgumentException("Benchmark cadence must be 100–3000 ms");
+  return new AnalysisCadence(millis*1000000L);
+ }
  boolean accept(long now){
   if(now<=0)return false;
   if(lastNs!=Long.MIN_VALUE&&now-lastNs<intervalNs)return false;

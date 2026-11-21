@@ -1,0 +1,9 @@
+test_events_for_close_following_only (test_shadow_fcw.ShadowFcwTests.test_events_for_close_following_only) ... ok
+test_fast_closure_is_not_rejected (test_shadow_fcw.ShadowFcwTests.test_fast_closure_is_not_rejected) ... ok
+test_jump_is_rejected (test_shadow_fcw.ShadowFcwTests.test_jump_is_rejected) ... ok
+test_recovers_synthetic_ttc (test_shadow_fcw.ShadowFcwTests.test_recovers_synthetic_ttc) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK

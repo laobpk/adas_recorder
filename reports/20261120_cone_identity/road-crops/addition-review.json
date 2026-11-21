@@ -1,0 +1,370 @@
+{
+  "scope": "Manually reviewed additional boxes on deduplicated source frames. A small far red shape can remain uncertain.",
+  "uniqueFrames": 27,
+  "overlappingFrameAliases": {
+    "additional/f03": "hard_objects/toll-posts",
+    "additional/f04": "hard_objects/occluded-cone",
+    "additional/f05": "hard_objects/junction-posts",
+    "hard_objects/work-truck-cones": "identity/f04",
+    "hard_objects/far-lane-cones": "identity/f20"
+  },
+  "layouts": {
+    "center": {
+      "classes": {
+        "delineator": 3,
+        "cone": 7,
+        "uncertain": 2
+      },
+      "additions": [
+        {
+          "frame": "hard_objects/junction-posts",
+          "pts": 2932.4724333333334,
+          "id": "a1",
+          "className": "delineator",
+          "source": "existing_hand_box",
+          "box": [
+            0.709254,
+            0.696194,
+            0.745084,
+            0.8383
+          ]
+        },
+        {
+          "frame": "hard_objects/junction-posts",
+          "pts": 2932.4724333333334,
+          "id": "a2",
+          "className": "delineator",
+          "source": "existing_hand_box",
+          "box": [
+            0.499542,
+            0.635253,
+            0.512791,
+            0.693048
+          ]
+        },
+        {
+          "frame": "hard_objects/junction-posts",
+          "pts": 2932.4724333333334,
+          "id": "a3",
+          "className": "delineator",
+          "source": "existing_hand_box",
+          "box": [
+            0.515117,
+            0.66696,
+            0.530541,
+            0.724874
+          ]
+        },
+        {
+          "frame": "hard_objects/maintenance-distant-cones",
+          "pts": 832.4683444444445,
+          "id": "a1",
+          "className": "cone",
+          "source": "existing_hand_box",
+          "box": [
+            0.359149,
+            0.566646,
+            0.364636,
+            0.585819
+          ]
+        },
+        {
+          "frame": "hard_objects/maintenance-distant-cones",
+          "pts": 832.4683444444445,
+          "id": "a2",
+          "className": "cone",
+          "source": "existing_hand_box",
+          "box": [
+            0.37064,
+            0.567768,
+            0.376158,
+            0.586602
+          ]
+        },
+        {
+          "frame": "identity/f02",
+          "pts": 2186.2484,
+          "id": "a1",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.480678,
+            0.465019,
+            0.4878,
+            0.492701
+          ]
+        },
+        {
+          "frame": "identity/f03",
+          "pts": 2192.646622222222,
+          "id": "a1",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.467184,
+            0.480029,
+            0.479637,
+            0.527324
+          ]
+        },
+        {
+          "frame": "identity/f04",
+          "pts": 2199.045922222222,
+          "id": "a1",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.487637,
+            0.475869,
+            0.499796,
+            0.520525
+          ]
+        },
+        {
+          "frame": "identity/f17",
+          "pts": 1044.901976,
+          "id": "a1",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.445302,
+            0.480684,
+            0.452578,
+            0.506566
+          ]
+        },
+        {
+          "frame": "identity/f19",
+          "pts": 1740.382136,
+          "id": "a1",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.653754,
+            0.481504,
+            0.659957,
+            0.503157
+          ]
+        },
+        {
+          "frame": "identity/f19",
+          "pts": 1740.382136,
+          "id": "a2",
+          "className": "uncertain",
+          "source": "visual_review",
+          "box": [
+            0.597096,
+            0.476058,
+            0.601227,
+            0.490953
+          ]
+        },
+        {
+          "frame": "identity/f20",
+          "pts": 1743.448274,
+          "id": "a1",
+          "className": "uncertain",
+          "source": "visual_review",
+          "box": [
+            0.621793,
+            0.482282,
+            0.627125,
+            0.501924
+          ]
+        }
+      ]
+    },
+    "two_tiles": {
+      "classes": {
+        "delineator": 3,
+        "cone": 7,
+        "uncertain": 3,
+        "uncertain_rail": 1
+      },
+      "additions": [
+        {
+          "frame": "hard_objects/junction-posts",
+          "pts": 2932.4724333333334,
+          "id": "a1",
+          "className": "delineator",
+          "source": "existing_hand_box",
+          "box": [
+            0.70537,
+            0.696568,
+            0.746264,
+            0.844351
+          ]
+        },
+        {
+          "frame": "hard_objects/junction-posts",
+          "pts": 2932.4724333333334,
+          "id": "a2",
+          "className": "delineator",
+          "source": "existing_hand_box",
+          "box": [
+            0.515853,
+            0.662418,
+            0.53224,
+            0.724279
+          ]
+        },
+        {
+          "frame": "hard_objects/junction-posts",
+          "pts": 2932.4724333333334,
+          "id": "a3",
+          "className": "delineator",
+          "source": "existing_hand_box",
+          "box": [
+            0.49827,
+            0.623063,
+            0.514512,
+            0.694417
+          ]
+        },
+        {
+          "frame": "hard_objects/maintenance-distant-cones",
+          "pts": 832.4683444444445,
+          "id": "a1",
+          "className": "cone",
+          "source": "existing_hand_box",
+          "box": [
+            0.371084,
+            0.568107,
+            0.37593,
+            0.587387
+          ]
+        },
+        {
+          "frame": "hard_objects/maintenance-distant-cones",
+          "pts": 832.4683444444445,
+          "id": "a2",
+          "className": "cone",
+          "source": "existing_hand_box",
+          "box": [
+            0.359545,
+            0.565393,
+            0.364563,
+            0.585927
+          ]
+        },
+        {
+          "frame": "identity/f02",
+          "pts": 2186.2484,
+          "id": "a1",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.480529,
+            0.463813,
+            0.489298,
+            0.495802
+          ]
+        },
+        {
+          "frame": "identity/f02",
+          "pts": 2186.2484,
+          "id": "a2",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.47361,
+            0.464054,
+            0.480193,
+            0.48896
+          ]
+        },
+        {
+          "frame": "identity/f03",
+          "pts": 2192.646622222222,
+          "id": "a1",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.463154,
+            0.476885,
+            0.475662,
+            0.524864
+          ]
+        },
+        {
+          "frame": "identity/f17",
+          "pts": 1044.901976,
+          "id": "a1",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.445331,
+            0.47785,
+            0.452692,
+            0.505511
+          ]
+        },
+        {
+          "frame": "identity/f17",
+          "pts": 1044.901976,
+          "id": "a2",
+          "className": "uncertain",
+          "source": "visual_review",
+          "box": [
+            0.463334,
+            0.47631,
+            0.468245,
+            0.495013
+          ]
+        },
+        {
+          "frame": "identity/f19",
+          "pts": 1740.382136,
+          "id": "a1",
+          "className": "cone",
+          "source": "visual_review",
+          "box": [
+            0.653946,
+            0.481331,
+            0.659973,
+            0.502189
+          ]
+        },
+        {
+          "frame": "identity/f20",
+          "pts": 1743.448274,
+          "id": "a1",
+          "className": "uncertain",
+          "source": "visual_review",
+          "box": [
+            0.621952,
+            0.482697,
+            0.62693,
+            0.500378
+          ]
+        },
+        {
+          "frame": "identity/f20",
+          "pts": 1743.448274,
+          "id": "a2",
+          "className": "uncertain",
+          "source": "visual_review",
+          "box": [
+            0.597589,
+            0.482238,
+            0.60217,
+            0.498075
+          ]
+        },
+        {
+          "frame": "identity/f20",
+          "pts": 1743.448274,
+          "id": "a3",
+          "className": "uncertain_rail",
+          "source": "visual_review",
+          "box": [
+            0.804932,
+            0.482393,
+            0.808549,
+            0.495441
+          ]
+        }
+      ]
+    }
+  }
+}

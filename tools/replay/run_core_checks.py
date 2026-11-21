@@ -18,8 +18,10 @@ GROUPS={
  'annotation':['test_annotations','test_phone_eval','test_lane_check','test_nov6_fixed_samples'],
  'calibration':['test_lane_calibration','test_session_calibration'],
  'ldw':['test_shadow_ldw'],
- 'fcw':['test_shadow_fcw'],
+ 'fcw':['test_shadow_fcw','test_shadow_warning'],
  'hud':['test_hud','test_speed_limit_state'],
+ 'adas':['test_adas_api'],
+ 'limits':['test_speed_limit_evidence'],
 }
 
 

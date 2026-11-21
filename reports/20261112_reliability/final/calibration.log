@@ -1,0 +1,17 @@
+test_assumed_width_changes_metric_not_pixel_geometry (test_lane_calibration.CalibrationTests.test_assumed_width_changes_metric_not_pixel_geometry) ... ok
+test_k_matches_lane_width_over_height (test_lane_calibration.CalibrationTests.test_k_matches_lane_width_over_height) ... ok
+test_recovers_known_geometry (test_lane_calibration.CalibrationTests.test_recovers_known_geometry) ... ok
+test_rejects_collapsed_width (test_lane_calibration.CalibrationTests.test_rejects_collapsed_width) ... ok
+test_rejects_nonfinite_and_invalid_scale (test_lane_calibration.CalibrationTests.test_rejects_nonfinite_and_invalid_scale) ... ok
+test_rejects_missing_points (test_session_calibration.SessionCalibrationTests.test_rejects_missing_points) ... ok
+test_rejects_out_of_range_point (test_session_calibration.SessionCalibrationTests.test_rejects_out_of_range_point) ... ok
+test_rejects_positive_slope (test_session_calibration.SessionCalibrationTests.test_rejects_positive_slope) ... ok
+test_right_side_keeps_left (test_session_calibration.SessionCalibrationTests.test_right_side_keeps_left) ... ok
+test_snap_moves_click_to_run_centre (test_session_calibration.SessionCalibrationTests.test_snap_moves_click_to_run_centre) ... ok
+test_unknown_session_is_rejected (test_session_calibration.SessionCalibrationTests.test_unknown_session_is_rejected) ... ok
+test_writes_left_line_from_two_points (test_session_calibration.SessionCalibrationTests.test_writes_left_line_from_two_points) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.020s
+
+OK

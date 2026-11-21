@@ -1,0 +1,753 @@
+{
+  "scope": "Visual review of up to three observations per episode, checked with scene context. Multiple episodes can describe the same physical object. False episode count is a confirmed lower bound on these windows.",
+  "counts": {
+    "ground_cone": 52,
+    "truck_context_unconfirmed": 6,
+    "distant_shape_uncertain": 33,
+    "delineator": 17,
+    "false_tail_light": 1,
+    "false_reflection": 1
+  },
+  "confirmedFalse": 2,
+  "confirmedFalsePerMinute": 1.67,
+  "labelSummaries": {
+    "maintenance": {
+      "labels": {
+        "ground_cone": 17,
+        "truck_context_unconfirmed": 6
+      },
+      "framesWithAdditions": 35,
+      "longestEpisode": 21,
+      "longestConsecutive": 14
+    },
+    "work_truck": {
+      "labels": {
+        "ground_cone": 27
+      },
+      "framesWithAdditions": 34,
+      "longestEpisode": 11,
+      "longestConsecutive": 5
+    },
+    "far_lane": {
+      "labels": {
+        "distant_shape_uncertain": 33,
+        "ground_cone": 8
+      },
+      "framesWithAdditions": 26,
+      "longestEpisode": 1,
+      "longestConsecutive": 1
+    },
+    "junction_posts": {
+      "labels": {
+        "delineator": 17
+      },
+      "framesWithAdditions": 18,
+      "longestEpisode": 6,
+      "longestConsecutive": 3
+    },
+    "overpass_reflection": {
+      "labels": {},
+      "framesWithAdditions": 0,
+      "longestEpisode": 0,
+      "longestConsecutive": 0
+    },
+    "bus_tail_lights": {
+      "labels": {
+        "false_tail_light": 1
+      },
+      "framesWithAdditions": 1,
+      "longestEpisode": 1,
+      "longestConsecutive": 1
+    },
+    "barrier_reflection": {
+      "labels": {
+        "false_reflection": 1
+      },
+      "framesWithAdditions": 1,
+      "longestEpisode": 1,
+      "longestConsecutive": 1
+    },
+    "toll_cones": {
+      "labels": {},
+      "framesWithAdditions": 0,
+      "longestEpisode": 0,
+      "longestConsecutive": 0
+    }
+  },
+  "annotations": {
+    "maintenance": {
+      "e01": {
+        "label": "ground_cone",
+        "observations": 16,
+        "longestConsecutiveSamples": 14,
+        "observedSpanSeconds": 3.199
+      },
+      "e02": {
+        "label": "ground_cone",
+        "observations": 21,
+        "longestConsecutiveSamples": 9,
+        "observedSpanSeconds": 4.599
+      },
+      "e03": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e04": {
+        "label": "ground_cone",
+        "observations": 10,
+        "longestConsecutiveSamples": 7,
+        "observedSpanSeconds": 2.2
+      },
+      "e05": {
+        "label": "ground_cone",
+        "observations": 20,
+        "longestConsecutiveSamples": 14,
+        "observedSpanSeconds": 3.999
+      },
+      "e06": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e07": {
+        "label": "ground_cone",
+        "observations": 3,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.6
+      },
+      "e08": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e09": {
+        "label": "ground_cone",
+        "observations": 8,
+        "longestConsecutiveSamples": 4,
+        "observedSpanSeconds": 1.8
+      },
+      "e10": {
+        "label": "ground_cone",
+        "observations": 2,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.2
+      },
+      "e11": {
+        "label": "ground_cone",
+        "observations": 3,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.6
+      },
+      "e12": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e13": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e14": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e15": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e16": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e17": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e18": {
+        "label": "truck_context_unconfirmed",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e19": {
+        "label": "truck_context_unconfirmed",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e20": {
+        "label": "truck_context_unconfirmed",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e21": {
+        "label": "truck_context_unconfirmed",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e22": {
+        "label": "truck_context_unconfirmed",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e23": {
+        "label": "truck_context_unconfirmed",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      }
+    },
+    "work_truck": {
+      "e01": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e02": {
+        "label": "ground_cone",
+        "observations": 4,
+        "longestConsecutiveSamples": 4,
+        "observedSpanSeconds": 0.6
+      },
+      "e03": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e04": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e05": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e06": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e07": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e08": {
+        "label": "ground_cone",
+        "observations": 3,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.599
+      },
+      "e09": {
+        "label": "ground_cone",
+        "observations": 2,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.2
+      },
+      "e10": {
+        "label": "ground_cone",
+        "observations": 3,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.6
+      },
+      "e11": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e12": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e13": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e14": {
+        "label": "ground_cone",
+        "observations": 11,
+        "longestConsecutiveSamples": 5,
+        "observedSpanSeconds": 2.999
+      },
+      "e15": {
+        "label": "ground_cone",
+        "observations": 2,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.4
+      },
+      "e16": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e17": {
+        "label": "ground_cone",
+        "observations": 4,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.8
+      },
+      "e18": {
+        "label": "ground_cone",
+        "observations": 3,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.6
+      },
+      "e19": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e20": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e21": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e22": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e23": {
+        "label": "ground_cone",
+        "observations": 6,
+        "longestConsecutiveSamples": 5,
+        "observedSpanSeconds": 1.2
+      },
+      "e24": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e25": {
+        "label": "ground_cone",
+        "observations": 2,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.2
+      },
+      "e26": {
+        "label": "ground_cone",
+        "observations": 2,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.2
+      },
+      "e27": {
+        "label": "ground_cone",
+        "observations": 3,
+        "longestConsecutiveSamples": 3,
+        "observedSpanSeconds": 0.4
+      }
+    },
+    "far_lane": {
+      "e01": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e02": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e03": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e04": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e05": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e06": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e07": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e08": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e09": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e10": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e11": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e12": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e13": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e14": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e15": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e16": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e17": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e18": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e19": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e20": {
+        "label": "ground_cone",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e21": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e22": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e23": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e24": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e25": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e26": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e27": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e28": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e29": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e30": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e31": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e32": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e33": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e34": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e35": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e36": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e37": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e38": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e39": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e40": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e41": {
+        "label": "distant_shape_uncertain",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      }
+    },
+    "junction_posts": {
+      "e01": {
+        "label": "delineator",
+        "observations": 2,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.4
+      },
+      "e02": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e03": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e04": {
+        "label": "delineator",
+        "observations": 2,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.2
+      },
+      "e05": {
+        "label": "delineator",
+        "observations": 6,
+        "longestConsecutiveSamples": 3,
+        "observedSpanSeconds": 1.401
+      },
+      "e06": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e07": {
+        "label": "delineator",
+        "observations": 4,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 1.001
+      },
+      "e08": {
+        "label": "delineator",
+        "observations": 3,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.601
+      },
+      "e09": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e10": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e11": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e12": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e13": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e14": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e15": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      },
+      "e16": {
+        "label": "delineator",
+        "observations": 2,
+        "longestConsecutiveSamples": 2,
+        "observedSpanSeconds": 0.2
+      },
+      "e17": {
+        "label": "delineator",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      }
+    },
+    "overpass_reflection": {},
+    "bus_tail_lights": {
+      "e01": {
+        "label": "false_tail_light",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      }
+    },
+    "barrier_reflection": {
+      "e01": {
+        "label": "false_reflection",
+        "observations": 1,
+        "longestConsecutiveSamples": 1,
+        "observedSpanSeconds": 0.0
+      }
+    },
+    "toll_cones": {}
+  }
+}

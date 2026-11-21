@@ -1,0 +1,52 @@
+{
+  "20261022_073907": {
+    "duration": 3373.1,
+    "samples": 225,
+    "withCandidates": 1,
+    "clusters": [
+      {
+        "start": 2572.5,
+        "end": 2572.5,
+        "frames": 1,
+        "maxCount": 1
+      }
+    ]
+  },
+  "20261023_073854": {
+    "duration": 3254.2,
+    "samples": 217,
+    "withCandidates": 6,
+    "clusters": [
+      {
+        "start": 67.5,
+        "end": 67.5,
+        "frames": 1,
+        "maxCount": 1
+      },
+      {
+        "start": 802.5,
+        "end": 832.5,
+        "frames": 2,
+        "maxCount": 3
+      },
+      {
+        "start": 1597.5,
+        "end": 1597.5,
+        "frames": 1,
+        "maxCount": 1
+      },
+      {
+        "start": 2347.5,
+        "end": 2347.5,
+        "frames": 1,
+        "maxCount": 1
+      },
+      {
+        "start": 2497.5,
+        "end": 2497.5,
+        "frames": 1,
+        "maxCount": 1
+      }
+    ]
+  }
+}

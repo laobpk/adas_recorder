@@ -1,0 +1,835 @@
+{
+  "scope": "Same-frame image overlap evidence. No detections filtered. Context group labels are not per-box ground truth.",
+  "coneThreshold": 0.5,
+  "lightThreshold": 0.35,
+  "overlapThreshold": 0.5,
+  "summary": {
+    "redCandidates": 7,
+    "redFullMatches": 0,
+    "redCropMatches": 0,
+    "maxRedScore": 0.7375717759132385,
+    "constructionSceneCandidates": 23,
+    "constructionSceneCandidatesAtOrBelowMaxRedScore": 12,
+    "medianFullMs": 149.50559998396784,
+    "medianCropMs": 143.2382999919355
+  },
+  "modelSha256": {
+    "coneslayer-simplified.onnx": "67c8dd8922fa793a0577297c8936de1fc5decaebfb7c79c1f9a7aa1542f93faf",
+    "yolox_s_car_ped_tl_detector_960_960_batch_1.onnx": "0b8478553f2f0374a1236e65f669f11335b1fea7756ca7bcdfcf9646657ed594"
+  },
+  "frames": [
+    {
+      "session": "20261106_073531",
+      "group": "red_light",
+      "videoPts": 356.348766,
+      "fullMs": 149.50559998396784,
+      "rgbSha256": "064cc3c1c251501691816bcb8e212bfac728c21a06cb14201086af9ef19c87fd",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.4992348253726959,
+            0.22918590903282166,
+            0.5111517906188965,
+            0.27249640226364136
+          ],
+          "score": 0.6844649910926819,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            518,
+            52,
+            774,
+            308
+          ],
+          "cropMs": 153.68500002659857
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.48731571435928345,
+            0.2302677184343338,
+            0.4979225695133209,
+            0.2735659182071686
+          ],
+          "score": 0.6646704077720642,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            502,
+            53,
+            758,
+            309
+          ],
+          "cropMs": 143.2368999812752
+        }
+      ]
+    },
+    {
+      "session": "20261106_073531",
+      "group": "red_light",
+      "videoPts": 381.411108,
+      "fullMs": 148.16119999159127,
+      "rgbSha256": "26900c3b2687ac20c516fc5202c026f0f356fbfc3f27e90506a0eb2272240c70",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.4996313452720642,
+            0.21856123208999634,
+            0.5106192231178284,
+            0.2593766748905182
+          ],
+          "score": 0.7375717759132385,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            518,
+            44,
+            774,
+            300
+          ],
+          "cropMs": 146.3855000329204
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.48635053634643555,
+            0.21801374852657318,
+            0.49650445580482483,
+            0.2610793709754944
+          ],
+          "score": 0.6036806702613831,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            501,
+            44,
+            757,
+            300
+          ],
+          "cropMs": 143.72809999622405
+        }
+      ]
+    },
+    {
+      "session": "20261106_073531",
+      "group": "red_light",
+      "videoPts": 403.271224,
+      "fullMs": 205.9667999856174,
+      "rgbSha256": "8f7e4ce0914579eadd9870c7dd37b33bc14099a9f7aa61ff33a8c21209966082",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.4858614504337311,
+            0.21403954923152924,
+            0.4985736906528473,
+            0.2618332803249359
+          ],
+          "score": 0.7372289299964905,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            492,
+            33,
+            767,
+            308
+          ],
+          "cropMs": 173.06070000631735
+        }
+      ]
+    },
+    {
+      "session": "20261106_073531",
+      "group": "left_construction",
+      "videoPts": 997.843174,
+      "fullMs": 158.82170002441853,
+      "rgbSha256": "08dd1d12d1c610fffa49762ecb41d1dfa7bbf4fbea1a7d578327259d1d9aae22",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.3329434096813202,
+            0.48132574558258057,
+            0.344923198223114,
+            0.5222674608230591
+          ],
+          "score": 0.8148441314697266,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            305,
+            233,
+            561,
+            489
+          ],
+          "cropMs": 143.0945000029169
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.1444268673658371,
+            0.4842400550842285,
+            0.17077836394309998,
+            0.5893480181694031
+          ],
+          "score": 0.8130671977996826,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            0,
+            83,
+            504,
+            688
+          ],
+          "cropMs": 146.5129000134766
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.27123934030532837,
+            0.48146331310272217,
+            0.28715673089027405,
+            0.5454792380332947
+          ],
+          "score": 0.8062452673912048,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            172,
+            185,
+            541,
+            554
+          ],
+          "cropMs": 150.85009997710586
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.37056607007980347,
+            0.4779394865036011,
+            0.3806685507297516,
+            0.5123828649520874
+          ],
+          "score": 0.7294796109199524,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            352,
+            228,
+            608,
+            484
+          ],
+          "cropMs": 166.464600013569
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.4072573184967041,
+            0.47408974170684814,
+            0.41482487320899963,
+            0.49979785084724426
+          ],
+          "score": 0.56130450963974,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            398,
+            222,
+            654,
+            478
+          ],
+          "cropMs": 146.56830002786592
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.39174601435661316,
+            0.47406527400016785,
+            0.4002964496612549,
+            0.5030004978179932
+          ],
+          "score": 0.5598458647727966,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            378,
+            223,
+            634,
+            479
+          ],
+          "cropMs": 137.49180000741035
+        }
+      ]
+    },
+    {
+      "session": "20261106_073531",
+      "group": "left_construction",
+      "videoPts": 1044.901976,
+      "fullMs": 149.9391000252217,
+      "rgbSha256": "1fdb4345702316a5ce58bd8e2a511217acdab37e9987e27b852484086ced12b6",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.12722933292388916,
+            0.511709451675415,
+            0.17108650505542755,
+            0.6884876489639282
+          ],
+          "score": 0.8411617279052734,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            0,
+            0,
+            699,
+            720
+          ],
+          "cropMs": 140.28089999919757
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.40649810433387756,
+            0.48542454838752747,
+            0.41630274057388306,
+            0.5279486179351807
+          ],
+          "score": 0.6038504242897034,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            398,
+            236,
+            654,
+            492
+          ],
+          "cropMs": 139.29809996625409
+        }
+      ]
+    },
+    {
+      "session": "20261106_073531",
+      "group": "left_construction",
+      "videoPts": 1097.959487,
+      "fullMs": 140.68379998207092,
+      "rgbSha256": "5bccaefc04d01f8e26a1dcb0012d483512aece14aa38a811d749f5026acac223",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.27640822529792786,
+            0.4853760302066803,
+            0.28584617376327515,
+            0.5192428827285767
+          ],
+          "score": 0.6904739141464233,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            231,
+            233,
+            487,
+            489
+          ],
+          "cropMs": 140.53470001090318
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.17898976802825928,
+            0.4935222268104553,
+            0.19195309281349182,
+            0.5508493781089783
+          ],
+          "score": 0.6287584900856018,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            72,
+            210,
+            402,
+            540
+          ],
+          "cropMs": 142.1876999665983
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.2589396834373474,
+            0.4894161522388458,
+            0.26999926567077637,
+            0.5281177163124084
+          ],
+          "score": 0.5742010474205017,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            210,
+            238,
+            466,
+            494
+          ],
+          "cropMs": 137.41060002939776
+        }
+      ]
+    },
+    {
+      "session": "20261106_073531",
+      "group": "right_construction",
+      "videoPts": 1740.382136,
+      "fullMs": 142.95260002836585,
+      "rgbSha256": "e4b8d6fb8b178682619d193d3c02ed9d29d2730044758f2d4ad32780d25d7e33",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.8188430666923523,
+            0.49075135588645935,
+            0.829797089099884,
+            0.529306948184967
+          ],
+          "score": 0.7849671244621277,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            927,
+            239,
+            1183,
+            495
+          ],
+          "cropMs": 143.60750000923872
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.717379629611969,
+            0.486760675907135,
+            0.7256122827529907,
+            0.5136807560920715
+          ],
+          "score": 0.7351830005645752,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            795,
+            232,
+            1051,
+            488
+          ],
+          "cropMs": 137.95510004274547
+        }
+      ]
+    },
+    {
+      "session": "20261106_073531",
+      "group": "right_construction",
+      "videoPts": 1743.448274,
+      "fullMs": 142.9344000061974,
+      "rgbSha256": "4831f269d136ebded5c415154e55224f1abc10dfb46c909053b74710b0a894d8",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7640136480331421,
+            0.49472928047180176,
+            0.7747396230697632,
+            0.5330495238304138
+          ],
+          "score": 0.806489109992981,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            856,
+            242,
+            1112,
+            498
+          ],
+          "cropMs": 138.7492999783717
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6637696027755737,
+            0.48527052998542786,
+            0.6721197962760925,
+            0.5136114954948425
+          ],
+          "score": 0.6689887642860413,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            726,
+            231,
+            982,
+            487
+          ],
+          "cropMs": 139.46979999309406
+        }
+      ]
+    },
+    {
+      "session": "20261104_073801",
+      "group": "toll_red_light",
+      "videoPts": 442.4882666666667,
+      "fullMs": 147.3069000057876,
+      "rgbSha256": "4d88bade9e3fb0f91be2910929994b3f32adf2e25448d00caee18788e0634de3",
+      "fullLights": [
+        {
+          "box": [
+            0.39304348826408386,
+            0.2850734293460846,
+            0.4210314154624939,
+            0.30530962347984314
+          ],
+          "score": 0.7838989496231079,
+          "classId": 1
+        },
+        {
+          "box": [
+            0.42523226141929626,
+            0.304332971572876,
+            0.44935470819473267,
+            0.32405635714530945
+          ],
+          "score": 0.37179967761039734,
+          "classId": 1
+        }
+      ],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.40885958075523376,
+            0.16889746487140656,
+            0.4226207733154297,
+            0.21921448409557343
+          ],
+          "score": 0.6433196067810059,
+          "fullCoverage": 0.0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            387,
+            0,
+            677,
+            284
+          ],
+          "cropMs": 141.03640004759654
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.392518550157547,
+            0.16793537139892578,
+            0.40617266297340393,
+            0.21742881834506989
+          ],
+          "score": 0.589729905128479,
+          "fullCoverage": 0.0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            368,
+            0,
+            653,
+            281
+          ],
+          "cropMs": 142.1533000539057
+        }
+      ]
+    },
+    {
+      "session": "20261104_073801",
+      "group": "maintenance",
+      "videoPts": 1942.503888888889,
+      "fullMs": 167.02269995585084,
+      "rgbSha256": "1794cebe4a706008d6617a92fab6d9b4b5b7d0e8b61944a1b002335e70fc2380",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7355280518531799,
+            0.5105694532394409,
+            0.7503692507743835,
+            0.5615804195404053
+          ],
+          "score": 0.8692567348480225,
+          "fullCoverage": 0,
+          "cropCoverage": 0.0,
+          "cropLights": [
+            {
+              "box": [
+                0.7879577958956361,
+                0.38665638810230624,
+                0.7902492335997522,
+                0.39358192628456484
+              ],
+              "score": 0.49265486001968384,
+              "classId": 2
+            }
+          ],
+          "cropBoundsPx": [
+            803,
+            238,
+            1097,
+            532
+          ],
+          "cropMs": 144.33239999925718
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7209738492965698,
+            0.4999341666698456,
+            0.7305439710617065,
+            0.5333030223846436
+          ],
+          "score": 0.7757698893547058,
+          "fullCoverage": 0,
+          "cropCoverage": 0.0,
+          "cropLights": [
+            {
+              "box": [
+                0.7879552841186523,
+                0.38698806762695315,
+                0.7900386691093445,
+                0.3933097309536404
+              ],
+              "score": 0.569107711315155,
+              "classId": 2
+            }
+          ],
+          "cropBoundsPx": [
+            800,
+            243,
+            1056,
+            499
+          ],
+          "cropMs": 142.1410000184551
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.906665027141571,
+            0.37675347924232483,
+            0.9209381937980652,
+            0.4323974549770355
+          ],
+          "score": 0.555804431438446,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            1009,
+            130,
+            1280,
+            451
+          ],
+          "cropMs": 150.31210001325235
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.8602380752563477,
+            0.3747090995311737,
+            0.8746031522750854,
+            0.43428775668144226
+          ],
+          "score": 0.5085535049438477,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            938,
+            119,
+            1280,
+            462
+          ],
+          "cropMs": 142.70679996116087
+        }
+      ]
+    },
+    {
+      "session": "20261104_073801",
+      "group": "toll_cones",
+      "videoPts": 2867.0056666666665,
+      "fullMs": 155.4609999875538,
+      "rgbSha256": "56118f7a4f1ab84cf525f2f17dd73b5f3d49889d909a889ba20f61abe3cb104a",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.09411872178316116,
+            0.5119590759277344,
+            0.14168551564216614,
+            0.6915184259414673
+          ],
+          "score": 0.8957775831222534,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            0,
+            0,
+            667,
+            720
+          ],
+          "cropMs": 152.3709999746643
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.025494325906038284,
+            0.5116615891456604,
+            0.08108948916196823,
+            0.7195914387702942
+          ],
+          "score": 0.6698080897331238,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            0,
+            0,
+            667,
+            720
+          ],
+          "cropMs": 157.50220004701987
+        }
+      ]
+    },
+    {
+      "session": "20261104_073801",
+      "group": "toll_cones",
+      "videoPts": 2872.4713888888887,
+      "fullMs": 143.78209999995306,
+      "rgbSha256": "e89f0904a0934703138316642cdaa214afe288cfa5a4c3cee4783bb8a157d80f",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.09271665662527084,
+            0.5128220319747925,
+            0.13638709485530853,
+            0.690308153629303
+          ],
+          "score": 0.8759350776672363,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            0,
+            0,
+            657,
+            720
+          ],
+          "cropMs": 155.03779996652156
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.022967863827943802,
+            0.5137074589729309,
+            0.0800444707274437,
+            0.7435116171836853
+          ],
+          "score": 0.7446162104606628,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            0,
+            0,
+            727,
+            720
+          ],
+          "cropMs": 146.86650002840906
+        }
+      ]
+    },
+    {
+      "session": "20261104_073801",
+      "group": "hood_reflection",
+      "videoPts": 3052.5103,
+      "fullMs": 164.8921999731101,
+      "rgbSha256": "474ae7e02b443f35f5060fbead5513224180f3419a32ce64ab5fd4bdfe2af72d",
+      "fullLights": [],
+      "cones": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.3857552409172058,
+            0.7192181944847107,
+            0.3968532085418701,
+            0.7560359239578247
+          ],
+          "score": 0.689547061920166,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            372,
+            403,
+            628,
+            659
+          ],
+          "cropMs": 143.23970000259578
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.35700783133506775,
+            0.7177861332893372,
+            0.36827176809310913,
+            0.7545288801193237
+          ],
+          "score": 0.5440860390663147,
+          "fullCoverage": 0,
+          "cropCoverage": 0,
+          "cropLights": [],
+          "cropBoundsPx": [
+            336,
+            402,
+            592,
+            658
+          ],
+          "cropMs": 137.8502000006847
+        }
+      ]
+    }
+  ]
+}

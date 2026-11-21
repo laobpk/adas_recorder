@@ -1,0 +1,14 @@
+test_events_for_close_following_only (test_shadow_fcw.ShadowFcwTests.test_events_for_close_following_only) ... ok
+test_fast_closure_is_not_rejected (test_shadow_fcw.ShadowFcwTests.test_fast_closure_is_not_rejected) ... ok
+test_jump_is_rejected (test_shadow_fcw.ShadowFcwTests.test_jump_is_rejected) ... ok
+test_recovers_synthetic_ttc (test_shadow_fcw.ShadowFcwTests.test_recovers_synthetic_ttc) ... ok
+test_no_confirmation_across_change_gap_or_unknown (test_shadow_warning.ShadowWarningTests.test_no_confirmation_across_change_gap_or_unknown) ... ok
+test_single_aeb_frame_is_not_an_event (test_shadow_warning.ShadowWarningTests.test_single_aeb_frame_is_not_an_event) ... ok
+test_speed_drop_is_only_compared_when_close_in_time (test_shadow_warning.ShadowWarningTests.test_speed_drop_is_only_compared_when_close_in_time) ... ok
+test_ttc_rejects_levels_or_retreat (test_shadow_warning.ShadowWarningTests.test_ttc_rejects_levels_or_retreat) ... ok
+test_two_levels_are_confirmed_on_the_second_eligible_sample (test_shadow_warning.ShadowWarningTests.test_two_levels_are_confirmed_on_the_second_eligible_sample) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.011s
+
+OK

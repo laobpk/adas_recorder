@@ -1,0 +1,167 @@
+{
+  "scope": "Review only. A flag indicates weak crop evidence, not object identity. Small boxes remain unknown.",
+  "featureVersion": 1,
+  "source": {
+    "scope": "Retention of already-detected, individually reviewed boxes. No exhaustive recall or precision.",
+    "frames": 5,
+    "candidates": 8,
+    "sites": 5,
+    "modelSha256": "67c8dd8922fa793a0577297c8936de1fc5decaebfb7c79c1f9a7aa1542f93faf",
+    "cutoff": 0.5,
+    "splits": {
+      "additional_date_probe": {
+        "frames": 5,
+        "all": {
+          "reflection": 2,
+          "tail_light": 1,
+          "delineator": 4,
+          "cone": 1
+        },
+        "retained": {
+          "reflection": 2,
+          "tail_light": 1,
+          "delineator": 4,
+          "cone": 1
+        }
+      }
+    }
+  },
+  "rules": {
+    "stripeContrast": {
+      "minimum": 21.0,
+      "results": {
+        "additional_date_probe": {
+          "all": {
+            "reflection": 2,
+            "tail_light": 1,
+            "delineator": 4,
+            "cone": 1
+          },
+          "flagged": {
+            "reflection": 1,
+            "delineator": 4
+          },
+          "too_small": {}
+        }
+      }
+    },
+    "neutralRowSupport": {
+      "minimum": 0.3929,
+      "results": {
+        "additional_date_probe": {
+          "all": {
+            "reflection": 2,
+            "tail_light": 1,
+            "delineator": 4,
+            "cone": 1
+          },
+          "flagged": {
+            "reflection": 2,
+            "tail_light": 1,
+            "delineator": 1
+          },
+          "too_small": {}
+        }
+      }
+    }
+  },
+  "candidates": [
+    {
+      "id": "f01-1",
+      "split": "additional_date_probe",
+      "site": "night_barrier_reflections",
+      "label": "reflection",
+      "score": 0.6305571794509888,
+      "features": {
+        "stripeContrast": 27.6667,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 10.170099994866177
+    },
+    {
+      "id": "f01-2",
+      "split": "additional_date_probe",
+      "site": "night_barrier_reflections",
+      "label": "reflection",
+      "score": 0.5028651356697083,
+      "features": {
+        "stripeContrast": 2.6667,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.18390000332146883
+    },
+    {
+      "id": "f02-1",
+      "split": "additional_date_probe",
+      "site": "night_motorcycle_tail_lamp",
+      "label": "tail_light",
+      "score": 0.6401782035827637,
+      "features": {
+        "stripeContrast": 39.5,
+        "neutralRowSupport": 0.3333
+      },
+      "featureMs": 0.39400000241585076
+    },
+    {
+      "id": "f03-1",
+      "split": "additional_date_probe",
+      "site": "toll_flexible_posts",
+      "label": "delineator",
+      "score": 0.5722675919532776,
+      "features": {
+        "stripeContrast": 6.0,
+        "neutralRowSupport": 0.5556
+      },
+      "featureMs": 0.4288999771233648
+    },
+    {
+      "id": "f03-2",
+      "split": "additional_date_probe",
+      "site": "toll_flexible_posts",
+      "label": "delineator",
+      "score": 0.6420549154281616,
+      "features": {
+        "stripeContrast": 10.0,
+        "neutralRowSupport": 0.3333
+      },
+      "featureMs": 0.17100002150982618
+    },
+    {
+      "id": "f03-3",
+      "split": "additional_date_probe",
+      "site": "toll_flexible_posts",
+      "label": "delineator",
+      "score": 0.7069032788276672,
+      "features": {
+        "stripeContrast": 2.0,
+        "neutralRowSupport": 0.4444
+      },
+      "featureMs": 0.15789997996762395
+    },
+    {
+      "id": "f04-1",
+      "split": "additional_date_probe",
+      "site": "overpass_roadside_cone",
+      "label": "cone",
+      "score": 0.7416902780532837,
+      "features": {
+        "stripeContrast": 75.2857,
+        "neutralRowSupport": 0.9474
+      },
+      "featureMs": 0.5622000026050955
+    },
+    {
+      "id": "f05-1",
+      "split": "additional_date_probe",
+      "site": "intersection_flexible_posts",
+      "label": "delineator",
+      "score": 0.6913816332817078,
+      "features": {
+        "stripeContrast": 13.1429,
+        "neutralRowSupport": 0.5333
+      },
+      "featureMs": 0.51710000843741
+    }
+  ],
+  "thresholdSource": "crop-texture.json"
+}

@@ -1,0 +1,708 @@
+{
+  "scope": "Review only. A flag indicates weak crop evidence, not object identity. Small boxes remain unknown.",
+  "featureVersion": 1,
+  "source": {
+    "scope": "Retention of already-detected, individually reviewed boxes. No exhaustive recall or precision.",
+    "frames": 20,
+    "candidates": 48,
+    "sites": 9,
+    "modelSha256": "67c8dd8922fa793a0577297c8936de1fc5decaebfb7c79c1f9a7aa1542f93faf",
+    "cutoff": 0.5,
+    "splits": {
+      "development": {
+        "frames": 5,
+        "all": {
+          "tail_light": 2,
+          "cone": 12,
+          "vehicle_edge": 1
+        },
+        "retained": {
+          "tail_light": 2,
+          "cone": 12,
+          "vehicle_edge": 1
+        }
+      },
+      "fixed_regression": {
+        "frames": 9,
+        "all": {
+          "reflection": 7,
+          "cone": 15
+        },
+        "retained": {
+          "reflection": 7,
+          "cone": 15
+        }
+      },
+      "cross_date_check": {
+        "frames": 6,
+        "all": {
+          "cone": 8,
+          "uncertain": 1,
+          "reflection": 2
+        },
+        "retained": {
+          "cone": 8,
+          "uncertain": 1,
+          "reflection": 2
+        }
+      }
+    }
+  },
+  "rules": {
+    "stripeContrast": {
+      "minimum": 21.0,
+      "results": {
+        "development": {
+          "all": {
+            "tail_light": 2,
+            "cone": 12,
+            "vehicle_edge": 1
+          },
+          "flagged": {},
+          "too_small": {}
+        },
+        "fixed_regression": {
+          "all": {
+            "reflection": 7,
+            "cone": 15
+          },
+          "flagged": {
+            "reflection": 7,
+            "cone": 4
+          },
+          "too_small": {}
+        },
+        "cross_date_check": {
+          "all": {
+            "cone": 8,
+            "uncertain": 1,
+            "reflection": 2
+          },
+          "flagged": {
+            "reflection": 1
+          },
+          "too_small": {}
+        }
+      }
+    },
+    "neutralRowSupport": {
+      "minimum": 0.3929,
+      "results": {
+        "development": {
+          "all": {
+            "tail_light": 2,
+            "cone": 12,
+            "vehicle_edge": 1
+          },
+          "flagged": {
+            "tail_light": 2
+          },
+          "too_small": {}
+        },
+        "fixed_regression": {
+          "all": {
+            "reflection": 7,
+            "cone": 15
+          },
+          "flagged": {
+            "reflection": 7,
+            "cone": 4
+          },
+          "too_small": {}
+        },
+        "cross_date_check": {
+          "all": {
+            "cone": 8,
+            "uncertain": 1,
+            "reflection": 2
+          },
+          "flagged": {
+            "cone": 3,
+            "uncertain": 1,
+            "reflection": 2
+          },
+          "too_small": {}
+        }
+      }
+    }
+  },
+  "candidates": [
+    {
+      "id": "f01-1",
+      "split": "development",
+      "site": "bus_tail_lights_nov3",
+      "label": "tail_light",
+      "score": 0.6619702577590942,
+      "features": {
+        "stripeContrast": 63.5,
+        "neutralRowSupport": 0.1111
+      },
+      "featureMs": 9.981000010157004
+    },
+    {
+      "id": "f01-2",
+      "split": "development",
+      "site": "bus_tail_lights_nov3",
+      "label": "tail_light",
+      "score": 0.7400020360946655,
+      "features": {
+        "stripeContrast": 73.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.18709999858401716
+    },
+    {
+      "id": "f02-1",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.5548890233039856,
+      "features": {
+        "stripeContrast": 43.0,
+        "neutralRowSupport": 0.7143
+      },
+      "featureMs": 0.43569999979808927
+    },
+    {
+      "id": "f02-2",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.5151320695877075,
+      "features": {
+        "stripeContrast": 21.0,
+        "neutralRowSupport": 0.6875
+      },
+      "featureMs": 0.17159999697469175
+    },
+    {
+      "id": "f02-3",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.6438948512077332,
+      "features": {
+        "stripeContrast": 42.5,
+        "neutralRowSupport": 0.8
+      },
+      "featureMs": 0.1838000025600195
+    },
+    {
+      "id": "f02-4",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.8353894352912903,
+      "features": {
+        "stripeContrast": 53.8,
+        "neutralRowSupport": 0.7333
+      },
+      "featureMs": 0.2159999858122319
+    },
+    {
+      "id": "f02-5",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.8316075205802917,
+      "features": {
+        "stripeContrast": 63.0,
+        "neutralRowSupport": 0.7368
+      },
+      "featureMs": 0.2832000027410686
+    },
+    {
+      "id": "f02-6",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.8996634483337402,
+      "features": {
+        "stripeContrast": 56.3636,
+        "neutralRowSupport": 0.7419
+      },
+      "featureMs": 0.4926999972667545
+    },
+    {
+      "id": "f03-1",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.7630242109298706,
+      "features": {
+        "stripeContrast": 44.0,
+        "neutralRowSupport": 0.9
+      },
+      "featureMs": 0.36949999048374593
+    },
+    {
+      "id": "f03-2",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.7838126420974731,
+      "features": {
+        "stripeContrast": 45.6667,
+        "neutralRowSupport": 0.75
+      },
+      "featureMs": 0.2651000104378909
+    },
+    {
+      "id": "f03-3",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.7928652763366699,
+      "features": {
+        "stripeContrast": 52.4,
+        "neutralRowSupport": 0.7708
+      },
+      "featureMs": 0.38850001874379814
+    },
+    {
+      "id": "f04-1",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.5633288025856018,
+      "features": {
+        "stripeContrast": 54.0,
+        "neutralRowSupport": 0.4545
+      },
+      "featureMs": 0.3687999851536006
+    },
+    {
+      "id": "f04-2",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.7179074287414551,
+      "features": {
+        "stripeContrast": 55.4,
+        "neutralRowSupport": 0.8235
+      },
+      "featureMs": 0.252999976510182
+    },
+    {
+      "id": "f04-3",
+      "split": "development",
+      "site": "work_zone_nov3",
+      "label": "cone",
+      "score": 0.8858996033668518,
+      "features": {
+        "stripeContrast": 60.8,
+        "neutralRowSupport": 0.3929
+      },
+      "featureMs": 0.4059000057168305
+    },
+    {
+      "id": "f05-1",
+      "split": "development",
+      "site": "vehicle_edges_nov3",
+      "label": "vehicle_edge",
+      "score": 0.5531202554702759,
+      "features": {
+        "stripeContrast": 23.0,
+        "neutralRowSupport": 0.6667
+      },
+      "featureMs": 0.39840000681579113
+    },
+    {
+      "id": "f06-1",
+      "split": "fixed_regression",
+      "site": "overpass_red_reflection_shared",
+      "label": "reflection",
+      "score": 0.589729905128479,
+      "features": {
+        "stripeContrast": 0.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.4144999838899821
+    },
+    {
+      "id": "f06-2",
+      "split": "fixed_regression",
+      "site": "overpass_red_reflection_shared",
+      "label": "reflection",
+      "score": 0.6433196067810059,
+      "features": {
+        "stripeContrast": 0.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.16369999502785504
+    },
+    {
+      "id": "f07-1",
+      "split": "cross_date_check",
+      "site": "road_maintenance_nov4",
+      "label": "cone",
+      "score": 0.7757698893547058,
+      "features": {
+        "stripeContrast": 61.0,
+        "neutralRowSupport": 0.3333
+      },
+      "featureMs": 0.3278000222053379
+    },
+    {
+      "id": "f07-2",
+      "split": "cross_date_check",
+      "site": "road_maintenance_nov4",
+      "label": "cone",
+      "score": 0.8692567348480225,
+      "features": {
+        "stripeContrast": 51.3333,
+        "neutralRowSupport": 0.2727
+      },
+      "featureMs": 0.17220000154338777
+    },
+    {
+      "id": "f07-3",
+      "split": "cross_date_check",
+      "site": "road_maintenance_nov4",
+      "label": "cone",
+      "score": 0.5085535049438477,
+      "features": {
+        "stripeContrast": 89.5,
+        "neutralRowSupport": 0.4
+      },
+      "featureMs": 0.17410001601092517
+    },
+    {
+      "id": "f07-4",
+      "split": "cross_date_check",
+      "site": "road_maintenance_nov4",
+      "label": "cone",
+      "score": 0.555804431438446,
+      "features": {
+        "stripeContrast": 87.3333,
+        "neutralRowSupport": 0.1
+      },
+      "featureMs": 0.16480000340379775
+    },
+    {
+      "id": "f08-1",
+      "split": "cross_date_check",
+      "site": "toll_lane_nov4",
+      "label": "uncertain",
+      "score": 0.7427509427070618,
+      "features": {
+        "stripeContrast": 41.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.4070000140927732
+    },
+    {
+      "id": "f09-1",
+      "split": "cross_date_check",
+      "site": "toll_lane_nov4",
+      "label": "cone",
+      "score": 0.6698080897331238,
+      "features": {
+        "stripeContrast": 66.8333,
+        "neutralRowSupport": 0.5608
+      },
+      "featureMs": 0.8423000108450651
+    },
+    {
+      "id": "f09-2",
+      "split": "cross_date_check",
+      "site": "toll_lane_nov4",
+      "label": "cone",
+      "score": 0.8957775831222534,
+      "features": {
+        "stripeContrast": 97.1818,
+        "neutralRowSupport": 0.4516
+      },
+      "featureMs": 0.4808999947272241
+    },
+    {
+      "id": "f10-1",
+      "split": "cross_date_check",
+      "site": "toll_lane_nov4",
+      "label": "cone",
+      "score": 0.7446162104606628,
+      "features": {
+        "stripeContrast": 79.1429,
+        "neutralRowSupport": 0.4865
+      },
+      "featureMs": 0.8277000160887837
+    },
+    {
+      "id": "f10-2",
+      "split": "cross_date_check",
+      "site": "toll_lane_nov4",
+      "label": "cone",
+      "score": 0.8759350776672363,
+      "features": {
+        "stripeContrast": 95.5455,
+        "neutralRowSupport": 0.5
+      },
+      "featureMs": 0.4667000030167401
+    },
+    {
+      "id": "f12-1",
+      "split": "cross_date_check",
+      "site": "hood_reflection_nov4",
+      "label": "reflection",
+      "score": 0.5440860390663147,
+      "features": {
+        "stripeContrast": 23.75,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.44299999717622995
+    },
+    {
+      "id": "f12-2",
+      "split": "cross_date_check",
+      "site": "hood_reflection_nov4",
+      "label": "reflection",
+      "score": 0.689547061920166,
+      "features": {
+        "stripeContrast": 1.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.14119999832473695
+    },
+    {
+      "id": "f13-1",
+      "split": "fixed_regression",
+      "site": "overpass_red_reflection_shared",
+      "label": "reflection",
+      "score": 0.6646704077720642,
+      "features": {
+        "stripeContrast": 0.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.37709999014623463
+    },
+    {
+      "id": "f13-2",
+      "split": "fixed_regression",
+      "site": "overpass_red_reflection_shared",
+      "label": "reflection",
+      "score": 0.6844649910926819,
+      "features": {
+        "stripeContrast": 0.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.1545000122860074
+    },
+    {
+      "id": "f14-1",
+      "split": "fixed_regression",
+      "site": "overpass_red_reflection_shared",
+      "label": "reflection",
+      "score": 0.6036806702613831,
+      "features": {
+        "stripeContrast": 0.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.4354999982751906
+    },
+    {
+      "id": "f14-2",
+      "split": "fixed_regression",
+      "site": "overpass_red_reflection_shared",
+      "label": "reflection",
+      "score": 0.7375717759132385,
+      "features": {
+        "stripeContrast": 0.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.15959999291226268
+    },
+    {
+      "id": "f15-1",
+      "split": "fixed_regression",
+      "site": "overpass_red_reflection_shared",
+      "label": "reflection",
+      "score": 0.7372289299964905,
+      "features": {
+        "stripeContrast": 0.0,
+        "neutralRowSupport": 0.0
+      },
+      "featureMs": 0.38300000596791506
+    },
+    {
+      "id": "f16-1",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.8130671977996826,
+      "features": {
+        "stripeContrast": 84.0,
+        "neutralRowSupport": 0.5
+      },
+      "featureMs": 0.5077999958302826
+    },
+    {
+      "id": "f16-2",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.8062452673912048,
+      "features": {
+        "stripeContrast": 52.0,
+        "neutralRowSupport": 0.9091
+      },
+      "featureMs": 0.1947999990079552
+    },
+    {
+      "id": "f16-3",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.8148441314697266,
+      "features": {
+        "stripeContrast": 48.0,
+        "neutralRowSupport": 0.75
+      },
+      "featureMs": 0.1406000228598714
+    },
+    {
+      "id": "f16-4",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.7294796109199524,
+      "features": {
+        "stripeContrast": 51.0,
+        "neutralRowSupport": 0.4286
+      },
+      "featureMs": 0.12130002141930163
+    },
+    {
+      "id": "f16-5",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.5598458647727966,
+      "features": {
+        "stripeContrast": 6.0,
+        "neutralRowSupport": 0.4286
+      },
+      "featureMs": 0.11130000348202884
+    },
+    {
+      "id": "f16-6",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.56130450963974,
+      "features": {
+        "stripeContrast": 0.0,
+        "neutralRowSupport": 0.3333
+      },
+      "featureMs": 0.10149998706765473
+    },
+    {
+      "id": "f17-1",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.8411617279052734,
+      "features": {
+        "stripeContrast": 72.5455,
+        "neutralRowSupport": 1.0
+      },
+      "featureMs": 0.7560999947600067
+    },
+    {
+      "id": "f17-2",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.6038504242897034,
+      "features": {
+        "stripeContrast": 66.0,
+        "neutralRowSupport": 0.6786
+      },
+      "featureMs": 0.15600002370774746
+    },
+    {
+      "id": "f18-1",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.6287584900856018,
+      "features": {
+        "stripeContrast": 67.0,
+        "neutralRowSupport": 0.8889
+      },
+      "featureMs": 0.4133999755140394
+    },
+    {
+      "id": "f18-2",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.5742010474205017,
+      "features": {
+        "stripeContrast": 20.0,
+        "neutralRowSupport": 0.5556
+      },
+      "featureMs": 0.15170002006925642
+    },
+    {
+      "id": "f18-3",
+      "split": "fixed_regression",
+      "site": "left_construction_nov6",
+      "label": "cone",
+      "score": 0.6904739141464233,
+      "features": {
+        "stripeContrast": 32.0,
+        "neutralRowSupport": 1.0
+      },
+      "featureMs": 0.12390001211315393
+    },
+    {
+      "id": "f19-1",
+      "split": "fixed_regression",
+      "site": "right_construction_nov6",
+      "label": "cone",
+      "score": 0.7351830005645752,
+      "features": {
+        "stripeContrast": 43.0,
+        "neutralRowSupport": 0.4286
+      },
+      "featureMs": 0.3409000055398792
+    },
+    {
+      "id": "f19-2",
+      "split": "fixed_regression",
+      "site": "right_construction_nov6",
+      "label": "cone",
+      "score": 0.7849671244621277,
+      "features": {
+        "stripeContrast": 69.5,
+        "neutralRowSupport": 0.25
+      },
+      "featureMs": 0.1531000016257167
+    },
+    {
+      "id": "f20-1",
+      "split": "fixed_regression",
+      "site": "right_construction_nov6",
+      "label": "cone",
+      "score": 0.6689887642860413,
+      "features": {
+        "stripeContrast": 19.0,
+        "neutralRowSupport": 0.3333
+      },
+      "featureMs": 0.39060000563040376
+    },
+    {
+      "id": "f20-2",
+      "split": "fixed_regression",
+      "site": "right_construction_nov6",
+      "label": "cone",
+      "score": 0.806489109992981,
+      "features": {
+        "stripeContrast": 43.5,
+        "neutralRowSupport": 0.125
+      },
+      "featureMs": 0.14789999113418162
+    }
+  ],
+  "thresholdSource": "development"
+}

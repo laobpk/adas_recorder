@@ -1,0 +1,948 @@
+{
+  "scope": "Selected visible boxes only. Crop filtering is counterfactual.",
+  "modelSha256": "67c8dd8922fa793a0577297c8936de1fc5decaebfb7c79c1f9a7aa1542f93faf",
+  "candidateThreshold": 0.5,
+  "minimums": {
+    "stripeContrast": 21.0,
+    "neutralRowSupport": 0.3929
+  },
+  "summary": {
+    "0.3": {
+      "annotated": {
+        "delineator": 8,
+        "cone": 12
+      },
+      "matched": {
+        "baseline": {
+          "delineator": 4,
+          "cone": 9
+        },
+        "stripeContrast": {
+          "cone": 5
+        },
+        "neutralRowSupport": {
+          "delineator": 3,
+          "cone": 4
+        }
+      }
+    },
+    "0.5": {
+      "annotated": {
+        "delineator": 8,
+        "cone": 12
+      },
+      "matched": {
+        "baseline": {
+          "delineator": 2,
+          "cone": 9
+        },
+        "stripeContrast": {
+          "cone": 5
+        },
+        "neutralRowSupport": {
+          "delineator": 2,
+          "cone": 4
+        }
+      }
+    }
+  },
+  "frames": [
+    {
+      "id": "toll-posts",
+      "session": "20261020_073333",
+      "requested": 847.5,
+      "pts": 847.4983222222222,
+      "roiPx": [
+        215,
+        393,
+        330,
+        485
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "rgbSha256": "b3f809aa2c6e3e38fe3d5131417738bb87eee44ee32bbdc61369e885f83f0a0b",
+      "annotations": [
+        {
+          "id": "toll-posts-1",
+          "class": "delineator",
+          "challenge": "small",
+          "visibleBoxPx": [
+            241,
+            423,
+            250,
+            455
+          ],
+          "box": [
+            0.18828125,
+            0.5875,
+            0.1953125,
+            0.6319444444444444
+          ]
+        },
+        {
+          "id": "toll-posts-2",
+          "class": "delineator",
+          "challenge": "small",
+          "visibleBoxPx": [
+            270,
+            419,
+            278,
+            457
+          ],
+          "box": [
+            0.2109375,
+            0.5819444444444445,
+            0.2171875,
+            0.6347222222222222
+          ]
+        },
+        {
+          "id": "toll-posts-3",
+          "class": "delineator",
+          "challenge": "small",
+          "visibleBoxPx": [
+            301,
+            427,
+            309,
+            462
+          ],
+          "box": [
+            0.23515625,
+            0.5930555555555556,
+            0.24140625,
+            0.6416666666666667
+          ]
+        }
+      ],
+      "proposals": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.23096545040607452,
+            0.5918301343917847,
+            0.244206503033638,
+            0.640283465385437
+          ],
+          "score": 0.7069032788276672,
+          "id": 1,
+          "weakEvidence": [
+            "stripeContrast"
+          ],
+          "features": {
+            "stripeContrast": 2.0,
+            "neutralRowSupport": 0.4444
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.2065078765153885,
+            0.5855590105056763,
+            0.21937210857868195,
+            0.6301905512809753
+          ],
+          "score": 0.6420549154281616,
+          "id": 2,
+          "weakEvidence": [
+            "stripeContrast",
+            "neutralRowSupport"
+          ],
+          "features": {
+            "stripeContrast": 10.0,
+            "neutralRowSupport": 0.3333
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.18615104258060455,
+            0.5913052558898926,
+            0.19776758551597595,
+            0.6301383972167969
+          ],
+          "score": 0.5722675919532776,
+          "id": 3,
+          "weakEvidence": [
+            "stripeContrast"
+          ],
+          "features": {
+            "stripeContrast": 6.0,
+            "neutralRowSupport": 0.5556
+          }
+        }
+      ],
+      "matches": {
+        "0.3": {
+          "baseline": {
+            "toll-posts-1": 3,
+            "toll-posts-2": 2,
+            "toll-posts-3": 1
+          },
+          "stripeContrast": {},
+          "neutralRowSupport": {
+            "toll-posts-1": 3,
+            "toll-posts-3": 1
+          }
+        },
+        "0.5": {
+          "baseline": {
+            "toll-posts-1": 3
+          },
+          "stripeContrast": {},
+          "neutralRowSupport": {
+            "toll-posts-1": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "occluded-cone",
+      "session": "20261020_073333",
+      "requested": 2692.5,
+      "pts": 2692.511788888889,
+      "roiPx": [
+        108,
+        409,
+        172,
+        578
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "rgbSha256": "96d69126cf1ab42d83184edfcaf8f8b07f0dbaedd746c01a847a5631c2f3c1a8",
+      "annotations": [
+        {
+          "id": "occluded-cone-1",
+          "class": "cone",
+          "challenge": "partial_or_occluded",
+          "visibleBoxPx": [
+            129,
+            445,
+            162,
+            524
+          ],
+          "box": [
+            0.10078125,
+            0.6180555555555556,
+            0.1265625,
+            0.7277777777777777
+          ]
+        }
+      ],
+      "proposals": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.10175655782222748,
+            0.6221270561218262,
+            0.12917087972164154,
+            0.7327139377593994
+          ],
+          "score": 0.7416902780532837,
+          "id": 1,
+          "weakEvidence": [],
+          "features": {
+            "stripeContrast": 75.2857,
+            "neutralRowSupport": 0.9474
+          }
+        }
+      ],
+      "matches": {
+        "0.3": {
+          "baseline": {
+            "occluded-cone-1": 1
+          },
+          "stripeContrast": {
+            "occluded-cone-1": 1
+          },
+          "neutralRowSupport": {
+            "occluded-cone-1": 1
+          }
+        },
+        "0.5": {
+          "baseline": {
+            "occluded-cone-1": 1
+          },
+          "stripeContrast": {
+            "occluded-cone-1": 1
+          },
+          "neutralRowSupport": {
+            "occluded-cone-1": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "junction-posts",
+      "session": "20261020_073333",
+      "requested": 2932.5,
+      "pts": 2932.4724333333334,
+      "roiPx": [
+        628,
+        435,
+        960,
+        625
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "rgbSha256": "00db6fc4db89aa26819bfc7df5976c1b55abfa30f594d36d369dc4d1dcd5f217",
+      "annotations": [
+        {
+          "id": "junction-posts-1",
+          "class": "delineator",
+          "challenge": "small_or_hood_occluded",
+          "visibleBoxPx": [
+            644,
+            442,
+            653,
+            498
+          ],
+          "box": [
+            0.503125,
+            0.6138888888888889,
+            0.51015625,
+            0.6916666666666667
+          ]
+        },
+        {
+          "id": "junction-posts-2",
+          "class": "delineator",
+          "challenge": "small_or_hood_occluded",
+          "visibleBoxPx": [
+            664,
+            482,
+            679,
+            521
+          ],
+          "box": [
+            0.51875,
+            0.6694444444444444,
+            0.53046875,
+            0.7236111111111111
+          ]
+        },
+        {
+          "id": "junction-posts-3",
+          "class": "delineator",
+          "challenge": "small_or_hood_occluded",
+          "visibleBoxPx": [
+            704,
+            451,
+            722,
+            547
+          ],
+          "box": [
+            0.55,
+            0.6263888888888889,
+            0.5640625,
+            0.7597222222222222
+          ]
+        },
+        {
+          "id": "junction-posts-4",
+          "class": "delineator",
+          "challenge": "small_or_hood_occluded",
+          "visibleBoxPx": [
+            770,
+            468,
+            792,
+            590
+          ],
+          "box": [
+            0.6015625,
+            0.65,
+            0.61875,
+            0.8194444444444444
+          ]
+        },
+        {
+          "id": "junction-posts-5",
+          "class": "delineator",
+          "challenge": "small_or_hood_occluded",
+          "visibleBoxPx": [
+            919,
+            499,
+            947,
+            586
+          ],
+          "box": [
+            0.71796875,
+            0.6930555555555555,
+            0.73984375,
+            0.8138888888888889
+          ]
+        }
+      ],
+      "proposals": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5454146862030029,
+            0.6499403715133667,
+            0.5666193962097168,
+            0.7683669328689575
+          ],
+          "score": 0.6913816332817078,
+          "id": 1,
+          "weakEvidence": [
+            "stripeContrast"
+          ],
+          "features": {
+            "stripeContrast": 13.1429,
+            "neutralRowSupport": 0.5333
+          }
+        }
+      ],
+      "matches": {
+        "0.3": {
+          "baseline": {
+            "junction-posts-3": 1
+          },
+          "stripeContrast": {},
+          "neutralRowSupport": {
+            "junction-posts-3": 1
+          }
+        },
+        "0.5": {
+          "baseline": {
+            "junction-posts-3": 1
+          },
+          "stripeContrast": {},
+          "neutralRowSupport": {
+            "junction-posts-3": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "work-truck-cones",
+      "session": "20261103_073507",
+      "requested": 2199.046,
+      "pts": 2199.045922222222,
+      "roiPx": [
+        602,
+        339,
+        1075,
+        519
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "rgbSha256": "ba863f06bc5da1ca915ea7c0dcb1f8ef9e42b6f3e2abfa0b2741778f24a9fee2",
+      "annotations": [
+        {
+          "id": "work-truck-cones-1",
+          "class": "cone",
+          "challenge": "partly_occluded",
+          "visibleBoxPx": [
+            678,
+            343,
+            708,
+            411
+          ],
+          "box": [
+            0.5296875,
+            0.47638888888888886,
+            0.553125,
+            0.5708333333333333
+          ]
+        },
+        {
+          "id": "work-truck-cones-2",
+          "class": "cone",
+          "challenge": "partly_occluded",
+          "visibleBoxPx": [
+            747,
+            341,
+            796,
+            456
+          ],
+          "box": [
+            0.58359375,
+            0.4736111111111111,
+            0.621875,
+            0.6333333333333333
+          ]
+        },
+        {
+          "id": "work-truck-cones-3",
+          "class": "cone",
+          "challenge": "partly_occluded",
+          "visibleBoxPx": [
+            1009,
+            344,
+            1057,
+            479
+          ],
+          "box": [
+            0.78828125,
+            0.4777777777777778,
+            0.82578125,
+            0.6652777777777777
+          ]
+        }
+      ],
+      "proposals": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5831445455551147,
+            0.4826727509498596,
+            0.6249314546585083,
+            0.6413135528564453
+          ],
+          "score": 0.8858996033668518,
+          "id": 1,
+          "weakEvidence": [],
+          "features": {
+            "stripeContrast": 60.8,
+            "neutralRowSupport": 0.3929
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5300604104995728,
+            0.48632895946502686,
+            0.553579568862915,
+            0.57142174243927
+          ],
+          "score": 0.7179074287414551,
+          "id": 2,
+          "weakEvidence": [],
+          "features": {
+            "stripeContrast": 55.4,
+            "neutralRowSupport": 0.8235
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.5042303800582886,
+            0.4833548963069916,
+            0.5200237035751343,
+            0.540014922618866
+          ],
+          "score": 0.5633288025856018,
+          "id": 3,
+          "weakEvidence": [],
+          "features": {
+            "stripeContrast": 54.0,
+            "neutralRowSupport": 0.4545
+          }
+        }
+      ],
+      "matches": {
+        "0.3": {
+          "baseline": {
+            "work-truck-cones-1": 2,
+            "work-truck-cones-2": 1
+          },
+          "stripeContrast": {
+            "work-truck-cones-1": 2,
+            "work-truck-cones-2": 1
+          },
+          "neutralRowSupport": {
+            "work-truck-cones-1": 2,
+            "work-truck-cones-2": 1
+          }
+        },
+        "0.5": {
+          "baseline": {
+            "work-truck-cones-1": 2,
+            "work-truck-cones-2": 1
+          },
+          "stripeContrast": {
+            "work-truck-cones-1": 2,
+            "work-truck-cones-2": 1
+          },
+          "neutralRowSupport": {
+            "work-truck-cones-1": 2,
+            "work-truck-cones-2": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "far-lane-cones",
+      "session": "20261106_073531",
+      "requested": 1743.448,
+      "pts": 1743.4482777777778,
+      "roiPx": [
+        779,
+        336,
+        1055,
+        414
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "rgbSha256": "4831f269d136ebded5c415154e55224f1abc10dfb46c909053b74710b0a894d8",
+      "annotations": [
+        {
+          "id": "far-lane-cones-1",
+          "class": "cone",
+          "challenge": "far_lane",
+          "visibleBoxPx": [
+            851,
+            349,
+            862,
+            369
+          ],
+          "box": [
+            0.66484375,
+            0.4847222222222222,
+            0.6734375,
+            0.5125
+          ]
+        },
+        {
+          "id": "far-lane-cones-2",
+          "class": "cone",
+          "challenge": "far_lane",
+          "visibleBoxPx": [
+            977,
+            349,
+            992,
+            385
+          ],
+          "box": [
+            0.76328125,
+            0.4847222222222222,
+            0.775,
+            0.5347222222222222
+          ]
+        }
+      ],
+      "proposals": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.7640136480331421,
+            0.49472928047180176,
+            0.7747396230697632,
+            0.5330495238304138
+          ],
+          "score": 0.806489109992981,
+          "id": 1,
+          "weakEvidence": [
+            "neutralRowSupport"
+          ],
+          "features": {
+            "stripeContrast": 43.5,
+            "neutralRowSupport": 0.125
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.6637696027755737,
+            0.48527052998542786,
+            0.6721197962760925,
+            0.5136114954948425
+          ],
+          "score": 0.6689887642860413,
+          "id": 2,
+          "weakEvidence": [
+            "stripeContrast",
+            "neutralRowSupport"
+          ],
+          "features": {
+            "stripeContrast": 19.0,
+            "neutralRowSupport": 0.3333
+          }
+        }
+      ],
+      "matches": {
+        "0.3": {
+          "baseline": {
+            "far-lane-cones-1": 2,
+            "far-lane-cones-2": 1
+          },
+          "stripeContrast": {
+            "far-lane-cones-2": 1
+          },
+          "neutralRowSupport": {}
+        },
+        "0.5": {
+          "baseline": {
+            "far-lane-cones-1": 2,
+            "far-lane-cones-2": 1
+          },
+          "stripeContrast": {
+            "far-lane-cones-2": 1
+          },
+          "neutralRowSupport": {}
+        }
+      }
+    },
+    {
+      "id": "toll-partial-cone",
+      "session": "20261023_073854",
+      "requested": 802.5,
+      "pts": 802.4735888888889,
+      "roiPx": [
+        1068,
+        365,
+        1145,
+        478
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "rgbSha256": "cc0f4c00e9a3998693873ea5f0f6a899acbd527912343896dd044fe19a004437",
+      "annotations": [
+        {
+          "id": "toll-partial-cone-1",
+          "class": "cone",
+          "challenge": "base_occluded",
+          "visibleBoxPx": [
+            1093,
+            378,
+            1125,
+            446
+          ],
+          "box": [
+            0.85390625,
+            0.525,
+            0.87890625,
+            0.6194444444444445
+          ]
+        }
+      ],
+      "proposals": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.8531676530838013,
+            0.5273981094360352,
+            0.8798210024833679,
+            0.6237953901290894
+          ],
+          "score": 0.6757347583770752,
+          "id": 1,
+          "weakEvidence": [],
+          "features": {
+            "stripeContrast": 107.3333,
+            "neutralRowSupport": 0.5556
+          }
+        }
+      ],
+      "matches": {
+        "0.3": {
+          "baseline": {
+            "toll-partial-cone-1": 1
+          },
+          "stripeContrast": {
+            "toll-partial-cone-1": 1
+          },
+          "neutralRowSupport": {
+            "toll-partial-cone-1": 1
+          }
+        },
+        "0.5": {
+          "baseline": {
+            "toll-partial-cone-1": 1
+          },
+          "stripeContrast": {
+            "toll-partial-cone-1": 1
+          },
+          "neutralRowSupport": {
+            "toll-partial-cone-1": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "maintenance-distant-cones",
+      "session": "20261023_073854",
+      "requested": 832.5,
+      "pts": 832.4683444444445,
+      "roiPx": [
+        449,
+        394,
+        608,
+        440
+      ],
+      "size": [
+        1280,
+        720
+      ],
+      "rgbSha256": "1703316608ad888dd5691b19b3eeab83f7f1d5ca39c4f75a2a69c0fe0fff89c5",
+      "annotations": [
+        {
+          "id": "maintenance-distant-cones-1",
+          "class": "cone",
+          "challenge": "small",
+          "visibleBoxPx": [
+            460,
+            403,
+            466,
+            421
+          ],
+          "box": [
+            0.359375,
+            0.5597222222222222,
+            0.3640625,
+            0.5847222222222223
+          ]
+        },
+        {
+          "id": "maintenance-distant-cones-2",
+          "class": "cone",
+          "challenge": "small",
+          "visibleBoxPx": [
+            476,
+            404,
+            483,
+            423
+          ],
+          "box": [
+            0.371875,
+            0.5611111111111111,
+            0.37734375,
+            0.5875
+          ]
+        },
+        {
+          "id": "maintenance-distant-cones-3",
+          "class": "cone",
+          "challenge": "small",
+          "visibleBoxPx": [
+            508,
+            404,
+            517,
+            425
+          ],
+          "box": [
+            0.396875,
+            0.5611111111111111,
+            0.40390625,
+            0.5902777777777778
+          ]
+        },
+        {
+          "id": "maintenance-distant-cones-4",
+          "class": "cone",
+          "challenge": "small",
+          "visibleBoxPx": [
+            539,
+            404,
+            548,
+            426
+          ],
+          "box": [
+            0.42109375,
+            0.5611111111111111,
+            0.428125,
+            0.5916666666666667
+          ]
+        },
+        {
+          "id": "maintenance-distant-cones-5",
+          "class": "cone",
+          "challenge": "small",
+          "visibleBoxPx": [
+            580,
+            405,
+            590,
+            426
+          ],
+          "box": [
+            0.453125,
+            0.5625,
+            0.4609375,
+            0.5916666666666667
+          ]
+        }
+      ],
+      "proposals": [
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.4524155259132385,
+            0.5661090612411499,
+            0.45902442932128906,
+            0.5898236036300659
+          ],
+          "score": 0.6327008605003357,
+          "id": 1,
+          "weakEvidence": [
+            "stripeContrast",
+            "neutralRowSupport"
+          ],
+          "features": {
+            "stripeContrast": 4.0,
+            "neutralRowSupport": 0.0
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.3961417078971863,
+            0.5658807754516602,
+            0.40243297815322876,
+            0.5876038670539856
+          ],
+          "score": 0.6244335770606995,
+          "id": 2,
+          "weakEvidence": [
+            "stripeContrast",
+            "neutralRowSupport"
+          ],
+          "features": {
+            "stripeContrast": 1.5,
+            "neutralRowSupport": 0.0
+          }
+        },
+        {
+          "label": "cone_candidate",
+          "box": [
+            0.41975903511047363,
+            0.5673054456710815,
+            0.4267835021018982,
+            0.5918320417404175
+          ],
+          "score": 0.5791541337966919,
+          "id": 3,
+          "weakEvidence": [
+            "stripeContrast",
+            "neutralRowSupport"
+          ],
+          "features": {
+            "stripeContrast": 4.0,
+            "neutralRowSupport": 0.0
+          }
+        }
+      ],
+      "matches": {
+        "0.3": {
+          "baseline": {
+            "maintenance-distant-cones-3": 2,
+            "maintenance-distant-cones-4": 3,
+            "maintenance-distant-cones-5": 1
+          },
+          "stripeContrast": {},
+          "neutralRowSupport": {}
+        },
+        "0.5": {
+          "baseline": {
+            "maintenance-distant-cones-3": 2,
+            "maintenance-distant-cones-4": 3,
+            "maintenance-distant-cones-5": 1
+          },
+          "stripeContrast": {},
+          "neutralRowSupport": {}
+        }
+      }
+    }
+  ]
+}

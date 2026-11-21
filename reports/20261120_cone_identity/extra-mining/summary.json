@@ -1,0 +1,27 @@
+{
+  "20261102_202258": {
+    "duration": 2198.0,
+    "samples": 146,
+    "withCandidates": 0,
+    "clusters": []
+  },
+  "20261031_175639": {
+    "duration": 2343.0,
+    "samples": 156,
+    "withCandidates": 2,
+    "clusters": [
+      {
+        "start": 832.5,
+        "end": 832.5,
+        "frames": 1,
+        "maxCount": 2
+      },
+      {
+        "start": 2227.5,
+        "end": 2227.5,
+        "frames": 1,
+        "maxCount": 1
+      }
+    ]
+  }
+}

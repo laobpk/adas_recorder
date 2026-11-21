@@ -33,7 +33,9 @@ NONVEHICLE = {0: '行人', 1: '自行车', 3: '摩托车'}
 LIGHT = 9
 
 
-def load_phone(folder):
+def load_phone(folder, *, keep_lane_gaps=False):
+    from lane_log import parse
+
     origin = int(next(csv.DictReader((folder / 'camera_timestamps.csv').open()))['sensor_timestamp_ns'])
     vehicles, lanes = [], []
     for line in (folder / 'perception.jsonl').read_text(encoding='utf-8').splitlines():
@@ -47,7 +49,13 @@ def load_phone(folder):
         boxes = [[round(b[0] / 640, 4), round(b[1] / 360, 4), round(b[2] / 640, 4), round(b[3] / 360, 4),
                   round(b[4], 3)] for b in record['vehicleBoxes']]
         vehicles.append((moment, boxes))
-        if 'laneRows' in record:
+        if keep_lane_gaps:
+            try:
+                rows = parse(record)['rows']
+            except ValueError:
+                rows = []
+            lanes.append((moment, rows))
+        elif 'laneRows' in record:
             lanes.append((moment, record['laneRows']))
     vehicles.sort()
     lanes.sort()

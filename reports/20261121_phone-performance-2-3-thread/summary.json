@@ -1,0 +1,244 @@
+{
+  "cases": [
+    {
+      "case": "camera-perf-analysis-2-1795223301825",
+      "mode": "analysis",
+      "threads": 2,
+      "intervalMs": 100,
+      "requestedSeconds": 30,
+      "cameraId": "0",
+      "requestedFps": "[15, 15]",
+      "warmupSeconds": 5,
+      "steadySeconds": 25.000578582,
+      "analyses": 26,
+      "analysisHz": 1.039975931545823,
+      "pipelineMs": {
+        "count": 26,
+        "min": 779.357187,
+        "median": 830.313594,
+        "p95": 964.678619,
+        "max": 998.537344
+      },
+      "preprocessMs": {
+        "count": 26,
+        "min": 31.24151,
+        "median": 31.353307,
+        "p95": 31.757891,
+        "max": 34.824479
+      },
+      "inferenceAndDecodeMs": {
+        "count": 26,
+        "min": 748.030364,
+        "median": 798.8481770000001,
+        "p95": 933.3050254999999,
+        "max": 967.149687
+      },
+      "cameraStopMs": 998.130885,
+      "cameraCallbacks": {
+        "samples": 308,
+        "nonIncreasing": 0,
+        "gapsOver200ms": 29,
+        "intervalsSeconds": {
+          "count": 307,
+          "min": 0.056663832161575556,
+          "median": 0.06665515620261431,
+          "p95": 0.26662067712750287,
+          "max": 0.9998275001998991
+        }
+      },
+      "video": null
+    },
+    {
+      "case": "camera-perf-analysis-3-1795223335192",
+      "mode": "analysis",
+      "threads": 3,
+      "intervalMs": 100,
+      "requestedSeconds": 30,
+      "cameraId": "0",
+      "requestedFps": "[15, 15]",
+      "warmupSeconds": 5,
+      "steadySeconds": 25.000162645,
+      "analyses": 28,
+      "analysisHz": 1.1199927135514043,
+      "pipelineMs": {
+        "count": 28,
+        "min": 630.083281,
+        "median": 696.379427,
+        "p95": 2146.7757701499977,
+        "max": 2901.914322
+      },
+      "preprocessMs": {
+        "count": 28,
+        "min": 31.707136,
+        "median": 36.255078,
+        "p95": 36.997260749999995,
+        "max": 39.843437
+      },
+      "inferenceAndDecodeMs": {
+        "count": 28,
+        "min": 598.376145,
+        "median": 661.2615885,
+        "p95": 2112.1789363499975,
+        "max": 2867.200051
+      },
+      "cameraStopMs": 700.777395,
+      "cameraCallbacks": {
+        "samples": 329,
+        "nonIncreasing": 0,
+        "gapsOver200ms": 11,
+        "intervalsSeconds": {
+          "count": 328,
+          "min": 0.05666383286006749,
+          "median": 0.06665515620261431,
+          "p95": 0.1999654685962014,
+          "max": 0.9998274999670684
+        }
+      },
+      "video": null
+    },
+    {
+      "case": "camera-perf-video-2-1795223265281",
+      "mode": "video",
+      "threads": 2,
+      "intervalMs": 100,
+      "requestedSeconds": 30,
+      "cameraId": "0",
+      "requestedFps": "[15, 15]",
+      "warmupSeconds": 5,
+      "steadySeconds": 25.000202749,
+      "analyses": 36,
+      "analysisHz": 1.4399883217523102,
+      "pipelineMs": {
+        "count": 36,
+        "min": 519.9575,
+        "median": 528.87763,
+        "p95": 1081.2263404999999,
+        "max": 1330.516562
+      },
+      "preprocessMs": {
+        "count": 36,
+        "min": 21.661302,
+        "median": 21.873072999999998,
+        "p95": 31.71248725,
+        "max": 34.818697
+      },
+      "inferenceAndDecodeMs": {
+        "count": 36,
+        "min": 498.151927,
+        "median": 507.1042445,
+        "p95": 1056.94123675,
+        "max": 1299.074583
+      },
+      "cameraStopMs": 3847.677916,
+      "cameraCallbacks": {
+        "samples": 342,
+        "nonIncreasing": 0,
+        "gapsOver200ms": 18,
+        "intervalsSeconds": {
+          "count": 341,
+          "min": 0.05666383309289813,
+          "median": 0.06665515620261431,
+          "p95": 0.2666206250432879,
+          "max": 0.6665516148786992
+        }
+      },
+      "video": {
+        "frames": 319,
+        "missingPts": 0,
+        "spanSeconds": 29.45158888888889,
+        "samples": 319,
+        "nonIncreasing": 0,
+        "gapsOver200ms": 16,
+        "intervalsSeconds": {
+          "count": 318,
+          "min": 0.05666666666666664,
+          "median": 0.06665555555555613,
+          "p95": 0.20996499999999976,
+          "max": 0.7332111111111139
+        }
+      }
+    },
+    {
+      "case": "camera-perf-video-3-1795223368396",
+      "mode": "video",
+      "threads": 3,
+      "intervalMs": 100,
+      "requestedSeconds": 30,
+      "cameraId": "0",
+      "requestedFps": "[15, 15]",
+      "warmupSeconds": 5,
+      "steadySeconds": 25.000138999,
+      "analyses": 28,
+      "analysisHz": 1.1199937728794225,
+      "pipelineMs": {
+        "count": 28,
+        "min": 686.154687,
+        "median": 755.213776,
+        "p95": 1319.7972859499998,
+        "max": 1398.274427
+      },
+      "preprocessMs": {
+        "count": 28,
+        "min": 36.2225,
+        "median": 36.445885,
+        "p95": 39.08137755,
+        "max": 40.981406
+      },
+      "inferenceAndDecodeMs": {
+        "count": 28,
+        "min": 647.691458,
+        "median": 718.844192,
+        "p95": 1283.3246351999999,
+        "max": 1361.652083
+      },
+      "cameraStopMs": 1727.796041,
+      "cameraCallbacks": {
+        "samples": 289,
+        "nonIncreasing": 0,
+        "gapsOver200ms": 35,
+        "intervalsSeconds": {
+          "count": 288,
+          "min": 0.056663832161575556,
+          "median": 0.06665515620261431,
+          "p95": 0.30994649560889076,
+          "max": 0.6665516670327634
+        }
+      },
+      "video": {
+        "frames": 255,
+        "missingPts": 0,
+        "spanSeconds": 28.98501111111111,
+        "samples": 255,
+        "nonIncreasing": 0,
+        "gapsOver200ms": 32,
+        "intervalsSeconds": {
+          "count": 254,
+          "min": 0.05666666666666664,
+          "median": 0.06665555555555613,
+          "p95": 0.3999261111111114,
+          "max": 0.9331666666666667
+        }
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "threads": 2,
+      "intervalMs": 100,
+      "recordingCase": "camera-perf-video-2-1795223265281",
+      "analysisOnlyCase": "camera-perf-analysis-2-1795223301825",
+      "recordingHz": 1.4399883217523102,
+      "analysisOnlyHz": 1.039975931545823,
+      "differenceHz": -0.40001239020648716
+    },
+    {
+      "threads": 3,
+      "intervalMs": 100,
+      "recordingCase": "camera-perf-video-3-1795223368396",
+      "analysisOnlyCase": "camera-perf-analysis-3-1795223335192",
+      "recordingHz": 1.1199937728794225,
+      "analysisOnlyHz": 1.1199927135514043,
+      "differenceHz": -1.0593280181936393e-06
+    }
+  ]
+}

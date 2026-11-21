@@ -1,0 +1,26 @@
+test_failure_with_history_is_labelled_history (test_adas_api.ConeStateTests.test_failure_with_history_is_labelled_history) ... ok
+test_failure_without_history_is_unavailable (test_adas_api.ConeStateTests.test_failure_without_history_is_unavailable) ... ok
+test_history_empty_is_distinct (test_adas_api.ConeStateTests.test_history_empty_is_distinct) ... ok
+test_valid_empty_is_not_error (test_adas_api.ConeStateTests.test_valid_empty_is_not_error) ... ok
+test_future_records_are_ignored (test_adas_api.LanePairTests.test_future_records_are_ignored) ... ok
+test_large_gap_is_not_bridged (test_adas_api.LanePairTests.test_large_gap_is_not_bridged) ... ok
+test_single_record_has_no_previous (test_adas_api.LanePairTests.test_single_record_has_no_previous) ... ok
+test_small_clock_offset_is_tolerated (test_adas_api.LanePairTests.test_small_clock_offset_is_tolerated) ... ok
+test_stale_current_is_rejected (test_adas_api.LanePairTests.test_stale_current_is_rejected) ... ok
+test_two_records_in_range (test_adas_api.LanePairTests.test_two_records_in_range) ... ok
+test_b_does_not_inherit_a_calibration (test_adas_api.SessionIsolationTests.test_b_does_not_inherit_a_calibration) ... ok
+test_cache_invalidates_when_calibration_changes (test_adas_api.SessionIsolationTests.test_cache_invalidates_when_calibration_changes) ... ok
+test_each_session_reads_its_own_gps (test_adas_api.SessionIsolationTests.test_each_session_reads_its_own_gps) ... ok
+test_missing_calibration_is_uncalibrated_not_default (test_adas_api.SessionIsolationTests.test_missing_calibration_is_uncalibrated_not_default) ... ok
+test_rejects_path_tricks (test_adas_api.SessionIsolationTests.test_rejects_path_tricks) ... ok
+test_session_calibration_is_used (test_adas_api.SessionIsolationTests.test_session_calibration_is_used) ... ok
+test_future_sample_is_ignored (test_adas_api.SpeedSampleTests.test_future_sample_is_ignored) ... ok
+test_invalid_values_are_rejected (test_adas_api.SpeedSampleTests.test_invalid_values_are_rejected) ... ok
+test_stale_sample_is_rejected (test_adas_api.SpeedSampleTests.test_stale_sample_is_rejected) ... ok
+test_uses_past_sample_only (test_adas_api.SpeedSampleTests.test_uses_past_sample_only) ... ok
+test_two_different_records_are_required (test_adas_api.SustainedTests.test_two_different_records_are_required) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.052s
+
+OK

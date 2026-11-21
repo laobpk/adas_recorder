@@ -1,0 +1,16 @@
+test_speed_limit_rejects_out_of_range (test_hud.HudTests.test_speed_limit_rejects_out_of_range) ... ok
+test_speed_limits_sorted_and_bom_tolerant (test_hud.HudTests.test_speed_limits_sorted_and_bom_tolerant) ... ok
+test_sustained_crossed_requires_two_frames (test_hud.HudTests.test_sustained_crossed_requires_two_frames) ... ok
+test_sustained_ignores_missing_ldw (test_hud.HudTests.test_sustained_ignores_missing_ldw) ... ok
+test_vote_drops_isolated_colour (test_hud.HudTests.test_vote_drops_isolated_colour) ... ok
+test_vote_keeps_repeated_colour (test_hud.HudTests.test_vote_keeps_repeated_colour) ... ok
+test_holds_until_next_event (test_speed_limit_state.SpeedLimitStateTests.test_holds_until_next_event) ... ok
+test_no_event_yet (test_speed_limit_state.SpeedLimitStateTests.test_no_event_yet) ... ok
+test_old_limit_is_stale (test_speed_limit_state.SpeedLimitStateTests.test_old_limit_is_stale) ... ok
+test_refreshes_at_next_event (test_speed_limit_state.SpeedLimitStateTests.test_refreshes_at_next_event) ... ok
+test_ttl_boundary_is_not_stale (test_speed_limit_state.SpeedLimitStateTests.test_ttl_boundary_is_not_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.004s
+
+OK

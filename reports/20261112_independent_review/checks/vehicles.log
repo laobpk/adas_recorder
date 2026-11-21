@@ -1,0 +1,23 @@
+test_invalid (test_yolop_objects.DecodeTests.test_invalid) ... ok
+test_nms (test_yolop_objects.DecodeTests.test_nms) ... ok
+test_padding_scale_and_score (test_yolop_objects.DecodeTests.test_padding_scale_and_score) ... ok
+test_score_product_filters (test_yolop_objects.DecodeTests.test_score_product_filters) ... ok
+test_combined_road_uses_same_inference (test_shared_perception.SharedTests.test_combined_road_uses_same_inference) ... ok
+test_invalid_segmentation_fails (test_shared_perception.SharedTests.test_invalid_segmentation_fails) ... ok
+test_shared_outputs_keep_nonvehicles_and_exclude_duplicate_vehicle (test_shared_perception.SharedTests.test_shared_outputs_keep_nonvehicles_and_exclude_duplicate_vehicle) ... ok
+test_detects_output_and_alignment_changes (test_scene_regression.RegressionTests.test_detects_output_and_alignment_changes) ... ok
+test_coverage (test_causal_frames.CausalTests.test_coverage) ... ok
+test_empty_is_observation_not_old_objects (test_causal_frames.CausalTests.test_empty_is_observation_not_old_objects) ... ok
+test_empty_run (test_causal_frames.CausalTests.test_empty_run) ... ok
+test_expiry (test_causal_frames.CausalTests.test_expiry) ... ok
+test_missing_sample_does_not_bridge (test_causal_frames.CausalTests.test_missing_sample_does_not_bridge) ... ok
+test_no_future (test_causal_frames.CausalTests.test_no_future) ... ok
+test_no_mutation (test_causal_frames.CausalTests.test_no_mutation) ... ok
+test_rewind_no_hidden_state (test_causal_frames.CausalTests.test_rewind_no_hidden_state) ... ok
+test_source_mismatch (test_causal_frames.CausalTests.test_source_mismatch) ... ok
+test_validation (test_causal_frames.CausalTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.173s
+
+OK

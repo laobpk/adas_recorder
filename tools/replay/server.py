@@ -270,9 +270,12 @@ def make_server(root, port, host='127.0.0.1'):
 
         def respond(self):
             path = unquote(urlsplit(self.path).path)
+            if path == '/fcw-shadow/':
+                return self.file(STATIC / 'shadow_warning.html')
             for prefix, folder in (('/commute-review/', '20261106_commute'), ('/ldw/', '20261107_ldw_shadow'),
                                    ('/ldw-state/', '20261108_ldw_state'), ('/run-demo/', '20261111_run_demo'),
-                                   ('/hud/', '20261111_hud')):
+                                   ('/hud/', '20261111_hud'),
+                                   ('/fcw-shadow/', '20261121_fcw_review/shadow-two-level')):
                 if not path.startswith(prefix):
                     continue
                 relative = (path[len(prefix):].strip('/') or 'index.html')
@@ -319,7 +322,7 @@ def make_server(root, port, host='127.0.0.1'):
                 for name, folder in sorted(sessions().items(), reverse=True):
                     if not (folder / 'camera.mp4').is_file():
                         continue
-                    applied = (root / 'calibration/sessions' / f'{name}.json').is_file()
+                    applied = session_calibration.calibration_path(root, name).is_file()
                     result.append({'id': name, 'calibration': applied})
                 return self.json(result)
             if path == '/api/calibration/frame':
@@ -335,8 +338,12 @@ def make_server(root, port, host='127.0.0.1'):
                 return
             if path == '/api/adas/frame':
                 query = parse_qs(urlsplit(self.path).query)
-                return self.json(adas_api.frame((query.get('session') or [''])[0],
-                                                (query.get('time') or ['0'])[0]))
+                try:
+                    return self.json(adas_api.frame((query.get('session') or [''])[0],
+                                                    (query.get('time') or ['0'])[0], root=root,
+                                                    cone_supplement=query.get('coneCrop') == ['1']))
+                except ValueError as error:
+                    return self.json({'error': str(error)}, 400)
             if path == '/calibrate.html':
                 return self.file(STATIC / 'calibrate.html')
             if path == "/api/sessions":

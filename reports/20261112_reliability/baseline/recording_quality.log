@@ -1,0 +1,31 @@
+test_bad_box_and_time (test_cone_quality.ConeQualityTest.test_bad_box_and_time) ... ok
+test_duplicate_and_error (test_cone_quality.ConeQualityTest.test_duplicate_and_error) ... ok
+test_empty_is_sample (test_cone_quality.ConeQualityTest.test_empty_is_sample) ... ok
+test_invalid_config (test_cone_quality.ConeQualityTest.test_invalid_config) ... ok
+test_states (test_cone_quality.ConeQualityTest.test_states) ... ok
+test_box_coordinates_and_legacy (test_phone_quality.PhoneQualityTest.test_box_coordinates_and_legacy) ... ok
+test_configured_cadence_without_inference_log (test_phone_quality.PhoneQualityTest.test_configured_cadence_without_inference_log) ... ok
+test_fast_setting_is_not_observed_frequency (test_phone_quality.PhoneQualityTest.test_fast_setting_is_not_observed_frequency) ... ok
+test_invalid_errors_and_edges (test_phone_quality.PhoneQualityTest.test_invalid_errors_and_edges) ... ok
+test_missing_is_unknown (test_phone_quality.PhoneQualityTest.test_missing_is_unknown) ... ok
+test_actual_camera_ev_and_missing_values (test_recording_quality.RecordingQualityTests.test_actual_camera_ev_and_missing_values) ... ok
+test_cached_report_rejects_changed_or_added_sources (test_recording_quality.RecordingQualityTests.test_cached_report_rejects_changed_or_added_sources) ... ok
+test_corrupt_stop_and_timestamp_order_are_exposed (test_recording_quality.RecordingQualityTests.test_corrupt_stop_and_timestamp_order_are_exposed) ... ok
+test_missing_data_is_unknown (test_recording_quality.RecordingQualityTests.test_missing_data_is_unknown) ... ok
+test_real_mp4_decode_kept_separate_from_callbacks (test_recording_quality.RecordingQualityTests.test_real_mp4_decode_kept_separate_from_callbacks) ... ok
+test_stop_uses_intent_time_not_worker_write_time (test_recording_quality.RecordingQualityTests.test_stop_uses_intent_time_not_worker_write_time) ... ok
+test_failed_decode_does_not_claim_zero_gaps (test_compare_recording_quality.CompareTests.test_failed_decode_does_not_claim_zero_gaps) ... ok
+test_normalizes_duration_not_raw_gap_count (test_compare_recording_quality.CompareTests.test_normalizes_duration_not_raw_gap_count) ... ok
+test_unknown_cadence_and_input_preservation (test_compare_recording_quality.CompareTests.test_unknown_cadence_and_input_preservation) ... ok
+test_accepts_empty_and_non_empty (test_lane_log.LaneLogTests.test_accepts_empty_and_non_empty) ... ok
+test_accepts_fifteen_rows (test_lane_log.LaneLogTests.test_accepts_fifteen_rows) ... ok
+test_invalid_topology_and_null (test_lane_log.LaneLogTests.test_invalid_topology_and_null) ... ok
+test_missing_field_is_reported_not_crashing (test_lane_log.LaneLogTests.test_missing_field_is_reported_not_crashing) ... ok
+test_rejects_bad_values (test_lane_log.LaneLogTests.test_rejects_bad_values) ... ok
+test_summarize_counts (test_lane_log.LaneLogTests.test_summarize_counts) ... ok
+test_summary_distinguishes_missing_empty_invalid_and_continues (test_lane_log.LaneLogTests.test_summary_distinguishes_missing_empty_invalid_and_continues) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.288s
+
+OK

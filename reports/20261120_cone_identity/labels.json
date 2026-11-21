@@ -1,0 +1,203 @@
+{
+  "reviewer": "Codex visual review of full frames and candidate crops",
+  "scope": "Candidate identity only. No exhaustive annotation of all objects in a frame.",
+  "siteGroups": {
+    "f01": "bus_tail_lights_nov3",
+    "f02": "work_zone_nov3",
+    "f03": "work_zone_nov3",
+    "f04": "work_zone_nov3",
+    "f05": "vehicle_edges_nov3",
+    "f06": "overpass_red_reflection_shared",
+    "f07": "road_maintenance_nov4",
+    "f08": "toll_lane_nov4",
+    "f09": "toll_lane_nov4",
+    "f10": "toll_lane_nov4",
+    "f11": "toll_lane_nov4",
+    "f12": "hood_reflection_nov4",
+    "f13": "overpass_red_reflection_shared",
+    "f14": "overpass_red_reflection_shared",
+    "f15": "overpass_red_reflection_shared",
+    "f16": "left_construction_nov6",
+    "f17": "left_construction_nov6",
+    "f18": "left_construction_nov6",
+    "f19": "right_construction_nov6",
+    "f20": "right_construction_nov6"
+  },
+  "sharedSiteEvidence": {
+    "approxGpsDistanceM": [
+      10.6,
+      15.2
+    ],
+    "frames": [
+      "f06",
+      "f13",
+      "f14",
+      "f15"
+    ],
+    "method": "nearest recorded GPS fix plus matching roadway scene"
+  },
+  "candidates": {
+    "f01-1": {
+      "class": "tail_light"
+    },
+    "f01-2": {
+      "class": "tail_light"
+    },
+    "f02-1": {
+      "class": "cone"
+    },
+    "f02-2": {
+      "class": "cone"
+    },
+    "f02-3": {
+      "class": "cone"
+    },
+    "f02-4": {
+      "class": "cone"
+    },
+    "f02-5": {
+      "class": "cone"
+    },
+    "f02-6": {
+      "class": "cone"
+    },
+    "f03-1": {
+      "class": "cone"
+    },
+    "f03-2": {
+      "class": "cone"
+    },
+    "f03-3": {
+      "class": "cone"
+    },
+    "f04-1": {
+      "class": "cone"
+    },
+    "f04-2": {
+      "class": "cone"
+    },
+    "f04-3": {
+      "class": "cone"
+    },
+    "f05-1": {
+      "class": "vehicle_edge",
+      "note": "白车后部与旁车车身边缘间的红色细节"
+    },
+    "f06-1": {
+      "class": "reflection",
+      "note": "红色倒影位于实际信号灯上方，反射面不确定"
+    },
+    "f06-2": {
+      "class": "reflection",
+      "note": "红色倒影位于实际信号灯上方，反射面不确定"
+    },
+    "f07-1": {
+      "class": "cone",
+      "placement": "roadside"
+    },
+    "f07-2": {
+      "class": "cone",
+      "placement": "roadside"
+    },
+    "f07-3": {
+      "class": "cone",
+      "placement": "on_maintenance_truck"
+    },
+    "f07-4": {
+      "class": "cone",
+      "placement": "on_maintenance_truck"
+    },
+    "f08-1": {
+      "class": "uncertain",
+      "note": "防撞设施附近小红白目标，放大后仍无法区分锥桶与轮廓柱"
+    },
+    "f09-1": {
+      "class": "cone"
+    },
+    "f09-2": {
+      "class": "cone"
+    },
+    "f10-1": {
+      "class": "cone"
+    },
+    "f10-2": {
+      "class": "cone"
+    },
+    "f12-1": {
+      "class": "reflection",
+      "note": "引擎盖上可见发光倒影"
+    },
+    "f12-2": {
+      "class": "reflection",
+      "note": "引擎盖上可见发光倒影"
+    },
+    "f13-1": {
+      "class": "reflection",
+      "note": "红色倒影位于实际信号灯上方，反射面不确定"
+    },
+    "f13-2": {
+      "class": "reflection",
+      "note": "红色倒影位于实际信号灯上方，反射面不确定"
+    },
+    "f14-1": {
+      "class": "reflection",
+      "note": "红色倒影位于实际信号灯上方，反射面不确定"
+    },
+    "f14-2": {
+      "class": "reflection",
+      "note": "红色倒影位于实际信号灯上方，反射面不确定"
+    },
+    "f15-1": {
+      "class": "reflection",
+      "note": "红色倒影位于实际信号灯上方，反射面不确定"
+    },
+    "f16-1": {
+      "class": "cone"
+    },
+    "f16-2": {
+      "class": "cone"
+    },
+    "f16-3": {
+      "class": "cone"
+    },
+    "f16-4": {
+      "class": "cone"
+    },
+    "f16-5": {
+      "class": "cone"
+    },
+    "f16-6": {
+      "class": "cone"
+    },
+    "f17-1": {
+      "class": "cone"
+    },
+    "f17-2": {
+      "class": "cone"
+    },
+    "f18-1": {
+      "class": "cone",
+      "note": "相邻画面中的锥体底座可辨认"
+    },
+    "f18-2": {
+      "class": "cone",
+      "note": "相邻画面中的锥体底座可辨认"
+    },
+    "f18-3": {
+      "class": "cone",
+      "note": "相邻画面中的锥体底座可辨认"
+    },
+    "f19-1": {
+      "class": "cone"
+    },
+    "f19-2": {
+      "class": "cone"
+    },
+    "f20-1": {
+      "class": "cone"
+    },
+    "f20-2": {
+      "class": "cone"
+    }
+  }
+}

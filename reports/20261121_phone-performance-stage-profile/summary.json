@@ -1,0 +1,93 @@
+{
+  "cases": [
+    {
+      "case": "camera-perf-analysis-4-1795223933723",
+      "mode": "analysis",
+      "threads": 4,
+      "intervalMs": 100,
+      "requestedSeconds": 20,
+      "cameraId": "0",
+      "requestedFps": "[15, 15]",
+      "warmupSeconds": 5,
+      "steadySeconds": 15.000349055,
+      "analyses": 41,
+      "analysisHz": 2.7332697292356443,
+      "pipelineMs": {
+        "count": 41,
+        "min": 327.39651,
+        "median": 358.778437,
+        "p95": 372.336875,
+        "max": 405.518333
+      },
+      "captureToDispatchMs": {
+        "count": 41,
+        "min": 79.860916,
+        "median": 106.271592,
+        "p95": 143.308728,
+        "max": 166.076438
+      },
+      "captureToCompletionMs": {
+        "count": 41,
+        "min": 420.955187,
+        "median": 463.555758,
+        "p95": 503.938881,
+        "max": 541.649145
+      },
+      "hostConditions": {
+        "batteryBeforeC": 36.4,
+        "batteryAfterC": 44.6,
+        "maxStartBatteryC": 36.5
+      },
+      "cameraStopMs": 821.877187,
+      "cameraCallbacks": {
+        "samples": 295,
+        "nonIncreasing": 0,
+        "gapsOver200ms": 0,
+        "intervalsSeconds": {
+          "count": 294,
+          "min": 0.06665515596978366,
+          "median": 0.06665515596978366,
+          "p95": 0.0666552089038305,
+          "max": 0.1333103128708899
+        }
+      },
+      "video": null,
+      "preprocessMs": {
+        "count": 41,
+        "min": 20.507292,
+        "median": 23.428854,
+        "p95": 23.518958,
+        "max": 25.161979
+      },
+      "inferenceAndDecodeMs": {
+        "count": 41,
+        "min": 306.785989,
+        "median": 335.263281,
+        "p95": 349.072187,
+        "max": 384.867135
+      },
+      "inputTensorMs": {
+        "count": 41,
+        "min": 1.931771,
+        "median": 2.674636,
+        "p95": 3.757396,
+        "max": 5.304792
+      },
+      "modelRunMs": {
+        "count": 41,
+        "min": 293.695104,
+        "median": 321.555885,
+        "p95": 334.575261,
+        "max": 372.551302
+      },
+      "outputDecodeAndReleaseMs": {
+        "count": 41,
+        "min": 9.790261,
+        "median": 10.617813,
+        "p95": 11.599062,
+        "max": 12.046771
+      }
+    }
+  ],
+  "comparisons": []
+}

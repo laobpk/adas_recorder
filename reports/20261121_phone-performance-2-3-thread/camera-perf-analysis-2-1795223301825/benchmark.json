@@ -1,0 +1,9 @@
+{
+  "mode": "analysis",
+  "inferenceThreads": 2,
+  "intervalMs": 100,
+  "requestedSeconds": 30,
+  "startedNs": 1342418898531180,
+  "stopRequestedNs": 1342448899109762,
+  "stoppedNs": 1342449897240647
+}

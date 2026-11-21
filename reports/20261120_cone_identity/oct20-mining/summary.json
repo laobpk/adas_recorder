@@ -1,0 +1,27 @@
+{
+  "20261020_073333": {
+    "duration": 3283.9,
+    "samples": 219,
+    "withCandidates": 3,
+    "clusters": [
+      {
+        "start": 847.5,
+        "end": 847.5,
+        "frames": 1,
+        "maxCount": 3
+      },
+      {
+        "start": 2692.5,
+        "end": 2692.5,
+        "frames": 1,
+        "maxCount": 1
+      },
+      {
+        "start": 2932.5,
+        "end": 2932.5,
+        "frames": 1,
+        "maxCount": 1
+      }
+    ]
+  }
+}

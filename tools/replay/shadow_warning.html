@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>影子跟车与 AEB · ADAS 回放</title>
+<style>
+body {max-width:1180px; margin:24px auto; padding:0 16px; background:#0b1016; color:#e8f0f7; font:15px/1.5 system-ui}
+a {color:#83ceff}
+h1 {font-size:24px; margin:10px 0 6px}
+h2 {font-size:17px; margin:0 0 8px}
+p {margin:6px 0 12px}
+.note {color:#a9baca; font-size:14px}
+.grid {display:grid; grid-template-columns:minmax(0, 1fr) minmax(286px, .45fr); gap:14px}
+.panel {background:#111b24; border:1px solid #273847; border-radius:8px; padding:12px}
+.player {position:relative; background:#000; border-radius:8px; overflow:hidden}
+video {display:block; width:100%; height:auto; aspect-ratio:16/9}
+#lead {position:absolute; outline:2px solid #65e0af; pointer-events:none}
+.level {padding:8px 10px; margin:8px 0; border:1px solid #334657; border-left-width:4px; border-radius:6px}
+.level strong {display:block}
+#following.active {background:#3a2b13; border-color:#e8ae50}
+#aeb.active {background:#412126; border-color:#f48087}
+select, button {background:#1d2a35; color:#edf3f8; border:1px solid #567082; padding:7px 9px; border-radius:6px; font:inherit}
+select {max-width:100%}
+button {cursor:pointer}
+.tools {display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:8px 0}
+#events {margin:8px 0 0; padding-left:22px}
+#events button {margin:3px 0; text-align:left}
+@media (max-width:740px) {.grid {grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a href="/adas/">返回 ADAS 实时回放</a>
+<h1>影子跟车与 AEB</h1>
+<p class="note">基于已录制视频的离线复核。第一档反映持续接近，等速跟车的车距尚未评估。</p>
+<div class="grid">
+  <section>
+    <div class="player"><video id="video" controls preload="metadata"></video><div id="lead" hidden></div></div>
+    <div class="tools">
+      <label for="clips">复核片段</label>
+      <select id="clips" disabled></select>
+      <button id="jump-drop" type="button" hidden>跳到减速开始</button>
+    </div>
+    <p id="drop" class="note"></p>
+    <p id="window-coverage" class="note"></p>
+    <p id="coverage" class="note"></p>
+  </section>
+  <section class="panel">
+    <h2>两档提示</h2>
+    <p id="estimate">正在读取分析结果…</p>
+    <div id="following" class="level"><strong>第一档 · 跟车提示</strong><span id="following-state">—</span></div>
+    <div id="aeb" class="level"><strong>第二档 · AEB 介入候选</strong><span id="aeb-state">—</span></div>
+    <p id="thresholds" class="note"></p>
+    <h2>本段事件</h2>
+    <p id="no-events" class="note"></p>
+    <ul id="events"></ul>
+  </section>
+</div>
+<script>
+const byId = id => document.getElementById(id);
+const video = byId('video');
+const clips = byId('clips');
+const lead = byId('lead');
+const dropButton = byId('jump-drop');
+const levels = [
+    {name:'following', panel:byId('following'), status:byId('following-state'), label:'跟车提示'},
+    {name:'aeb_shadow', panel:byId('aeb'), status:byId('aeb-state'), label:'AEB 介入候选'}
+];
+const reason = {
+    warming_up:'正在积累连续观测',
+    approach_unverified:'未确认持续接近',
+    lateral_motion:'前车框存在横向移动',
+    path_boundary_uncertain:'目标靠近走廊边界',
+    no_path_lead:'当前无可用前车'
+};
+const dropRelation = {
+    drop_after_trigger:'提示后观察到减速',
+    drop_before_trigger:'提示前已观察到减速',
+    trigger_in_drop_interval:'提示出现在减速期间'
+};
+let report;
+let shownWindow;
+let pendingSeek;
+let playbackFrame;
+
+function clock(seconds) {
+    const rounded = Math.round(seconds * 10);
+    return Math.floor(rounded / 600) + ':' + ((rounded % 600) / 10).toFixed(1).padStart(4, '0');
+}
+
+function seek(time) {
+    if (video.readyState) video.currentTime = time;
+    else pendingSeek = time;
+}
+
+function showWindow(window) {
+    shownWindow = window;
+    clips.value = report.windows.indexOf(window);
+    const drop = window.speedDrop;
+    dropButton.hidden = !drop;
+    byId('drop').textContent = drop
+        ? 'GPS 减速 ' + clock(drop.start) + '–' + clock(drop.end)
+          + ' · ' + Math.round(drop.fromMps * 3.6) + ' → ' + Math.round(drop.toMps * 3.6) + ' km/h'
+        : '旧版候选对照片段';
+    const estimates = window.rows.filter(row => Number.isFinite(row.ttc)).length;
+    byId('window-coverage').textContent = '本段可估计 TTC 的采样 ' + estimates + ' / ' + window.rows.length;
+    byId('no-events').textContent = window.events.length ? ''
+        : estimates ? '本段没有确认到候选事件' : '本段没有可用的 TTC，无法评估';
+    byId('events').replaceChildren(...window.events.map(event => {
+        const entry = document.createElement('li');
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = clock(event.triggerS) + ' · ' + levels.find(level => level.name === event.level).label
+            + ' · 最短 TTC ' + event.minTtcS.toFixed(2) + ' 秒';
+        if (event.speedDropEvidence) button.textContent += ' · ' + dropRelation[event.speedDropEvidence.relation];
+        button.addEventListener('click', () => seek(event.triggerS));
+        entry.append(button);
+        return entry;
+    }));
+}
+
+function draw(time = video.currentTime) {
+    if (!report) return;
+    const window = report.windows.find(item => item.start <= time && time < item.end);
+    if (window && window !== shownWindow) showWindow(window);
+    const row = window?.rows.findLast(item => item.time <= time && time - item.time <= 1.75 / report.hz);
+    const ttc = row?.ttc;
+    byId('estimate').textContent = Number.isFinite(ttc)
+        ? '估计 TTC ' + ttc.toFixed(2) + ' 秒'
+        : 'TTC 未知 · ' + (row ? reason[row.reason] : window ? '无有效观测' : '当前时间未分析');
+    const active = row && window.events.findLast(event => event.track === row.track
+        && event.triggerS <= row.time && row.time <= event.endS && event.level === 'aeb_shadow');
+    const following = row && window.events.some(event => event.level === 'following'
+        && event.track === row.track && event.triggerS <= row.time && row.time <= event.endS);
+    for (const level of levels) {
+        const highlighted = level.name === 'following' ? Boolean(following && !active) : Boolean(active);
+        level.panel.classList.toggle('active', highlighted);
+        level.status.textContent = highlighted ? '候选触发' : following && active && level.name === 'following'
+            ? '已升级到第二档' : Number.isFinite(ttc) ? '未触发' : '未评估';
+    }
+    const box = row?.box;
+    lead.hidden = !box;
+    if (box) {
+        lead.style.left = box[0] * 100 + '%';
+        lead.style.top = box[1] * 100 + '%';
+        lead.style.width = (box[2] - box[0]) * 100 + '%';
+        lead.style.height = (box[3] - box[1]) * 100 + '%';
+    }
+}
+
+function selectWindow(window) {
+    showWindow(window);
+    seek(window.start);
+}
+
+function onFrame(_, frame) {
+    playbackFrame = undefined;
+    draw(frame.mediaTime);
+    if (!video.paused) playbackFrame = video.requestVideoFrameCallback(onFrame);
+}
+
+if (video.requestVideoFrameCallback) {
+    video.addEventListener('play', () => {
+        if (playbackFrame === undefined) playbackFrame = video.requestVideoFrameCallback(onFrame);
+    });
+}
+for (const event of ['timeupdate', 'seeking', 'seeked']) {
+    video.addEventListener(event, () => draw());
+}
+video.addEventListener('loadedmetadata', () => {
+    if (pendingSeek !== undefined) {
+        seek(pendingSeek);
+        pendingSeek = undefined;
+    }
+    draw();
+});
+video.addEventListener('error', () => {
+    byId('coverage').textContent += ' · 视频加载失败';
+});
+clips.addEventListener('change', () => selectWindow(report.windows[Number(clips.value)]));
+dropButton.addEventListener('click', () => seek(shownWindow.speedDrop.start));
+
+async function init() {
+    const response = await fetch('/fcw-shadow/results.json');
+    if (!response.ok) throw Error('HTTP ' + response.status);
+    report = await response.json();
+    const events = report.windows.flatMap(window => window.events);
+    const counts = name => events.filter(event => event.level === name).length;
+    byId('coverage').textContent = report.session + ' · ' + report.hz + ' Hz · ' + report.windows.length
+        + ' 个复核片段 · 跟车提示 ' + counts('following') + ' · AEB 候选 ' + counts('aeb_shadow');
+    byId('thresholds').textContent = '试验门槛 ' + report.followingThresholdS.toFixed(1) + ' / '
+        + report.aebThresholdS.toFixed(1) + ' 秒。每档要求同一前车两次连续观测低于门槛。';
+    report.windows.forEach((window, index) => {
+        const label = window.speedDrop ? 'GPS 减速 ' + clock(window.speedDrop.start) : '旧版对照 ' + clock(window.start);
+        clips.add(new Option(label, index));
+    });
+    clips.disabled = false;
+    selectWindow(report.windows[0]);
+    video.src = '/video/' + encodeURIComponent(report.session);
+}
+init().catch(error => {
+    byId('estimate').textContent = '分析结果加载失败（' + error.message + '）';
+});
+</script>
+</body>
+</html>

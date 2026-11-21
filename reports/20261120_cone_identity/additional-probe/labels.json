@@ -1,0 +1,47 @@
+{
+  "reviewer": "Codex visual review of original frame and enlarged proposals",
+  "scope": "New sites, dates, and crop appearance. Candidate identities only.",
+  "siteGroups": {
+    "f01": "night_barrier_reflections",
+    "f02": "night_motorcycle_tail_lamp",
+    "f03": "toll_flexible_posts",
+    "f04": "overpass_roadside_cone",
+    "f05": "intersection_flexible_posts"
+  },
+  "nearestOriginalSiteMeters": {
+    "f01": 1904.2,
+    "f02": 7189.7,
+    "f03": 2084.2,
+    "f04": 2124.5,
+    "f05": 1796.1
+  },
+  "candidates": {
+    "f01-1": {
+      "class": "reflection",
+      "note": "夜间混凝土隔离墙上的红色反光"
+    },
+    "f01-2": {
+      "class": "reflection",
+      "note": "同一隔离墙反光区域的第二个候选"
+    },
+    "f02-1": {
+      "class": "tail_light",
+      "note": "相邻画面确认红色光源随两轮车移动"
+    },
+    "f03-1": {
+      "class": "delineator"
+    },
+    "f03-2": {
+      "class": "delineator"
+    },
+    "f03-3": {
+      "class": "delineator"
+    },
+    "f04-1": {
+      "class": "cone"
+    },
+    "f05-1": {
+      "class": "delineator"
+    }
+  }
+}

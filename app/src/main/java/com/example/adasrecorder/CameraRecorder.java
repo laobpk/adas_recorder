@@ -27,6 +27,10 @@ import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
 
 final class CameraRecorder implements Recorder {
+    private interface PerceptionFactory {
+        PhonePerception create() throws Exception;
+    }
+
     private final Context context;
     private java.io.File traceDirectory;
     volatile String stopPhase = "";
@@ -58,8 +62,18 @@ final class CameraRecorder implements Recorder {
     }
 
     @Override
-    @SuppressLint("MissingPermission")
     public void start(SessionInfo session) throws Exception {
+        boolean enabled = context.getSharedPreferences("phone_perception",0).getBoolean("enabled",false);
+        start(session, true, false, enabled ? () -> new PhonePerception(context, session) : null);
+    }
+
+    void startBenchmark(SessionInfo session, boolean recordVideo, int intervalMs, int threads) throws Exception {
+        start(session, recordVideo, true, () -> new PhonePerception(context, session, intervalMs, threads));
+    }
+
+    @SuppressLint("MissingPermission")
+    private void start(SessionInfo session, boolean recordVideo, boolean requireAnalysis,
+                       PerceptionFactory analysis) throws Exception {
         traceDirectory=session.dir;stopPhase="";
         firstSensorTimestampNs = -1L;
         frameIndex = 0L;
@@ -87,11 +101,15 @@ final class CameraRecorder implements Recorder {
         }
         if (fixedFarFocus) FocusPolicy.supported(manualFocusDiopters,
                 characteristics.get(CameraCharacteristics.LENS_INFO_MINIMUM_FOCUS_DISTANCE));
-        mediaRecorder = buildMediaRecorder(session, choice.size);
-        Surface recordSurface = mediaRecorder.getSurface();
-        if(context.getSharedPreferences("phone_perception",0).getBoolean("enabled",false)) {
-            try { perception=new PhonePerception(context,session); }
-            catch(Exception e){ PhonePerception.status="分析不可用，继续录像: "+e.getMessage(); }
+        if (recordVideo) mediaRecorder = buildMediaRecorder(session, choice.size);
+        Surface recordSurface = recordVideo ? mediaRecorder.getSurface() : null;
+        if (analysis != null) {
+            try {
+                perception = analysis.create();
+            } catch (Exception e) {
+                if (requireAnalysis) throw e;
+                PhonePerception.status = "分析不可用，继续录像: " + e.getMessage();
+            }
         }
 
         CountDownLatch opened = new CountDownLatch(1);
@@ -122,7 +140,11 @@ final class CameraRecorder implements Recorder {
 
         CountDownLatch configured = new CountDownLatch(1);
         final Exception[] configureError = new Exception[1];
-        cameraDevice.createCaptureSession(perception==null?Collections.singletonList(recordSurface):Arrays.asList(recordSurface,perception.reader.getSurface()),
+        Surface analysisSurface = perception == null ? null : perception.reader.getSurface();
+        java.util.List<Surface> surfaces = !recordVideo ? Collections.singletonList(analysisSurface)
+                : analysisSurface == null ? Collections.singletonList(recordSurface)
+                : Arrays.asList(recordSurface, analysisSurface);
+        cameraDevice.createCaptureSession(surfaces,
                 new CameraCaptureSession.StateCallback() {
                     @Override
                     public void onConfigured(CameraCaptureSession session) {
@@ -137,7 +159,7 @@ final class CameraRecorder implements Recorder {
                     }
                 }, handler);
         await(configured, "camera session configure");
-        if(configureError[0]!=null && perception!=null) {
+        if(configureError[0]!=null && perception!=null && !requireAnalysis) {
             perception.close();perception=null;PhonePerception.status="相机不支持并行分析，已退回纯录像";
             CountDownLatch fallback=new CountDownLatch(1);configureError[0]=null;
             cameraDevice.createCaptureSession(Collections.singletonList(recordSurface),new CameraCaptureSession.StateCallback(){
@@ -151,7 +173,7 @@ final class CameraRecorder implements Recorder {
         }
 
         CaptureRequest.Builder request = cameraDevice.createCaptureRequest(CameraDevice.TEMPLATE_RECORD);
-        request.addTarget(recordSurface);
+        if (recordVideo) request.addTarget(recordSurface);
         if(perception!=null)request.addTarget(perception.reader.getSurface());
         request.set(CaptureRequest.CONTROL_AE_TARGET_FPS_RANGE, choice.fpsRange);
         if (exposureMode != 0) {
@@ -167,6 +189,7 @@ final class CameraRecorder implements Recorder {
         }
         try (FileWriter writer = new FileWriter(session.cameraCapabilitiesTxt, true)) {
             writer.write("selectedCameraId=" + choice.cameraId + "\n");
+            writer.write("requestedFpsRange=" + choice.fpsRange + "\n");
             writer.write("sensorOrientation="+characteristics.get(CameraCharacteristics.SENSOR_ORIENTATION)+"\n");
             writer.write("timestampSource="+characteristics.get(CameraCharacteristics.SENSOR_INFO_TIMESTAMP_SOURCE)+"\n");
             writer.write("focusPolicy=" + (fixedFarFocus ? "manual_diopters_experimental" : "record_template_default") + "\n");
@@ -219,7 +242,7 @@ final class CameraRecorder implements Recorder {
                         + " / " + value(result.get(CaptureResult.SENSOR_SENSITIVITY));
             }
         }, handler);
-        mediaRecorder.start();
+        if (recordVideo) mediaRecorder.start();
     }
 
     @Override

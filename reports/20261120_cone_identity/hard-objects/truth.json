@@ -1,0 +1,240 @@
+{
+  "scope": "Selected recognizable physical objects in seven frames. Boxes follow the visible part only. Does not exhaustively label the scene or the ROI.",
+  "reviewer": "Codex visual review of native frames and coordinate crops",
+  "frames": {
+    "toll-posts": [
+      {
+        "id": "toll-posts-1",
+        "class": "delineator",
+        "challenge": "small",
+        "visibleBoxPx": [
+          241,
+          423,
+          250,
+          455
+        ]
+      },
+      {
+        "id": "toll-posts-2",
+        "class": "delineator",
+        "challenge": "small",
+        "visibleBoxPx": [
+          270,
+          419,
+          278,
+          457
+        ]
+      },
+      {
+        "id": "toll-posts-3",
+        "class": "delineator",
+        "challenge": "small",
+        "visibleBoxPx": [
+          301,
+          427,
+          309,
+          462
+        ]
+      }
+    ],
+    "occluded-cone": [
+      {
+        "id": "occluded-cone-1",
+        "class": "cone",
+        "challenge": "partial_or_occluded",
+        "visibleBoxPx": [
+          129,
+          445,
+          162,
+          524
+        ]
+      }
+    ],
+    "junction-posts": [
+      {
+        "id": "junction-posts-1",
+        "class": "delineator",
+        "challenge": "small_or_hood_occluded",
+        "visibleBoxPx": [
+          644,
+          442,
+          653,
+          498
+        ]
+      },
+      {
+        "id": "junction-posts-2",
+        "class": "delineator",
+        "challenge": "small_or_hood_occluded",
+        "visibleBoxPx": [
+          664,
+          482,
+          679,
+          521
+        ]
+      },
+      {
+        "id": "junction-posts-3",
+        "class": "delineator",
+        "challenge": "small_or_hood_occluded",
+        "visibleBoxPx": [
+          704,
+          451,
+          722,
+          547
+        ]
+      },
+      {
+        "id": "junction-posts-4",
+        "class": "delineator",
+        "challenge": "small_or_hood_occluded",
+        "visibleBoxPx": [
+          770,
+          468,
+          792,
+          590
+        ]
+      },
+      {
+        "id": "junction-posts-5",
+        "class": "delineator",
+        "challenge": "small_or_hood_occluded",
+        "visibleBoxPx": [
+          919,
+          499,
+          947,
+          586
+        ]
+      }
+    ],
+    "work-truck-cones": [
+      {
+        "id": "work-truck-cones-1",
+        "class": "cone",
+        "challenge": "partly_occluded",
+        "visibleBoxPx": [
+          678,
+          343,
+          708,
+          411
+        ]
+      },
+      {
+        "id": "work-truck-cones-2",
+        "class": "cone",
+        "challenge": "partly_occluded",
+        "visibleBoxPx": [
+          747,
+          341,
+          796,
+          456
+        ]
+      },
+      {
+        "id": "work-truck-cones-3",
+        "class": "cone",
+        "challenge": "partly_occluded",
+        "visibleBoxPx": [
+          1009,
+          344,
+          1057,
+          479
+        ]
+      }
+    ],
+    "far-lane-cones": [
+      {
+        "id": "far-lane-cones-1",
+        "class": "cone",
+        "challenge": "far_lane",
+        "visibleBoxPx": [
+          851,
+          349,
+          862,
+          369
+        ]
+      },
+      {
+        "id": "far-lane-cones-2",
+        "class": "cone",
+        "challenge": "far_lane",
+        "visibleBoxPx": [
+          977,
+          349,
+          992,
+          385
+        ]
+      }
+    ],
+    "toll-partial-cone": [
+      {
+        "id": "toll-partial-cone-1",
+        "class": "cone",
+        "challenge": "base_occluded",
+        "visibleBoxPx": [
+          1093,
+          378,
+          1125,
+          446
+        ]
+      }
+    ],
+    "maintenance-distant-cones": [
+      {
+        "id": "maintenance-distant-cones-1",
+        "class": "cone",
+        "challenge": "small",
+        "visibleBoxPx": [
+          460,
+          403,
+          466,
+          421
+        ]
+      },
+      {
+        "id": "maintenance-distant-cones-2",
+        "class": "cone",
+        "challenge": "small",
+        "visibleBoxPx": [
+          476,
+          404,
+          483,
+          423
+        ]
+      },
+      {
+        "id": "maintenance-distant-cones-3",
+        "class": "cone",
+        "challenge": "small",
+        "visibleBoxPx": [
+          508,
+          404,
+          517,
+          425
+        ]
+      },
+      {
+        "id": "maintenance-distant-cones-4",
+        "class": "cone",
+        "challenge": "small",
+        "visibleBoxPx": [
+          539,
+          404,
+          548,
+          426
+        ]
+      },
+      {
+        "id": "maintenance-distant-cones-5",
+        "class": "cone",
+        "challenge": "small",
+        "visibleBoxPx": [
+          580,
+          405,
+          590,
+          426
+        ]
+      }
+    ]
+  }
+}
