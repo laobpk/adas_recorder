@@ -13,6 +13,10 @@ final class SessionInfo {
     final File imuCsv;
     final File gpsCsv;
     final File healthCsv;
+    final File obdCsv;
+    String obdTransport;
+    long obdStoppedElapsedNs;
+    boolean obdComplete;
     final File metadataJson;
     final File cameraCapabilitiesTxt;
 
@@ -31,6 +35,7 @@ final class SessionInfo {
         this.imuCsv = new File(dir, "imu.csv");
         this.gpsCsv = new File(dir, "gps.csv");
         this.healthCsv = new File(dir, "health.csv");
+        this.obdCsv = new File(dir, "obd.csv");
         this.metadataJson = new File(dir, "session.json");
         this.cameraCapabilitiesTxt = new File(dir, "camera_capabilities.txt");
     }

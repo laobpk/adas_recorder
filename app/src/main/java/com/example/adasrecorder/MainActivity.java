@@ -43,6 +43,8 @@ public final class MainActivity extends Activity {
                         || state == RecorderCoordinator.State.ERROR);
                 stopButton.setEnabled(state == RecorderCoordinator.State.RECORDING);
                 videoOption.setEnabled(state == RecorderCoordinator.State.IDLE || state == RecorderCoordinator.State.ERROR);
+                obd.setEnabled(videoOption.isEnabled());
+                if (videoOption.isEnabled() && service != null) obd.status(service.getObdStatus());
                 analysisOption.setEnabled(videoOption.isEnabled());
                 analysisInterval.setEnabled(videoOption.isEnabled());
                 previewOption.setEnabled(videoOption.isEnabled());
@@ -71,11 +73,13 @@ public final class MainActivity extends Activity {
     private TextView statusView;
     private TextView sessionView;
     private TextView gpsView;
+    private ObdControls obd;
     private final Handler uiHandler = new Handler(Looper.getMainLooper());
     private final Runnable refreshGps = new Runnable() {
         @Override public void run() {
             if(service!=null&&service.getStopProgress()!=null)statusView.setText(service.getStopProgress());
             gpsView.setText(service == null ? "GPS: connecting to recorder" : service.getGpsStatus());
+            if (service != null && !videoOption.isEnabled()) obd.status(service.getObdStatus());
             focusView.setText(service == null ? "Focus: connecting" : service.getFocusStatus());
             if(observation!=null){ObservationFrame frame=PhonePerception.latest;long now=android.os.SystemClock.elapsedRealtimeNanos();
                 boolean fresh=frame!=null&&ObservationPolicy.fresh(frame.receivedNs,frame.completedNs,now);
@@ -132,9 +136,10 @@ public final class MainActivity extends Activity {
         scroll.addView(root);
 
         TextView title = new TextView(this);
-        title.setText("ADAS Recorder M0/M1");
+        title.setText(getApplicationInfo().loadLabel(getPackageManager()));
         title.setTextSize(18f);
         root.addView(title);
+        obd = new ObdControls(this, root);
         analysisOption=new CheckBox(this);analysisOption.setText("实验：低频车辆/车道观察（下次录像生效）");
         analysisOption.setChecked(getSharedPreferences("phone_perception",0).getBoolean("enabled",false));
         analysisOption.setOnCheckedChangeListener((b,checked)->getSharedPreferences("phone_perception",0).edit().putBoolean("enabled",checked).apply());root.addView(analysisOption);
@@ -263,10 +268,11 @@ public final class MainActivity extends Activity {
             }
             try {
                 final float focus = farFocusOption.isChecked() ? FocusPolicy.validate(Float.parseFloat(focusInput.getText().toString())) : 0f;
-                String summary = !videoOption.isChecked() ? "仅GPS/IMU" :
+                String summary = !videoOption.isChecked() ? "GPS / IMU" :
                         (farFocusOption.isChecked() ? "手动对焦 " + focus + " D" : "自动对焦")
                         + "\n" + exposureOption.getSelectedItem().toString()
                         + "\n" + (lowPowerOption.isChecked() ? "720p / 15 fps" : "1080p / 30 fps");
+                summary += "\n" + obd.summary();
                 summary += "\n锥桶实验："+(videoOption.isChecked()&&analysisOption.isChecked()&&coneOption.isChecked()?"开启（候选日志，增加负载）":"关闭");
                 summary += "\n分析："+(videoOption.isChecked()&&analysisOption.isChecked()?"开启，间隔至少"+(AnalysisCadence.fromOption(analysisInterval.getSelectedItemPosition())/1000.0)+"秒（低频观察）":"关闭");
                 new android.app.AlertDialog.Builder(this).setTitle("确认本次录制配置")
@@ -293,6 +299,8 @@ public final class MainActivity extends Activity {
 
     private void beginRecording(float focus) {
             startButton.setEnabled(false);
+            obd.setEnabled(false);
+            obd.status("");
             statusView.setText("State: STARTING");
             try {
                 String profile = VehicleProfile.capture(this,
@@ -308,7 +316,13 @@ public final class MainActivity extends Activity {
             } catch (Exception e) {
                 statusView.setText("Start failed: " + e.getMessage());
                 startButton.setEnabled(true);
+                obd.setEnabled(true);
             }
+    }
+
+    @Override public void onRequestPermissionsResult(int code, String[] permissions, int[] results) {
+        super.onRequestPermissionsResult(code, permissions, results);
+        obd.permissionsResult(code);
     }
 
     private void requestNeededPermissions() {
@@ -341,6 +355,7 @@ public final class MainActivity extends Activity {
 
     @Override
     protected void onStop() {
+        obd.closePicker();
         uiHandler.removeCallbacks(refreshGps);
         if(observation!=null)observation.showFrame(null);
         if (service != null) service.setListener(null);

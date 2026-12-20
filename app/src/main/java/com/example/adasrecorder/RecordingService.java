@@ -63,6 +63,8 @@ public final class RecordingService extends Service {
 
     String getFocusStatus() { return coordinator.getFocusStatus(); }
 
+    String getObdStatus() { return coordinator.getObdStatus(); }
+
     @Override public IBinder onBind(Intent intent) { return binder; }
 
     @Override public int onStartCommand(Intent intent, int flags, int startId) {
@@ -76,16 +78,28 @@ public final class RecordingService extends Service {
                 int exposureMode = intent.getIntExtra("exposureMode", 0);
                 float focusDiopters = intent.getFloatExtra("focusDiopters", 0f);
                 String profile = intent.getStringExtra("vehicleProfile");
+                String target = ObdRecorder.selected(this);
+                boolean bluetooth = target != null && ObdRecorder.canConnect(this);
                 if (Build.VERSION.SDK_INT >= 29) {
-                    startForeground(NOTIFICATION, notification("Starting recording"),
-                            ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
-                                    | (video ? ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA : 0));
+                    int base = ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
+                            | (video ? ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA : 0);
+                    Notification starting = notification("Starting recording");
+                    if (bluetooth) {
+                        try {
+                            startForeground(NOTIFICATION, starting, base | ServiceInfo.FOREGROUND_SERVICE_TYPE_CONNECTED_DEVICE);
+                        } catch (SecurityException e) {
+                            bluetooth = false;
+                        }
+                    }
+                    if (!bluetooth) startForeground(NOTIFICATION, starting, base);
                 } else {
                     startForeground(NOTIFICATION, notification("Starting recording"));
                 }
                 foreground = true;
                 if (!wakeLock.isHeld()) wakeLock.acquire();
-                worker.execute(() -> coordinator.start(video, lowPower, profile, fixedFarFocus, exposureMode, focusDiopters));
+                boolean allowBluetooth = bluetooth;
+                worker.execute(() -> coordinator.start(video, lowPower, profile, fixedFarFocus, exposureMode,
+                        focusDiopters, target, allowBluetooth));
             } catch (RuntimeException e) {
                 update(RecorderCoordinator.State.ERROR, "Start failed: " + e.getMessage(), session);
             }

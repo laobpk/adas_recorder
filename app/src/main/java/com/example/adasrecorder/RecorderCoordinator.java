@@ -24,6 +24,7 @@ final class RecorderCoordinator {
 
     private final SessionManager sessionManager;
     private final GpsRecorder gpsRecorder;
+    private final ObdRecorder obdRecorder;
     private final CameraRecorder cameraRecorder;
     private final List<Recorder> recorders = new ArrayList<>();
     private JSONArray events = new JSONArray();
@@ -38,6 +39,7 @@ final class RecorderCoordinator {
         recorders.add(gpsRecorder);
         recorders.add(new HealthRecorder(context, wakeLockHeld));
         cameraRecorder = new CameraRecorder(context);
+        obdRecorder = new ObdRecorder(context);
     }
 
     void setListener(Listener listener) {
@@ -54,6 +56,8 @@ final class RecorderCoordinator {
 
     String getStopPhase() { return cameraRecorder.stopPhase; }
 
+    String getObdStatus() { return obdRecorder.status(); }
+
     String getFocusStatus() { return cameraRecorder.getFocusStatus(); }
 
     synchronized void start(boolean video, boolean lowPower, String profile, boolean fixedFarFocus) {
@@ -65,13 +69,22 @@ final class RecorderCoordinator {
     }
 
     synchronized void start(boolean video, boolean lowPower, String profile, boolean fixedFarFocus, int exposureMode, float focusDiopters) {
+        start(video, lowPower, profile, fixedFarFocus, exposureMode, focusDiopters, null, false);
+    }
+
+    synchronized void start(boolean video, boolean lowPower, String profile, boolean fixedFarFocus,
+                            int exposureMode, float focusDiopters, String target, boolean allowBluetooth) {
         if (state != State.IDLE && state != State.ERROR) {
             return;
         }
         transition(State.STARTING, "Starting session");
         try {
+            session = null;
+            recorders.remove(obdRecorder);
             recorders.remove(cameraRecorder);
             if (video) recorders.add(cameraRecorder);
+            obdRecorder.configure(target, allowBluetooth);
+            if (target != null) recorders.add(obdRecorder);
             cameraRecorder.setLowPower(lowPower);
             cameraRecorder.setFixedFarFocus(fixedFarFocus);
             cameraRecorder.setFocusDiopters(focusDiopters);
@@ -98,7 +111,7 @@ final class RecorderCoordinator {
     }
 
     synchronized void stop() {
-        if (state != State.RECORDING && state != State.ERROR) {
+        if (session == null || (state != State.RECORDING && state != State.ERROR)) {
             return;
         }
         StopTrace.write(session.dir,"coordinator_stop_begin");

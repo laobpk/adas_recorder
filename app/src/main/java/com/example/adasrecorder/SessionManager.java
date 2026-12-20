@@ -26,7 +26,7 @@ final class SessionManager {
         String id = new SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(new Date(startedWallMs));
         File root = new File(context.getExternalFilesDir(null), "ADAS");
         File dir = new File(root, id);
-        if (!dir.mkdirs() && !dir.isDirectory()) {
+        if (!dir.mkdirs()) {
             throw new IOException("Cannot create session dir: " + dir);
         }
         SessionInfo session = new SessionInfo(id, dir, startedElapsedNs, startedWallMs, profile);
@@ -53,6 +53,13 @@ final class SessionManager {
         json.put("imuCsv", session.imuCsv.getName());
         json.put("gpsCsv", session.gpsCsv.getName());
         json.put("healthCsv", session.healthCsv.getName());
+        if (session.obdTransport != null) {
+            json.put("obdSchema", 1);
+            json.put("obdTransport", session.obdTransport);
+            json.put("obdCsv", session.obdCsv.getName());
+            json.put("obdComplete", session.obdComplete);
+            if (session.obdStoppedElapsedNs > 0) json.put("obdStoppedElapsedNs", session.obdStoppedElapsedNs);
+        }
         json.put("cameraCapabilitiesTxt", session.cameraCapabilitiesTxt.getName());
         json.put("events", events);
         try (FileWriter writer = new FileWriter(session.metadataJson, false)) {

@@ -1,10 +1,12 @@
 # ADAS Recorder M0/M1
 
+Z Flip5 用作 RoadLab 采集终端。参见[蓝牙 OBD 试验版、导出与离线验证](OBD.md)。日常修改以此 Git 仓库为准，行程保存在仓库外。RoadLab 负责离线分析与仿真。
+
 **当前项目入口：[项目说明、现状与下一步](PROJECT_GUIDE.md)**（2026-10-22整理）。先阅读此文了解最新目标、技术路线和进度；本README后续保留构建说明与历史设备验证细节，旧默认值以当前主文档和发布记录为准。
 
 2026-10-19：新增可配置手动对焦、配置确认、ZIP导出与回收站。[0.2 APK及测试说明](releases/20261019/README.md)。
 
-项目整体目标、当前进度、已验证范围及优先级待办：[项目总览与推进计划](<C:/Users/17998/Documents/ChatGPT/New project 2/adas-recorder/PROJECT_STATUS.md>)。
+项目整体目标、当前进度、已验证范围及优先级待办见[项目总览与推进计划](PROJECT_STATUS.md)。
 
 This is the starter Android project for the Z Flip5 + Levin Hybrid ADAS M0/M1 plan.
 
